@@ -36,9 +36,13 @@ def harvest(html, base, href_re, require_eindhoven=True):
         if href in seen or not re.search(href_re, href, re.I) or SKIP.search(urlparse(href).path):
             continue
         card = _card_text(a)
-        if require_eindhoven and "eindhoven" not in (href + card).lower():
+        if require_eindhoven == "url" and "eindhoven" not in href.lower():
+            continue
+        if require_eindhoven is True and "eindhoven" not in (href + card).lower():
             continue
         seen.add(href)
+        if re.search(r"\b(verhuurd|rented out|let agreed|already rented)\b", card, re.I):
+            continue
         m2 = re.search(r"(\d{2,3})\s*m(²|2)", card)
         price = parse_price(card) if "€" in card else None
         title = a.get_text(" ", strip=True) or urlparse(href).path.rstrip("/").split("/")[-1].replace("-", " ")
@@ -66,25 +70,19 @@ def make(name, url, href_re, require_eindhoven=True, max_items=300):
     return scrape
 
 
-# Portals that need a dedicated parser later; for now harvested generically.
 SOURCES = {
-    "funda": make("funda", "https://www.funda.nl/zoeken/huur?selected_area=%5B%22eindhoven%22%5D&price=%220-1700%22",
-                  r"/detail/huur/eindhoven/"),
-    "kamernet": make("kamernet", "https://kamernet.nl/en/for-rent/properties-eindhoven?maxRent=17",
-                     r"/for-rent/(apartment|studio|room)-eindhoven/"),
     "housinganywhere": make("housinganywhere", "https://housinganywhere.com/s/Eindhoven--Netherlands/apartment-for-rent",
-                            r"/room/ut\d+|/(apartment|studio)-for-rent/", require_eindhoven=False),
+                            r"/room/ut\d+/nl/Eindhoven/", require_eindhoven=False),
     "iamexpat": make("iamexpat", "https://www.iamexpat.nl/housing/rentals/eindhoven",
                      r"/housing/rental-properties/eindhoven/(apartment|studio|house)/"),
-    "huurzone": make("huurzone", "https://www.huurzone.nl/en/rental-homes/eindhoven",
-                     r"/(huurwoning|rental-home|en/rental)s?/.*eindhoven|/eindhoven/.+\d"),
-    "marktplaats": make("marktplaats", "https://www.marktplaats.nl/l/huizen-en-kamers/huizen-te-huur/q/eindhoven/",
-                        r"/v/huizen-en-kamers/huizen-te-huur/a\d+"),
     # Letting agencies (own websites)
-    "rotsvast": make("rotsvast", "https://www.rotsvast.nl/en/rent-an-apartment-in-eindhoven/",
-                     r"/huren/.*eindhoven|/rent/.*eindhoven"),
-    "househunting": make("househunting", "https://househunting.nl/woningaanbod/?city=Eindhoven",
-                         r"/woningaanbod/.+|/woning/.+"),
-    "stoit": make("stoit", "https://www.stoit.nl/woningaanbod/", r"eindhoven"),
-    "friendlyhousing": make("friendlyhousing", "https://www.friendlyhousing.nl/nl/aanbod", r"/aanbod/.+"),
+    "househunting": make("househunting", "https://househunting.nl/woningaanbod/",
+                         r"/woningaanbod/[0-9a-f-]{20,}", require_eindhoven="url"),
+    "friendlyhousing": make("friendlyhousing", "https://friendlyhousing.nl/woningaanbod/",
+                            r"/woningaanbod/h\d+", require_eindhoven="url"),
+    "stoit": make("stoit", "https://www.stoit.nl/huren/eindhoven/", r"stoit\.nl/(woningen|huren)/.+/.+"),
+    "holland2stay_page": make("holland2stay_page", "https://www.holland2stay.com/residences?city%5B0%5D=29",
+                              r"/residences/.+\.html", require_eindhoven=False),
 }
+# Not fetched directly (block automated requests; covered via email alerts): pararius, huurwoningen, funda.
+# Rotsvast lists via JavaScript and posts everything on Pararius.

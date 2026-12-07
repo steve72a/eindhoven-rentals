@@ -19,14 +19,16 @@ def wooniezie(s, cache):
         rent_buy = str((o.get("rentBuy") or "")).lower()
         if rent_buy and "huur" not in rent_buy and "rent" not in rent_buy:
             continue
+        if (o.get("dwellingType") or {}).get("categorie") not in (None, "woning"):
+            continue  # parking, storage, business
         oid = o.get("id")
-        key = o.get("urlKey") or ""
+        key = o.get("urlKey") or str(oid)
         street = f"{o.get('street','')} {o.get('houseNumber','')}{o.get('houseNumberAddition') or ''}".strip()
         dtype = o.get("dwellingType") or {}
         model = (o.get("model") or {}).get("modelCategorie") or {}
         rooms = (o.get("sleepingRoom") or {}).get("amountOfRooms")
         out.append({
-            "url": f"https://www.wooniezie.nl/aanbod/nu-te-huur/te-huur/details/{oid}-{key}",
+            "url": f"https://www.wooniezie.nl/aanbod/nu-te-huur/te-huur/details/{key}",
             "id": str(oid),
             "title": street,
             "address": f"{street}, {o.get('postalcode','')} Eindhoven",
@@ -36,9 +38,13 @@ def wooniezie(s, cache):
             "size_m2": parse_int(o.get("areaDwelling")),
             "bedrooms": parse_int(rooms),
             "dwelling_type": dtype.get("localizedName") or dtype.get("categorie"),
-            "available": o.get("availableFrom") or o.get("closingDate"),
+            "available": o.get("availableFromDate") or o.get("availableFrom") or None,
             "description": (o.get("description") or "")[:2000],
-            "notes": f"Wooniezie ({model.get('code') or 'allocation'}). Needs registration; income/waiting rules may apply.",
+            "notes": "Wooniezie social/regulated housing, allocated by "
+                     + {"inschrijfduur": "registration time", "loting": "LOTTERY (anyone registered can win)",
+                        "direct": "first come first served"}.get(model.get("code"), model.get("code") or "?")
+                     + f". Closes {o.get('closingDate','?')[:16]}. Registration required."
+                     + (f" Label: {(o.get('actionLabel') or {}).get('localizedLabel')}." if (o.get('actionLabel') or {}).get('localizedLabel') else ""),
         })
     return out
 
@@ -59,15 +65,22 @@ query($page:Int){ products(filter:{city:{in:["29"]}, available_to_book:{in:["179
 
 
 def holland2stay(s, cache):
-    url = "https://api.holland2stay.com/graphql/"
-    for q in (H2S_QUERY, H2S_MIN):
-        r = s.post(url, json={"query": q, "variables": {"page": 1}}, timeout=30,
+    r = None
+    for url, q in [(u, q) for u in ("https://www.holland2stay.com/graphql/", "https://api.holland2stay.com/graphql/")
+                   for q in (H2S_QUERY, H2S_MIN)]:
+        try:
+            r = s.post(url, json={"query": q, "variables": {"page": 1}}, timeout=30,
                    headers={"Content-Type": "application/json", "Accept": "application/json"})
-        save_debug("holland2stay.json", f"status {r.status_code}\n" + r.text)
-        if r.status_code == 200 and not r.json().get("errors"):
-            break
+        except Exception:
+            continue
+        save_debug("holland2stay.json", f"{url} status {r.status_code}\n" + r.text)
+        try:
+            if r.status_code == 200 and not r.json().get("errors"):
+                break
+        except ValueError:
+            continue
     else:
-        raise RuntimeError(f"HTTP {r.status_code}: {r.text[:200]}")
+        raise RuntimeError(f"HTTP {r.status_code if r is not None else 'n/a'}")
     items = r.json()["data"]["products"]["items"]
     out = []
     for p in items:

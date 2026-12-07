@@ -7,7 +7,7 @@ import traceback
 from datetime import datetime, timezone
 
 from .common import session, two_people, classify_type, utilities_flag
-from .sources import pararius_like, api_sources, generic
+from .sources import api_sources, generic, kamernet, marktplaats, email_alerts
 
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 DATA = os.path.join(ROOT, "docs", "data.json")
@@ -15,11 +15,12 @@ CACHE = os.path.join(ROOT, "data", "detail_cache.json")
 HISTORY = os.path.join(ROOT, "data", "source_history.json")
 
 SOURCES = {
-    "pararius": pararius_like.pararius,
-    "huurwoningen": pararius_like.huurwoningen,
+    "kamernet": kamernet.kamernet,
+    "marktplaats": marktplaats.marktplaats,
     "wooniezie": api_sources.wooniezie,
     "holland2stay": api_sources.holland2stay,
     **generic.SOURCES,
+    "email_alerts": email_alerts.email_alerts,
 }
 
 
@@ -51,10 +52,12 @@ def addr_key(l):
 def enrich(l):
     text = " ".join(str(l.get(k) or "") for k in
                     ("title", "description", "features_text", "search_text", "dwelling_type", "price_text"))
-    l["type"] = classify_type(l.get("title") or "", f"{l.get('dwelling_type') or ''} {text}")
+    l["type"] = l.get("type_hint") or classify_type(l.get("title") or "", f"{l.get('dwelling_type') or ''} {text}")
     if l["type"] == "unknown" and (l.get("bedrooms") or 0) >= 1:
         l["type"] = "apartment"
     tp = two_people(text)
+    if tp is None and l.get("two_people_hint") is not None:
+        tp = l["two_people_hint"]
     mp = l.get("max_persons_raw")
     if isinstance(mp, (int, str)) and str(mp).isdigit() and int(mp) < 20:
         tp = int(mp) >= 2
@@ -67,11 +70,15 @@ def enrich(l):
             l["utilities_included"] = utilities_flag(text)
     if l.get("bedrooms") is None and l.get("rooms"):
         l["bedrooms"] = max(l["rooms"] - 1, 0)
-    for k in ("search_text", "features_text"):
+    for k in ("search_text", "features_text", "type_hint", "two_people_hint", "first_seen_hint", "alert_source"):
         l.pop(k, None)
     if l.get("description"):
         l["description"] = l["description"][:600]
     return l
+
+
+def name_of(l):
+    return "email_alerts" if l.get("notes", "") and "email alert" in (l.get("notes") or "") else l.get("source")
 
 
 def main(only=None):
@@ -89,7 +96,7 @@ def main(only=None):
         try:
             items = fn(s, cache)
             for i in items:
-                i["source"] = name
+                i.setdefault("source", name)
             fresh.extend(items)
             counts = hist.setdefault(name, [])
             counts.append(len(items))
@@ -122,6 +129,8 @@ def main(only=None):
             if m.get("two_people") in (None, "likely") and l.get("two_people") in (True, False):
                 m["two_people"] = l["two_people"]
         else:
+            if name_of(l) == "email_alerts":
+                l["via_email"] = True
             l["key"] = key
             l["links"] = [{"source": l["source"], "url": l["url"]}]
             merged[key] = l
@@ -130,13 +139,14 @@ def main(only=None):
     failed = {n for n, h in health.items() if h["status"] in ("error", "empty")}
     for key, l in merged.items():
         p = prev.get(key)
-        l["first_seen"] = p["first_seen"] if p else now
+        l["first_seen"] = p["first_seen"] if p else (l.get("first_seen_hint") or now)
         l["last_seen"] = now
         l["active"] = True
     for key, p in prev.items():
         if key in merged:
             continue
-        if p.get("source") in failed or (only and p.get("source") not in only):
+        src = "email_alerts" if p.get("via_email") else p.get("source")
+        if src in failed or (only and src not in only):
             p["stale"] = True
             merged[key] = p
         elif p.get("active"):

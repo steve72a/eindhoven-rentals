@@ -74,7 +74,7 @@ def utilities_flag(text):
         return None
     t = text.lower()
     if re.search(r"\b(incl\.?|inclusief|inclusive|including)\b", t) and re.search(
-        r"(g/w/e|gwe|energie|energy|utilities|service|servicekosten|all[- ]in)", t
+        r"(g/w/[el]|gw[el]|g/w|energie|energy|utilities|service|servicekosten|all[- ]in|bills)", t
     ):
         return True
     if re.search(r"all[- ]in", t):
@@ -123,7 +123,8 @@ def two_people(text, bedrooms=None):
 
 def classify_type(title="", text="", rooms=None, bedrooms=None):
     t = f"{title} {text}".lower()
-    if re.search(r"\b(kamer|room)\b", title.lower()) and not re.search(r"appartement|apartment|studio", title.lower()):
+    tl = re.sub(r"\d+\s*(slaap)?(kamers?|rooms?|bedrooms?)", "", title.lower())
+    if re.search(r"\b(kamer|room)\b", tl) and not re.search(r"appartement|apartment|studio|woonhuis|huis|house", tl):
         return "room"
     if "studio" in t[:300] or "studio" in title.lower():
         return "studio"
