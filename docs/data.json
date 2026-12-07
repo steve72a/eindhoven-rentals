@@ -1,1 +1,2859 @@
-{"updated":"2026-12-07T00:00+00:00","health":{},"listings":[]}
+{
+ "updated": "2026-12-07T16:34+00:00",
+ "health": {
+  "kamernet": {
+   "status": "ok",
+   "count": 67,
+   "avg": null
+  },
+  "marktplaats": {
+   "status": "ok",
+   "count": 20,
+   "avg": null
+  },
+  "wooniezie": {
+   "status": "ok",
+   "count": 4,
+   "avg": null
+  },
+  "holland2stay": {
+   "status": "error",
+   "count": 0,
+   "error": "HTTP 530"
+  },
+  "housinganywhere": {
+   "status": "ok",
+   "count": 3,
+   "avg": null
+  },
+  "iamexpat": {
+   "status": "ok",
+   "count": 21,
+   "avg": null
+  },
+  "househunting": {
+   "status": "ok",
+   "count": 1,
+   "avg": null
+  },
+  "friendlyhousing": {
+   "status": "empty",
+   "count": 0,
+   "avg": null
+  },
+  "stoit": {
+   "status": "empty",
+   "count": 0,
+   "avg": null
+  },
+  "holland2stay_page": {
+   "status": "empty",
+   "count": 0,
+   "avg": null
+  },
+  "email_alerts": {
+   "status": "error",
+   "count": 0,
+   "error": "GMAIL_USER / GMAIL_APP_PASSWORD secrets not set yet"
+  }
+ },
+ "listings": [
+  {
+   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/bennekelstraat/room-2424039",
+   "id": "2424039",
+   "title": "Room Bennekelstraat",
+   "address": "Bennekelstraat, Eindhoven",
+   "price": 906,
+   "price_text": "incl. utilities",
+   "utilities_included": true,
+   "size_m2": 12,
+   "furnished": "Unfurnished",
+   "available": "2026-12-07",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "room",
+   "two_people": null,
+   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/bennekelstraat/room-2424039",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/bennekelstraat/room-2424039"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/kempensebaan/room-2423955",
+   "id": "2423955",
+   "title": "Room Kempensebaan",
+   "address": "Kempensebaan, Eindhoven",
+   "price": 1250,
+   "price_text": "incl. utilities",
+   "utilities_included": true,
+   "size_m2": 15,
+   "furnished": "Furnished",
+   "available": "2026-12-20",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "room",
+   "two_people": null,
+   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/kempensebaan/room-2423955",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/kempensebaan/room-2423955"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/klundertstraat/room-2423950",
+   "id": "2423950",
+   "title": "Room Klundertstraat",
+   "address": "Klundertstraat, Eindhoven",
+   "price": 550,
+   "price_text": "incl. utilities",
+   "utilities_included": true,
+   "size_m2": 12,
+   "furnished": "Furnished",
+   "available": "2027-02-01",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "room",
+   "two_people": null,
+   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/klundertstraat/room-2423950",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/klundertstraat/room-2423950"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/fuutlaan/room-2423838",
+   "id": "2423838",
+   "title": "Room Fuutlaan",
+   "address": "Fuutlaan, Eindhoven",
+   "price": 295,
+   "price_text": "incl. utilities",
+   "utilities_included": true,
+   "size_m2": 12,
+   "furnished": "Unfurnished",
+   "available": "2026-12-06",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "room",
+   "two_people": null,
+   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/fuutlaan/room-2423838",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/fuutlaan/room-2423838"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/kruisstraat/room-2423799",
+   "id": "2423799",
+   "title": "Room Kruisstraat",
+   "address": "Kruisstraat, Eindhoven",
+   "price": 850,
+   "price_text": "excl. utilities",
+   "utilities_included": false,
+   "size_m2": 35,
+   "furnished": "Furnished",
+   "available": "2027-02-01",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "room",
+   "two_people": null,
+   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/kruisstraat/room-2423799",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/kruisstraat/room-2423799"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/tongelresestraat/room-2423708",
+   "id": "2423708",
+   "title": "Room Tongelresestraat",
+   "address": "Tongelresestraat, Eindhoven",
+   "price": 475,
+   "price_text": "incl. utilities",
+   "utilities_included": true,
+   "size_m2": 14,
+   "furnished": "Furnished",
+   "available": "2027-01-01",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "room",
+   "two_people": null,
+   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/tongelresestraat/room-2423708",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/tongelresestraat/room-2423708"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/margrietstraat/room-2423636",
+   "id": "2423636",
+   "title": "Room Margrietstraat",
+   "address": "Margrietstraat, Eindhoven",
+   "price": 645,
+   "price_text": "incl. utilities",
+   "utilities_included": true,
+   "size_m2": 16,
+   "furnished": "Unfurnished",
+   "available": "2027-01-01",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "room",
+   "two_people": null,
+   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/margrietstraat/room-2423636",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/margrietstraat/room-2423636"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/hobbemastraat/room-2423554",
+   "id": "2423554",
+   "title": "Room Hobbemastraat",
+   "address": "Hobbemastraat, Eindhoven",
+   "price": 745,
+   "price_text": "incl. utilities",
+   "utilities_included": true,
+   "size_m2": 16,
+   "furnished": "Unfurnished",
+   "available": "2026-12-06",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "room",
+   "two_people": null,
+   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/hobbemastraat/room-2423554",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/hobbemastraat/room-2423554"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/st-nicasiusstraat/room-2423515",
+   "id": "2423515",
+   "title": "Room St Nicasiusstraat",
+   "address": "St Nicasiusstraat, Eindhoven",
+   "price": 500,
+   "price_text": "excl. utilities",
+   "utilities_included": false,
+   "size_m2": 15,
+   "furnished": "Furnished",
+   "available": "2027-01-01",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "room",
+   "two_people": null,
+   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/st-nicasiusstraat/room-2423515",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/st-nicasiusstraat/room-2423515"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/studio-eindhoven/hoogstraat/studio-2423385",
+   "id": "2423385",
+   "title": "Studio Hoogstraat",
+   "address": "Hoogstraat, Eindhoven",
+   "price": 1450,
+   "price_text": "incl. utilities",
+   "utilities_included": true,
+   "size_m2": 20,
+   "furnished": "Furnished",
+   "available": "2027-01-01",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "studio",
+   "two_people": null,
+   "key": "https://kamernet.nl/en/for-rent/studio-eindhoven/hoogstraat/studio-2423385",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/studio-eindhoven/hoogstraat/studio-2423385"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/tramstraat/room-2423349",
+   "id": "2423349",
+   "title": "Room Tramstraat",
+   "address": "Tramstraat, Eindhoven",
+   "price": 340,
+   "price_text": "incl. utilities",
+   "utilities_included": true,
+   "size_m2": 16,
+   "furnished": "Unfurnished",
+   "available": "2026-12-04",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "room",
+   "two_people": null,
+   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/tramstraat/room-2423349",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/tramstraat/room-2423349"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/dauphinelaan/room-2423172",
+   "id": "2423172",
+   "title": "Room Dauphinelaan",
+   "address": "Dauphinelaan, Eindhoven",
+   "price": 900,
+   "price_text": "incl. utilities",
+   "utilities_included": true,
+   "size_m2": 16,
+   "furnished": "Furnished",
+   "available": "2027-02-01",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "room",
+   "two_people": null,
+   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/dauphinelaan/room-2423172",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/dauphinelaan/room-2423172"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/zeelsterstraat/room-2423291",
+   "id": "2423291",
+   "title": "Room Zeelsterstraat",
+   "address": "Zeelsterstraat, Eindhoven",
+   "price": 598,
+   "price_text": "incl. utilities",
+   "utilities_included": true,
+   "size_m2": 17,
+   "furnished": "Unfurnished",
+   "available": "2027-01-01",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "room",
+   "two_people": null,
+   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/zeelsterstraat/room-2423291",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/zeelsterstraat/room-2423291"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/noord-brabantlaan/room-2423278",
+   "id": "2423278",
+   "title": "Room Noord Brabantlaan",
+   "address": "Noord Brabantlaan, Eindhoven",
+   "price": 445,
+   "price_text": "incl. utilities",
+   "utilities_included": true,
+   "size_m2": 22,
+   "furnished": "Unfurnished",
+   "available": "2026-12-31",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "room",
+   "two_people": null,
+   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/noord-brabantlaan/room-2423278",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/noord-brabantlaan/room-2423278"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/bergen-op-zoomstraat/room-2422700",
+   "id": "2422700",
+   "title": "Room Bergen op Zoomstraat",
+   "address": "Bergen op Zoomstraat, Eindhoven",
+   "price": 595,
+   "price_text": "excl. utilities",
+   "utilities_included": false,
+   "size_m2": 16,
+   "furnished": "Unfurnished",
+   "available": "2027-01-11",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "room",
+   "two_people": null,
+   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/bergen-op-zoomstraat/room-2422700",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/bergen-op-zoomstraat/room-2422700"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/mauritsstraat/room-2423085",
+   "id": "2423085",
+   "title": "Room Mauritsstraat",
+   "address": "Mauritsstraat, Eindhoven",
+   "price": 300,
+   "price_text": "excl. utilities",
+   "utilities_included": false,
+   "size_m2": 10,
+   "furnished": "Unfurnished",
+   "available": "2026-12-04",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "room",
+   "two_people": null,
+   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/mauritsstraat/room-2423085",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/mauritsstraat/room-2423085"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/apartment-eindhoven/willem-de-zwijgerstraat/apartment-2423047",
+   "id": "2423047",
+   "title": "Apartment Willem de Zwijgerstraat",
+   "address": "Willem de Zwijgerstraat, Eindhoven",
+   "price": 1360,
+   "price_text": "excl. utilities",
+   "utilities_included": false,
+   "size_m2": 70,
+   "furnished": "Unfurnished",
+   "available": "2026-12-03",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "apartment",
+   "two_people": true,
+   "key": "https://kamernet.nl/en/for-rent/apartment-eindhoven/willem-de-zwijgerstraat/apartment-2423047",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/apartment-eindhoven/willem-de-zwijgerstraat/apartment-2423047"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/st-leonardusstraat/room-2422973",
+   "id": "2422973",
+   "title": "Room St Leonardusstraat",
+   "address": "St Leonardusstraat, Eindhoven",
+   "price": 1030,
+   "price_text": "incl. utilities",
+   "utilities_included": true,
+   "size_m2": 83,
+   "furnished": "Furnished",
+   "available": "2027-02-01",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "room",
+   "two_people": null,
+   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/st-leonardusstraat/room-2422973",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/st-leonardusstraat/room-2422973"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/nassaustraat/room-2422924",
+   "id": "2422924",
+   "title": "Room Nassaustraat",
+   "address": "Nassaustraat, Eindhoven",
+   "price": 378,
+   "price_text": "incl. utilities",
+   "utilities_included": true,
+   "size_m2": 20,
+   "furnished": "Unfurnished",
+   "available": "2026-12-02",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "room",
+   "two_people": null,
+   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/nassaustraat/room-2422924",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/nassaustraat/room-2422924"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/1e-bottelroosstraat/room-2422867",
+   "id": "2422867",
+   "title": "Room 1e Bottelroosstraat",
+   "address": "1e Bottelroosstraat, Eindhoven",
+   "price": 520,
+   "price_text": "excl. utilities",
+   "utilities_included": false,
+   "size_m2": 12,
+   "furnished": "Furnished",
+   "available": "2026-12-09",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "room",
+   "two_people": null,
+   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/1e-bottelroosstraat/room-2422867",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/1e-bottelroosstraat/room-2422867"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/studio-eindhoven/schubertlaan/studio-2422861",
+   "id": "2422861",
+   "title": "Studio Schubertlaan",
+   "address": "Schubertlaan, Eindhoven",
+   "price": 1095,
+   "price_text": "excl. utilities",
+   "utilities_included": false,
+   "size_m2": 45,
+   "furnished": "Furnished",
+   "available": "2026-12-16",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "studio",
+   "two_people": null,
+   "key": "https://kamernet.nl/en/for-rent/studio-eindhoven/schubertlaan/studio-2422861",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/studio-eindhoven/schubertlaan/studio-2422861"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/st-adrianusstraat/room-2341999",
+   "id": "2341999",
+   "title": "Room St Adrianusstraat",
+   "address": "St Adrianusstraat, Eindhoven",
+   "price": 750,
+   "price_text": "excl. utilities",
+   "utilities_included": false,
+   "size_m2": 19,
+   "furnished": "Unfurnished",
+   "available": "2026-12-03",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "room",
+   "two_people": true,
+   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/st-adrianusstraat/room-2341999",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/st-adrianusstraat/room-2341999"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/hoogstraat/room-2422803",
+   "id": "2422803",
+   "title": "Room Hoogstraat",
+   "address": "Hoogstraat, Eindhoven",
+   "price": 640,
+   "price_text": "excl. utilities",
+   "utilities_included": false,
+   "size_m2": 16,
+   "furnished": "Unfurnished",
+   "available": "2026-12-03",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "room",
+   "two_people": null,
+   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/hoogstraat/room-2422803",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/hoogstraat/room-2422803"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/studio-eindhoven/narcisstraat/studio-2422558",
+   "id": "2422558",
+   "title": "Studio Narcisstraat",
+   "address": "Narcisstraat, Eindhoven",
+   "price": 1700,
+   "price_text": "excl. utilities",
+   "utilities_included": false,
+   "size_m2": 15,
+   "furnished": "Furnished",
+   "available": "2026-12-01",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "studio",
+   "two_people": true,
+   "key": "https://kamernet.nl/en/for-rent/studio-eindhoven/narcisstraat/studio-2422558",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/studio-eindhoven/narcisstraat/studio-2422558"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/studio-eindhoven/narcisstraat/studio-2422568",
+   "id": "2422568",
+   "title": "Studio Narcisstraat",
+   "address": "Narcisstraat, Eindhoven",
+   "price": 2000,
+   "price_text": "excl. utilities",
+   "utilities_included": false,
+   "size_m2": 22,
+   "furnished": "Furnished",
+   "available": "2026-12-01",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "studio",
+   "two_people": true,
+   "key": "https://kamernet.nl/en/for-rent/studio-eindhoven/narcisstraat/studio-2422568",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/studio-eindhoven/narcisstraat/studio-2422568"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/studio-eindhoven/narcisstraat/studio-2422551",
+   "id": "2422551",
+   "title": "Studio Narcisstraat",
+   "address": "Narcisstraat, Eindhoven",
+   "price": 1850,
+   "price_text": "excl. utilities",
+   "utilities_included": false,
+   "size_m2": 15,
+   "furnished": "Furnished",
+   "available": "2026-12-01",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "studio",
+   "two_people": true,
+   "key": "https://kamernet.nl/en/for-rent/studio-eindhoven/narcisstraat/studio-2422551",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/studio-eindhoven/narcisstraat/studio-2422551"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/studio-eindhoven/narcisstraat/studio-2422547",
+   "id": "2422547",
+   "title": "Studio Narcisstraat",
+   "address": "Narcisstraat, Eindhoven",
+   "price": 1850,
+   "price_text": "excl. utilities",
+   "utilities_included": false,
+   "size_m2": 18,
+   "furnished": "Furnished",
+   "available": "2026-12-24",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "studio",
+   "two_people": true,
+   "key": "https://kamernet.nl/en/for-rent/studio-eindhoven/narcisstraat/studio-2422547",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/studio-eindhoven/narcisstraat/studio-2422547"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/studio-eindhoven/narcisstraat/studio-2422538",
+   "id": "2422538",
+   "title": "Studio Narcisstraat",
+   "address": "Narcisstraat, Eindhoven",
+   "price": 2000,
+   "price_text": "excl. utilities",
+   "utilities_included": false,
+   "size_m2": 22,
+   "furnished": "Furnished",
+   "available": "2027-02-08",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "studio",
+   "two_people": true,
+   "key": "https://kamernet.nl/en/for-rent/studio-eindhoven/narcisstraat/studio-2422538",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/studio-eindhoven/narcisstraat/studio-2422538"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/studio-eindhoven/narcisstraat/studio-2422552",
+   "id": "2422552",
+   "title": "Studio Narcisstraat",
+   "address": "Narcisstraat, Eindhoven",
+   "price": 2000,
+   "price_text": "excl. utilities",
+   "utilities_included": false,
+   "size_m2": 22,
+   "furnished": "Furnished",
+   "available": "2026-12-01",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "studio",
+   "two_people": true,
+   "key": "https://kamernet.nl/en/for-rent/studio-eindhoven/narcisstraat/studio-2422552",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/studio-eindhoven/narcisstraat/studio-2422552"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/studio-eindhoven/stevinstraat/studio-2422565",
+   "id": "2422565",
+   "title": "Studio Stevinstraat",
+   "address": "Stevinstraat, Eindhoven",
+   "price": 790,
+   "price_text": "incl. utilities",
+   "utilities_included": true,
+   "size_m2": 22,
+   "furnished": "Furnished",
+   "available": "2027-01-01",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "studio",
+   "two_people": null,
+   "key": "https://kamernet.nl/en/for-rent/studio-eindhoven/stevinstraat/studio-2422565",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/studio-eindhoven/stevinstraat/studio-2422565"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/piuslaan/room-2422524",
+   "id": "2422524",
+   "title": "Room Piuslaan",
+   "address": "Piuslaan, Eindhoven",
+   "price": 642,
+   "price_text": "excl. utilities",
+   "utilities_included": false,
+   "size_m2": 25,
+   "furnished": "Unfurnished",
+   "available": "2026-12-01",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "room",
+   "two_people": null,
+   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/piuslaan/room-2422524",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/piuslaan/room-2422524"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/apartment-eindhoven/heezerweg/apartment-2420908",
+   "id": "2420908",
+   "title": "Apartment Heezerweg",
+   "address": "Heezerweg, Eindhoven",
+   "price": 950,
+   "price_text": "excl. utilities",
+   "utilities_included": false,
+   "size_m2": 40,
+   "furnished": "Unfurnished",
+   "available": "2027-03-01",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "apartment",
+   "two_people": null,
+   "key": "https://kamernet.nl/en/for-rent/apartment-eindhoven/heezerweg/apartment-2420908",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/apartment-eindhoven/heezerweg/apartment-2420908"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/hastelweg/room-2421902",
+   "id": "2421902",
+   "title": "Room Hastelweg",
+   "address": "Hastelweg, Eindhoven",
+   "price": 710,
+   "price_text": "incl. utilities",
+   "utilities_included": true,
+   "size_m2": 24,
+   "furnished": "Furnished",
+   "available": "2027-01-01",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "room",
+   "two_people": null,
+   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/hastelweg/room-2421902",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/hastelweg/room-2421902"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/hoogstraat/room-2422057",
+   "id": "2422057",
+   "title": "Room Hoogstraat",
+   "address": "Hoogstraat, Eindhoven",
+   "price": 800,
+   "price_text": "excl. utilities",
+   "utilities_included": false,
+   "size_m2": 14,
+   "furnished": "Furnished",
+   "available": "2026-12-07",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "room",
+   "two_people": null,
+   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/hoogstraat/room-2422057",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/hoogstraat/room-2422057"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/heezerweg/room-2421338",
+   "id": "2421338",
+   "title": "Room Heezerweg",
+   "address": "Heezerweg, Eindhoven",
+   "price": 550,
+   "price_text": "incl. utilities",
+   "utilities_included": true,
+   "size_m2": 12,
+   "furnished": "Uncarpeted",
+   "available": "2026-12-01",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "room",
+   "two_people": null,
+   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/heezerweg/room-2421338",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/heezerweg/room-2421338"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/apartment-eindhoven/mauritsstraat/apartment-2421890",
+   "id": "2421890",
+   "title": "Apartment Mauritsstraat",
+   "address": "Mauritsstraat, Eindhoven",
+   "price": 1750,
+   "price_text": "excl. utilities",
+   "utilities_included": false,
+   "size_m2": 140,
+   "furnished": "Uncarpeted",
+   "available": "2026-11-30",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "apartment",
+   "two_people": null,
+   "key": "https://kamernet.nl/en/for-rent/apartment-eindhoven/mauritsstraat/apartment-2421890",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/apartment-eindhoven/mauritsstraat/apartment-2421890"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/grote-berg/room-2420842",
+   "id": "2420842",
+   "title": "Room Grote Berg",
+   "address": "Grote Berg, Eindhoven",
+   "price": 330,
+   "price_text": "excl. utilities",
+   "utilities_included": false,
+   "size_m2": 10,
+   "furnished": "Uncarpeted",
+   "available": "2027-01-01",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "room",
+   "two_people": null,
+   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/grote-berg/room-2420842",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/grote-berg/room-2420842"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/dr-cuyperslaan/room-2421381",
+   "id": "2421381",
+   "title": "Room Dr Cuyperslaan",
+   "address": "Dr Cuyperslaan, Eindhoven",
+   "price": 637,
+   "price_text": "excl. utilities",
+   "utilities_included": false,
+   "size_m2": 16,
+   "furnished": "Furnished",
+   "available": "2026-12-01",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "room",
+   "two_people": null,
+   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/dr-cuyperslaan/room-2421381",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/dr-cuyperslaan/room-2421381"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/strijpsestraat/room-2421247",
+   "id": "2421247",
+   "title": "Room Strijpsestraat",
+   "address": "Strijpsestraat, Eindhoven",
+   "price": 676,
+   "price_text": "incl. utilities",
+   "utilities_included": true,
+   "size_m2": 15,
+   "furnished": "Furnished",
+   "available": "2027-01-01",
+   "notes": null,
+   "source": "kamernet",
+   "type": "room",
+   "two_people": null,
+   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/strijpsestraat/room-2421247",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/strijpsestraat/room-2421247"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/dolonstraat/room-2421237",
+   "id": "2421237",
+   "title": "Room Dolonstraat",
+   "address": "Dolonstraat, Eindhoven",
+   "price": 600,
+   "price_text": "excl. utilities",
+   "utilities_included": false,
+   "size_m2": 8,
+   "furnished": "Furnished",
+   "available": "2026-12-06",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "room",
+   "two_people": null,
+   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/dolonstraat/room-2421237",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/dolonstraat/room-2421237"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/gershwinstraat/room-2421168",
+   "id": "2421168",
+   "title": "Room Gershwinstraat",
+   "address": "Gershwinstraat, Eindhoven",
+   "price": 1050,
+   "price_text": "incl. utilities",
+   "utilities_included": true,
+   "size_m2": 20,
+   "furnished": "Furnished",
+   "available": "2027-02-01",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "room",
+   "two_people": null,
+   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/gershwinstraat/room-2421168",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/gershwinstraat/room-2421168"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/schoenmakerstraat/room-2420895",
+   "id": "2420895",
+   "title": "Room Schoenmakerstraat",
+   "address": "Schoenmakerstraat, Eindhoven",
+   "price": 650,
+   "price_text": "incl. utilities",
+   "utilities_included": true,
+   "size_m2": 14,
+   "furnished": "Furnished",
+   "available": "2026-12-15",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "room",
+   "two_people": null,
+   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/schoenmakerstraat/room-2420895",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/schoenmakerstraat/room-2420895"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/tongelresestraat/room-2420866",
+   "id": "2420866",
+   "title": "Room Tongelresestraat",
+   "address": "Tongelresestraat, Eindhoven",
+   "price": 1100,
+   "price_text": "excl. utilities",
+   "utilities_included": false,
+   "size_m2": 17,
+   "furnished": "Furnished",
+   "available": "2026-11-24",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "room",
+   "two_people": true,
+   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/tongelresestraat/room-2420866",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/tongelresestraat/room-2420866"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/ockeghemstraat/room-2420850",
+   "id": "2420850",
+   "title": "Room Ockeghemstraat",
+   "address": "Ockeghemstraat, Eindhoven",
+   "price": 950,
+   "price_text": "excl. utilities",
+   "utilities_included": false,
+   "size_m2": 90,
+   "furnished": "Furnished",
+   "available": "2026-12-13",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "room",
+   "two_people": null,
+   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/ockeghemstraat/room-2420850",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/ockeghemstraat/room-2420850"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/hoogstraat/room-2420808",
+   "id": "2420808",
+   "title": "Room Hoogstraat",
+   "address": "Hoogstraat, Eindhoven",
+   "price": 658,
+   "price_text": "incl. utilities",
+   "utilities_included": true,
+   "size_m2": 18,
+   "furnished": "Uncarpeted",
+   "available": "2026-12-01",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "room",
+   "two_people": null,
+   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/hoogstraat/room-2420808",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/hoogstraat/room-2420808"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/juliusstraat/room-2420577",
+   "id": "2420577",
+   "title": "Room Juliusstraat",
+   "address": "Juliusstraat, Eindhoven",
+   "price": 580,
+   "price_text": "excl. utilities",
+   "utilities_included": false,
+   "size_m2": 17,
+   "furnished": "Furnished",
+   "available": "2027-01-01",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "room",
+   "two_people": null,
+   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/juliusstraat/room-2420577",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/juliusstraat/room-2420577"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/bourgognelaan/room-2419875",
+   "id": "2419875",
+   "title": "Room Bourgognelaan",
+   "address": "Bourgognelaan, Eindhoven",
+   "price": 800,
+   "price_text": "incl. utilities",
+   "utilities_included": true,
+   "size_m2": 18,
+   "furnished": "Furnished",
+   "available": "2027-01-01",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "room",
+   "two_people": null,
+   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/bourgognelaan/room-2419875",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/bourgognelaan/room-2419875"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/studio-eindhoven/narcisstraat/studio-2419769",
+   "id": "2419769",
+   "title": "Studio Narcisstraat",
+   "address": "Narcisstraat, Eindhoven",
+   "price": 2000,
+   "price_text": "excl. utilities",
+   "utilities_included": false,
+   "size_m2": 18,
+   "furnished": "Furnished",
+   "available": "2026-12-01",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "studio",
+   "two_people": true,
+   "key": "https://kamernet.nl/en/for-rent/studio-eindhoven/narcisstraat/studio-2419769",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/studio-eindhoven/narcisstraat/studio-2419769"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/studio-eindhoven/narcisstraat/studio-2419767",
+   "id": "2419767",
+   "title": "Studio Narcisstraat",
+   "address": "Narcisstraat, Eindhoven",
+   "price": 1920,
+   "price_text": "excl. utilities",
+   "utilities_included": false,
+   "size_m2": 22,
+   "furnished": "Furnished",
+   "available": "2026-12-01",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "studio",
+   "two_people": true,
+   "key": "https://kamernet.nl/en/for-rent/studio-eindhoven/narcisstraat/studio-2419767",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/studio-eindhoven/narcisstraat/studio-2419767"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/apartment-eindhoven/genneperweg/apartment-2419709",
+   "id": "2419709",
+   "title": "Apartment Genneperweg",
+   "address": "Genneperweg, Eindhoven",
+   "price": 1275,
+   "price_text": "excl. utilities",
+   "utilities_included": false,
+   "size_m2": 85,
+   "furnished": "Unfurnished",
+   "available": "2026-11-19",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "apartment",
+   "two_people": true,
+   "key": "https://kamernet.nl/en/for-rent/apartment-eindhoven/genneperweg/apartment-2419709",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/apartment-eindhoven/genneperweg/apartment-2419709"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/tongelresestraat/room-2419638",
+   "id": "2419638",
+   "title": "Room Tongelresestraat",
+   "address": "Tongelresestraat, Eindhoven",
+   "price": 1100,
+   "price_text": "excl. utilities",
+   "utilities_included": false,
+   "size_m2": 14,
+   "furnished": "Furnished",
+   "available": "2026-11-19",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "room",
+   "two_people": true,
+   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/tongelresestraat/room-2419638",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/tongelresestraat/room-2419638"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/tongelresestraat/room-2419637",
+   "id": "2419637",
+   "title": "Room Tongelresestraat",
+   "address": "Tongelresestraat, Eindhoven",
+   "price": 1100,
+   "price_text": "excl. utilities",
+   "utilities_included": false,
+   "size_m2": 12,
+   "furnished": "Furnished",
+   "available": "2026-11-19",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "room",
+   "two_people": true,
+   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/tongelresestraat/room-2419637",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/tongelresestraat/room-2419637"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/tongelresestraat/room-2419634",
+   "id": "2419634",
+   "title": "Room Tongelresestraat",
+   "address": "Tongelresestraat, Eindhoven",
+   "price": 1250,
+   "price_text": "excl. utilities",
+   "utilities_included": false,
+   "size_m2": 18,
+   "furnished": "Furnished",
+   "available": "2026-11-19",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "room",
+   "two_people": true,
+   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/tongelresestraat/room-2419634",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/tongelresestraat/room-2419634"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/studio-eindhoven/narcisstraat/studio-2419578",
+   "id": "2419578",
+   "title": "Studio Narcisstraat",
+   "address": "Narcisstraat, Eindhoven",
+   "price": 1920,
+   "price_text": "excl. utilities",
+   "utilities_included": false,
+   "size_m2": 22,
+   "furnished": "Furnished",
+   "available": "2026-12-01",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "studio",
+   "two_people": true,
+   "key": "https://kamernet.nl/en/for-rent/studio-eindhoven/narcisstraat/studio-2419578",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/studio-eindhoven/narcisstraat/studio-2419578"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/poeijersstraat/room-2419553",
+   "id": "2419553",
+   "title": "Room Poeijersstraat",
+   "address": "Poeijersstraat, Eindhoven",
+   "price": 695,
+   "price_text": "excl. utilities",
+   "utilities_included": false,
+   "size_m2": 19,
+   "furnished": "Unfurnished",
+   "available": "2026-12-01",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "room",
+   "two_people": null,
+   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/poeijersstraat/room-2419553",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/poeijersstraat/room-2419553"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/studio-eindhoven/narcisstraat/studio-2419309",
+   "id": "2419309",
+   "title": "Studio Narcisstraat",
+   "address": "Narcisstraat, Eindhoven",
+   "price": 2000,
+   "price_text": "excl. utilities",
+   "utilities_included": false,
+   "size_m2": 22,
+   "furnished": "Furnished",
+   "available": "2027-02-08",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "studio",
+   "two_people": true,
+   "key": "https://kamernet.nl/en/for-rent/studio-eindhoven/narcisstraat/studio-2419309",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/studio-eindhoven/narcisstraat/studio-2419309"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/studio-eindhoven/narcisstraat/studio-2419306",
+   "id": "2419306",
+   "title": "Studio Narcisstraat",
+   "address": "Narcisstraat, Eindhoven",
+   "price": 1850,
+   "price_text": "excl. utilities",
+   "utilities_included": false,
+   "size_m2": 15,
+   "furnished": "Furnished",
+   "available": "2026-11-17",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "studio",
+   "two_people": true,
+   "key": "https://kamernet.nl/en/for-rent/studio-eindhoven/narcisstraat/studio-2419306",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/studio-eindhoven/narcisstraat/studio-2419306"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/studio-eindhoven/narcisstraat/studio-2419303",
+   "id": "2419303",
+   "title": "Studio Narcisstraat",
+   "address": "Narcisstraat, Eindhoven",
+   "price": 1850,
+   "price_text": "excl. utilities",
+   "utilities_included": false,
+   "size_m2": 18,
+   "furnished": "Furnished",
+   "available": "2026-12-24",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "studio",
+   "two_people": true,
+   "key": "https://kamernet.nl/en/for-rent/studio-eindhoven/narcisstraat/studio-2419303",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/studio-eindhoven/narcisstraat/studio-2419303"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/studio-eindhoven/narcisstraat/studio-2419299",
+   "id": "2419299",
+   "title": "Studio Narcisstraat",
+   "address": "Narcisstraat, Eindhoven",
+   "price": 2000,
+   "price_text": "excl. utilities",
+   "utilities_included": false,
+   "size_m2": 22,
+   "furnished": "Furnished",
+   "available": "2026-11-17",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "studio",
+   "two_people": true,
+   "key": "https://kamernet.nl/en/for-rent/studio-eindhoven/narcisstraat/studio-2419299",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/studio-eindhoven/narcisstraat/studio-2419299"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/studio-eindhoven/narcisstraat/studio-2419298",
+   "id": "2419298",
+   "title": "Studio Narcisstraat",
+   "address": "Narcisstraat, Eindhoven",
+   "price": 1850,
+   "price_text": "excl. utilities",
+   "utilities_included": false,
+   "size_m2": 15,
+   "furnished": "Furnished",
+   "available": "2026-11-17",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "studio",
+   "two_people": true,
+   "key": "https://kamernet.nl/en/for-rent/studio-eindhoven/narcisstraat/studio-2419298",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/studio-eindhoven/narcisstraat/studio-2419298"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/studio-eindhoven/narcisstraat/studio-2419297",
+   "id": "2419297",
+   "title": "Studio Narcisstraat",
+   "address": "Narcisstraat, Eindhoven",
+   "price": 1800,
+   "price_text": "excl. utilities",
+   "utilities_included": false,
+   "size_m2": 22,
+   "furnished": "Furnished",
+   "available": "2026-11-17",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "studio",
+   "two_people": true,
+   "key": "https://kamernet.nl/en/for-rent/studio-eindhoven/narcisstraat/studio-2419297",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/studio-eindhoven/narcisstraat/studio-2419297"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/dordognelaan/room-2418749",
+   "id": "2418749",
+   "title": "Room Dordognelaan",
+   "address": "Dordognelaan, Eindhoven",
+   "price": 850,
+   "price_text": "incl. utilities",
+   "utilities_included": true,
+   "size_m2": 18,
+   "furnished": "Furnished",
+   "available": "2026-11-02",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "room",
+   "two_people": null,
+   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/dordognelaan/room-2418749",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/dordognelaan/room-2418749"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/louise-de-colignystraat/room-2418467",
+   "id": "2418467",
+   "title": "Room Louise de Colignystraat",
+   "address": "Louise de Colignystraat, Eindhoven",
+   "price": 900,
+   "price_text": "incl. utilities",
+   "utilities_included": true,
+   "size_m2": 18,
+   "furnished": "Furnished",
+   "available": "2027-01-04",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "room",
+   "two_people": null,
+   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/louise-de-colignystraat/room-2418467",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/louise-de-colignystraat/room-2418467"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/leenderweg/room-2417607",
+   "id": "2417607",
+   "title": "Room Leenderweg",
+   "address": "Leenderweg, Eindhoven",
+   "price": 546,
+   "price_text": "excl. utilities",
+   "utilities_included": false,
+   "size_m2": 11,
+   "furnished": "Unfurnished",
+   "available": "2026-11-15",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "room",
+   "two_people": null,
+   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/leenderweg/room-2417607",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/leenderweg/room-2417607"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/wapendragerstraat/room-2417591",
+   "id": "2417591",
+   "title": "Room Wapendragerstraat",
+   "address": "Wapendragerstraat, Eindhoven",
+   "price": 425,
+   "price_text": "incl. utilities",
+   "utilities_included": true,
+   "size_m2": 8,
+   "furnished": "Unfurnished",
+   "available": "2026-12-01",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "room",
+   "two_people": null,
+   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/wapendragerstraat/room-2417591",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/wapendragerstraat/room-2417591"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/eckartseweg-zuid/room-2417507",
+   "id": "2417507",
+   "title": "Room Eckartseweg Zuid",
+   "address": "Eckartseweg Zuid, Eindhoven",
+   "price": 650,
+   "price_text": "incl. utilities",
+   "utilities_included": true,
+   "size_m2": 14,
+   "furnished": "Furnished",
+   "available": "2026-12-14",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "room",
+   "two_people": null,
+   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/eckartseweg-zuid/room-2417507",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/eckartseweg-zuid/room-2417507"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/cornelis-krusemanstraat/room-2417469",
+   "id": "2417469",
+   "title": "Room Cornelis Krusemanstraat",
+   "address": "Cornelis Krusemanstraat, Eindhoven",
+   "price": 1050,
+   "price_text": "excl. utilities",
+   "utilities_included": false,
+   "size_m2": 100,
+   "furnished": "Furnished",
+   "available": "2026-11-10",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "room",
+   "two_people": true,
+   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/cornelis-krusemanstraat/room-2417469",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/cornelis-krusemanstraat/room-2417469"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1534389107-appartement-te-huur-in-eindhoven-74-m2-4-kamers",
+   "id": "1534389107",
+   "title": "Appartement te huur in Eindhoven - 74 m² - 4 kamers",
+   "address": "Appartement te huur in Eindhoven - 74 m² - 4 kamers",
+   "price": 939,
+   "price_text": "",
+   "size_m2": 74,
+   "rooms": 4,
+   "description": "Wilt u meer foto's bekijken of meer informatie ontvangen over deze woning? Op onze website vindt u uitgebreide woninginformatie, alle beschikbare foto's, huurprijs, huurvoorwaarden, beschikbaa",
+   "notes": "Marktplaats: often agencies; watch for scams (never pay before viewing).",
+   "source": "marktplaats",
+   "type": "apartment",
+   "two_people": null,
+   "utilities_included": null,
+   "bedrooms": 3,
+   "key": "tehuurineindhoven74",
+   "links": [
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1534389107-appartement-te-huur-in-eindhoven-74-m2-4-kamers"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1534389122-woonhuis-te-huur-in-eindhoven-98-m2-1-kamer",
+   "id": "1534389122",
+   "title": "Woonhuis te huur in Eindhoven - 98 m² - 1 kamer",
+   "address": "Woonhuis te huur in Eindhoven - 98 m² - 1 kamer",
+   "price": 1575,
+   "price_text": "",
+   "size_m2": 98,
+   "rooms": 1,
+   "description": "Wilt u meer foto's bekijken of meer informatie ontvangen over deze woning? Op onze website vindt u uitgebreide woninginformatie, alle beschikbare foto's, huurprijs, huurvoorwaarden, beschikbaa",
+   "notes": "Marktplaats: often agencies; watch for scams (never pay before viewing).",
+   "source": "marktplaats",
+   "type": "house",
+   "two_people": null,
+   "utilities_included": null,
+   "bedrooms": 0,
+   "key": "woonhuistehuurineindhoven98",
+   "links": [
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1534389122-woonhuis-te-huur-in-eindhoven-98-m2-1-kamer"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1534646728-appartement-te-huur-in-eindhoven-23-m2-1-kamer",
+   "id": "1534646728",
+   "title": "Appartement te huur in Eindhoven - 23 m² - 1 kamer",
+   "address": "Appartement te huur in Eindhoven - 23 m² - 1 kamer",
+   "price": 1250,
+   "price_text": "",
+   "size_m2": 23,
+   "rooms": 1,
+   "description": "Wilt u meer foto's bekijken of meer informatie ontvangen over deze woning? Op onze website vindt u uitgebreide woninginformatie, alle beschikbare foto's, huurprijs, huurvoorwaarden, beschikbaa",
+   "notes": "Marktplaats: often agencies; watch for scams (never pay before viewing).",
+   "source": "marktplaats",
+   "type": "apartment",
+   "two_people": null,
+   "utilities_included": null,
+   "bedrooms": 0,
+   "key": "tehuurineindhoven23",
+   "links": [
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1534646728-appartement-te-huur-in-eindhoven-23-m2-1-kamer"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1534646725-woonhuis-te-huur-in-eindhoven-78-m2-3-kamers",
+   "id": "1534646725",
+   "title": "Woonhuis te huur in Eindhoven - 78 m² - 3 kamers",
+   "address": "Woonhuis te huur in Eindhoven - 78 m² - 3 kamers",
+   "price": 1500,
+   "price_text": "",
+   "size_m2": 78,
+   "rooms": 3,
+   "description": "Wilt u meer foto's bekijken of meer informatie ontvangen over deze woning? Op onze website vindt u uitgebreide woninginformatie, alle beschikbare foto's, huurprijs, huurvoorwaarden, beschikbaa",
+   "notes": "Marktplaats: often agencies; watch for scams (never pay before viewing).",
+   "source": "marktplaats",
+   "type": "house",
+   "two_people": null,
+   "utilities_included": null,
+   "bedrooms": 2,
+   "key": "woonhuistehuurineindhoven78",
+   "links": [
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1534646725-woonhuis-te-huur-in-eindhoven-78-m2-3-kamers"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1534389114-woonhuis-te-huur-in-eindhoven-111-m2-5-kamers",
+   "id": "1534389114",
+   "title": "Woonhuis te huur in Eindhoven - 111 m² - 5 kamers",
+   "address": "Woonhuis te huur in Eindhoven - 111 m² - 5 kamers",
+   "price": 1455,
+   "price_text": "",
+   "size_m2": 111,
+   "rooms": 5,
+   "description": "Wilt u meer foto's bekijken of meer informatie ontvangen over deze woning? Op onze website vindt u uitgebreide woninginformatie, alle beschikbare foto's, huurprijs, huurvoorwaarden, beschikbaa",
+   "notes": "Marktplaats: often agencies; watch for scams (never pay before viewing).",
+   "source": "marktplaats",
+   "type": "house",
+   "two_people": null,
+   "utilities_included": null,
+   "bedrooms": 4,
+   "key": "woonhuistehuurineindhoven111",
+   "links": [
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1534389114-woonhuis-te-huur-in-eindhoven-111-m2-5-kamers"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1534389123-appartement-te-huur-in-eindhoven-70-m2-3-kamers",
+   "id": "1534389123",
+   "title": "Appartement te huur in Eindhoven - 70 m² - 3 kamers",
+   "address": "Appartement te huur in Eindhoven - 70 m² - 3 kamers",
+   "price": 1370,
+   "price_text": "",
+   "size_m2": 70,
+   "rooms": 3,
+   "description": "Wilt u meer foto's bekijken of meer informatie ontvangen over deze woning? Op onze website vindt u uitgebreide woninginformatie, alle beschikbare foto's, huurprijs, huurvoorwaarden, beschikbaa",
+   "notes": "Marktplaats: often agencies; watch for scams (never pay before viewing).",
+   "source": "marktplaats",
+   "type": "apartment",
+   "two_people": null,
+   "utilities_included": null,
+   "bedrooms": 2,
+   "key": "tehuurineindhoven70",
+   "links": [
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1534389123-appartement-te-huur-in-eindhoven-70-m2-3-kamers"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1534389135-appartement-te-huur-in-eindhoven-55-m2-2-kamers",
+   "id": "1534389135",
+   "title": "Appartement te huur in Eindhoven - 55 m² - 2 kamers",
+   "address": "Appartement te huur in Eindhoven - 55 m² - 2 kamers",
+   "price": 1600,
+   "price_text": "",
+   "size_m2": 55,
+   "rooms": 2,
+   "description": "Wilt u meer foto's bekijken of meer informatie ontvangen over deze woning? Op onze website vindt u uitgebreide woninginformatie, alle beschikbare foto's, huurprijs, huurvoorwaarden, beschikbaa",
+   "notes": "Marktplaats: often agencies; watch for scams (never pay before viewing).",
+   "source": "marktplaats",
+   "type": "apartment",
+   "two_people": null,
+   "utilities_included": null,
+   "bedrooms": 1,
+   "key": "tehuurineindhoven55",
+   "links": [
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1534389135-appartement-te-huur-in-eindhoven-55-m2-2-kamers"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1534389150-appartement-te-huur-in-eindhoven-37-m2-2-kamers",
+   "id": "1534389150",
+   "title": "Appartement te huur in Eindhoven - 37 m² - 2 kamers",
+   "address": "Appartement te huur in Eindhoven - 37 m² - 2 kamers",
+   "price": 1500,
+   "price_text": "",
+   "size_m2": 37,
+   "rooms": 2,
+   "description": "Wilt u meer foto's bekijken of meer informatie ontvangen over deze woning? Op onze website vindt u uitgebreide woninginformatie, alle beschikbare foto's, huurprijs, huurvoorwaarden, beschikbaa",
+   "notes": "Marktplaats: often agencies; watch for scams (never pay before viewing).",
+   "source": "marktplaats",
+   "type": "apartment",
+   "two_people": null,
+   "utilities_included": null,
+   "bedrooms": 1,
+   "key": "tehuurineindhoven37",
+   "links": [
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1534389150-appartement-te-huur-in-eindhoven-37-m2-2-kamers"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1534769818-appartement-te-huur-in-eindhoven-71-m2-2-kamers",
+   "id": "1534769818",
+   "title": "Appartement te huur in Eindhoven - 71 m² - 2 kamers",
+   "address": "Appartement te huur in Eindhoven - 71 m² - 2 kamers",
+   "price": 1599,
+   "price_text": "",
+   "size_m2": 71,
+   "rooms": 2,
+   "description": "Wilt u meer foto's bekijken of meer informatie ontvangen over deze woning? Op onze website vindt u uitgebreide woninginformatie, alle beschikbare foto's, huurprijs, huurvoorwaarden, beschikbaa",
+   "notes": "Marktplaats: often agencies; watch for scams (never pay before viewing).",
+   "source": "marktplaats",
+   "type": "apartment",
+   "two_people": null,
+   "utilities_included": null,
+   "bedrooms": 1,
+   "key": "tehuurineindhoven71",
+   "links": [
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1534769818-appartement-te-huur-in-eindhoven-71-m2-2-kamers"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1534705936-appartement-te-huur-in-eindhoven-61-m2-2-kamers",
+   "id": "1534705936",
+   "title": "Appartement te huur in Eindhoven - 61 m² - 2 kamers",
+   "address": "Appartement te huur in Eindhoven - 61 m² - 2 kamers",
+   "price": 1450,
+   "price_text": "",
+   "size_m2": 61,
+   "rooms": 2,
+   "description": "Wilt u meer foto's bekijken of meer informatie ontvangen over deze woning? Op onze website vindt u uitgebreide woninginformatie, alle beschikbare foto's, huurprijs, huurvoorwaarden, beschikbaa",
+   "notes": "Marktplaats: often agencies; watch for scams (never pay before viewing).",
+   "source": "marktplaats",
+   "type": "apartment",
+   "two_people": null,
+   "utilities_included": null,
+   "bedrooms": 1,
+   "key": "tehuurineindhoven61",
+   "links": [
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1534705936-appartement-te-huur-in-eindhoven-61-m2-2-kamers"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1534389131-appartement-te-huur-in-eindhoven-81-m2-1-kamer",
+   "id": "1534389131",
+   "title": "Appartement te huur in Eindhoven - 81 m² - 1 kamer",
+   "address": "Appartement te huur in Eindhoven - 81 m² - 1 kamer",
+   "price": 1200,
+   "price_text": "",
+   "size_m2": 81,
+   "rooms": 1,
+   "description": "Wilt u meer foto's bekijken of meer informatie ontvangen over deze woning? Op onze website vindt u uitgebreide woninginformatie, alle beschikbare foto's, huurprijs, huurvoorwaarden, beschikbaa",
+   "notes": "Marktplaats: often agencies; watch for scams (never pay before viewing).",
+   "source": "marktplaats",
+   "type": "apartment",
+   "two_people": null,
+   "utilities_included": null,
+   "bedrooms": 0,
+   "key": "tehuurineindhoven81",
+   "links": [
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1534389131-appartement-te-huur-in-eindhoven-81-m2-1-kamer"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1534389133-appartement-te-huur-in-eindhoven-80-m2-3-kamers",
+   "id": "1534389133",
+   "title": "Appartement te huur in Eindhoven - 80 m² - 3 kamers",
+   "address": "Appartement te huur in Eindhoven - 80 m² - 3 kamers",
+   "price": 1445,
+   "price_text": "",
+   "size_m2": 80,
+   "rooms": 3,
+   "description": "Wilt u meer foto's bekijken of meer informatie ontvangen over deze woning? Op onze website vindt u uitgebreide woninginformatie, alle beschikbare foto's, huurprijs, huurvoorwaarden, beschikbaa",
+   "notes": "Marktplaats: often agencies; watch for scams (never pay before viewing).",
+   "source": "marktplaats",
+   "type": "apartment",
+   "two_people": null,
+   "utilities_included": null,
+   "bedrooms": 2,
+   "key": "tehuurineindhoven80",
+   "links": [
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1534389133-appartement-te-huur-in-eindhoven-80-m2-3-kamers"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1534560960-appartement-te-huur-in-eindhoven-67-m2-2-kamers",
+   "id": "1534560960",
+   "title": "Appartement te huur in Eindhoven - 67 m² - 2 kamers",
+   "address": "Appartement te huur in Eindhoven - 67 m² - 2 kamers",
+   "price": 1575,
+   "price_text": "",
+   "size_m2": 67,
+   "rooms": 2,
+   "description": "Wilt u meer foto's bekijken of meer informatie ontvangen over deze woning? Op onze website vindt u uitgebreide woninginformatie, alle beschikbare foto's, huurprijs, huurvoorwaarden, beschikbaa",
+   "notes": "Marktplaats: often agencies; watch for scams (never pay before viewing).",
+   "source": "marktplaats",
+   "type": "apartment",
+   "two_people": null,
+   "utilities_included": null,
+   "bedrooms": 1,
+   "key": "tehuurineindhoven67",
+   "links": [
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1534560960-appartement-te-huur-in-eindhoven-67-m2-2-kamers"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1534389121-appartement-te-huur-in-eindhoven-85-m2-3-kamers",
+   "id": "1534389121",
+   "title": "Appartement te huur in Eindhoven - 85 m² - 3 kamers",
+   "address": "Appartement te huur in Eindhoven - 85 m² - 3 kamers",
+   "price": 1585,
+   "price_text": "",
+   "size_m2": 85,
+   "rooms": 3,
+   "description": "Wilt u meer foto's bekijken of meer informatie ontvangen over deze woning? Op onze website vindt u uitgebreide woninginformatie, alle beschikbare foto's, huurprijs, huurvoorwaarden, beschikbaa",
+   "notes": "Marktplaats: often agencies; watch for scams (never pay before viewing).",
+   "source": "marktplaats",
+   "type": "apartment",
+   "two_people": null,
+   "utilities_included": null,
+   "bedrooms": 2,
+   "key": "tehuurineindhoven85",
+   "links": [
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1534389121-appartement-te-huur-in-eindhoven-85-m2-3-kamers"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1534389136-appartement-te-huur-in-eindhoven-60-m2-2-kamers",
+   "id": "1534389136",
+   "title": "Appartement te huur in Eindhoven - 60 m² - 2 kamers",
+   "address": "Appartement te huur in Eindhoven - 60 m² - 2 kamers",
+   "price": 1495,
+   "price_text": "",
+   "size_m2": 60,
+   "rooms": 2,
+   "description": "Wilt u meer foto's bekijken of meer informatie ontvangen over deze woning? Op onze website vindt u uitgebreide woninginformatie, alle beschikbare foto's, huurprijs, huurvoorwaarden, beschikbaa",
+   "notes": "Marktplaats: often agencies; watch for scams (never pay before viewing).",
+   "source": "marktplaats",
+   "type": "apartment",
+   "two_people": null,
+   "utilities_included": null,
+   "bedrooms": 1,
+   "key": "tehuurineindhoven60",
+   "links": [
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1534389136-appartement-te-huur-in-eindhoven-60-m2-2-kamers"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1534389144-appartement-te-huur-in-eindhoven-57-m2-2-kamers",
+   "id": "1534389144",
+   "title": "Appartement te huur in Eindhoven - 57 m² - 2 kamers",
+   "address": "Appartement te huur in Eindhoven - 57 m² - 2 kamers",
+   "price": 1450,
+   "price_text": "",
+   "size_m2": 57,
+   "rooms": 2,
+   "description": "Wilt u meer foto's bekijken of meer informatie ontvangen over deze woning? Op onze website vindt u uitgebreide woninginformatie, alle beschikbare foto's, huurprijs, huurvoorwaarden, beschikbaa",
+   "notes": "Marktplaats: often agencies; watch for scams (never pay before viewing).",
+   "source": "marktplaats",
+   "type": "apartment",
+   "two_people": null,
+   "utilities_included": null,
+   "bedrooms": 1,
+   "key": "tehuurineindhoven57",
+   "links": [
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1534389144-appartement-te-huur-in-eindhoven-57-m2-2-kamers"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1534413478-appartement-te-huur-in-eindhoven-50-m2-3-kamers",
+   "id": "1534413478",
+   "title": "Appartement te huur in Eindhoven - 50 m² - 3 kamers",
+   "address": "Appartement te huur in Eindhoven - 50 m² - 3 kamers",
+   "price": 1400,
+   "price_text": "",
+   "size_m2": 50,
+   "rooms": 3,
+   "description": "Wilt u meer foto's bekijken of meer informatie ontvangen over deze woning? Op onze website vindt u uitgebreide woninginformatie, alle beschikbare foto's, huurprijs, huurvoorwaarden, beschikbaa",
+   "notes": "Marktplaats: often agencies; watch for scams (never pay before viewing).",
+   "source": "marktplaats",
+   "type": "apartment",
+   "two_people": null,
+   "utilities_included": null,
+   "bedrooms": 2,
+   "key": "tehuurineindhoven50",
+   "links": [
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1534413478-appartement-te-huur-in-eindhoven-50-m2-3-kamers"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1534389111-appartement-te-huur-in-eindhoven-101-m2-3-kamers",
+   "id": "1534389111",
+   "title": "Appartement te huur in Eindhoven - 101 m² - 3 kamers",
+   "address": "Appartement te huur in Eindhoven - 101 m² - 3 kamers",
+   "price": 1555,
+   "price_text": "",
+   "size_m2": 101,
+   "rooms": 3,
+   "description": "Wilt u meer foto's bekijken of meer informatie ontvangen over deze woning? Op onze website vindt u uitgebreide woninginformatie, alle beschikbare foto's, huurprijs, huurvoorwaarden, beschikbaa",
+   "notes": "Marktplaats: often agencies; watch for scams (never pay before viewing).",
+   "source": "marktplaats",
+   "type": "apartment",
+   "two_people": null,
+   "utilities_included": null,
+   "bedrooms": 2,
+   "key": "tehuurineindhoven101",
+   "links": [
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1534389111-appartement-te-huur-in-eindhoven-101-m2-3-kamers"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/m2470490825-te-huur-modern-chalet-nabij-tilburg-breda-eindhoven",
+   "id": "https://www.marktplaats.nl/v/huizen",
+   "title": "Te huur: modern chalet nabij Tilburg/Breda/Eindhoven",
+   "address": "Te huur: modern chalet nabij Tilburg/Breda/Eindhoven",
+   "price": null,
+   "price_text": "",
+   "size_m2": null,
+   "rooms": null,
+   "description": "Te huur: zgan en volledig ingericht chalet nabij tilburg/breda/eindhoven. Het chalet is modern afgewerkt en ideaal als tijdelijke woonruimte voor bijvoorbeeld een verbouwing, verhuizing, scheiding of ",
+   "notes": "Marktplaats: often agencies; watch for scams (never pay before viewing).",
+   "source": "marktplaats",
+   "type": "unknown",
+   "two_people": null,
+   "utilities_included": null,
+   "key": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/m2470490825-te-huur-modern-chalet-nabij-tilburg-breda-eindhoven",
+   "links": [
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/m2470490825-te-huur-modern-chalet-nabij-tilburg-breda-eindhoven"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1534389102-woonhuis-te-huur-in-eindhoven-145-m2-4-kamers",
+   "id": "1534389102",
+   "title": "Woonhuis te huur in Eindhoven - 145 m² - 4 kamers",
+   "address": "Woonhuis te huur in Eindhoven - 145 m² - 4 kamers",
+   "price": 1450,
+   "price_text": "",
+   "size_m2": 145,
+   "rooms": 4,
+   "description": "Wilt u meer foto's bekijken of meer informatie ontvangen over deze woning? Op onze website vindt u uitgebreide woninginformatie, alle beschikbare foto's, huurprijs, huurvoorwaarden, beschikbaa",
+   "notes": "Marktplaats: often agencies; watch for scams (never pay before viewing).",
+   "source": "marktplaats",
+   "type": "house",
+   "two_people": null,
+   "utilities_included": null,
+   "bedrooms": 3,
+   "key": "woonhuistehuurineindhoven145",
+   "links": [
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1534389102-woonhuis-te-huur-in-eindhoven-145-m2-4-kamers"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.wooniezie.nl/aanbod/nu-te-huur/te-huur/details/157407-sibeliuslaan-193-eindhoven",
+   "id": "157407",
+   "title": "Sibeliuslaan 193",
+   "address": "Sibeliuslaan 193, 5654 CT Eindhoven",
+   "price": 778,
+   "price_text": "total rent €778.84 (net €713.02), excl. utilities",
+   "utilities_included": false,
+   "size_m2": 84,
+   "bedrooms": 2,
+   "dwelling_type": "Appartement met lift",
+   "available": "2026-12-23",
+   "description": "",
+   "notes": "Wooniezie social/regulated housing, allocated by registration time. Closes 2026-12-07 23:55. Registration required. Label: Seniorenwoning.",
+   "source": "wooniezie",
+   "type": "apartment",
+   "two_people": "likely",
+   "key": "sibeliuslaan193",
+   "links": [
+    {
+     "source": "wooniezie",
+     "url": "https://www.wooniezie.nl/aanbod/nu-te-huur/te-huur/details/157407-sibeliuslaan-193-eindhoven"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.wooniezie.nl/aanbod/nu-te-huur/te-huur/details/157408-mariavanbourgondilaan-384-eindhoven",
+   "id": "157408",
+   "title": "Maria van Bourgondiëlaan 384",
+   "address": "Maria van Bourgondiëlaan 384, 5616 EE Eindhoven",
+   "price": 1353,
+   "price_text": "total rent €1353.18 (net €1140), excl. utilities",
+   "utilities_included": false,
+   "size_m2": 68,
+   "bedrooms": 2,
+   "dwelling_type": "Appartement met lift",
+   "available": "2027-01-15",
+   "description": "",
+   "notes": "Wooniezie social/regulated housing, allocated by registration time. Closes 2026-12-07 23:55. Registration required. Label: Seniorenwoning.",
+   "source": "wooniezie",
+   "type": "apartment",
+   "two_people": "likely",
+   "key": "mariavanbourgondilaan384",
+   "links": [
+    {
+     "source": "wooniezie",
+     "url": "https://www.wooniezie.nl/aanbod/nu-te-huur/te-huur/details/157408-mariavanbourgondilaan-384-eindhoven"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.wooniezie.nl/aanbod/nu-te-huur/te-huur/details/157381-wegastraat-79-eindhoven",
+   "id": "157381",
+   "title": "Wegastraat 79",
+   "address": "Wegastraat 79, 5632 GL Eindhoven",
+   "price": 495,
+   "price_text": "total rent €495.27 (net €475.98), excl. utilities",
+   "utilities_included": false,
+   "size_m2": 0,
+   "bedrooms": 4,
+   "dwelling_type": "Eengezinswoning",
+   "available": "2027-01-05",
+   "description": "",
+   "notes": "Wooniezie social/regulated housing, allocated by registration time. Closes 2026-12-09 23:55. Registration required. Label: DeelWonen advertentie .",
+   "source": "wooniezie",
+   "type": "apartment",
+   "two_people": "likely",
+   "key": "wegastraat79",
+   "links": [
+    {
+     "source": "wooniezie",
+     "url": "https://www.wooniezie.nl/aanbod/nu-te-huur/te-huur/details/157381-wegastraat-79-eindhoven"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.wooniezie.nl/aanbod/nu-te-huur/te-huur/details/157410-gasthuisstraat-655-eindhoven",
+   "id": "157410",
+   "title": "Gasthuisstraat 655",
+   "address": "Gasthuisstraat 655, 5614 AX Eindhoven",
+   "price": 1206,
+   "price_text": "total rent €1206.16 (net €713.02), excl. utilities",
+   "utilities_included": false,
+   "size_m2": 65,
+   "bedrooms": 1,
+   "dwelling_type": "Appartement met lift",
+   "available": "2027-01-15",
+   "description": "",
+   "notes": "Wooniezie social/regulated housing, allocated by registration time. Closes 2026-12-10 11:55. Registration required. Label: voorrang 'van Groot naar Beter'.",
+   "source": "wooniezie",
+   "type": "apartment",
+   "two_people": "likely",
+   "key": "gasthuisstraat655",
+   "links": [
+    {
+     "source": "wooniezie",
+     "url": "https://www.wooniezie.nl/aanbod/nu-te-huur/te-huur/details/157410-gasthuisstraat-655-eindhoven"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://housinganywhere.com/room/ut1737544/nl/Eindhoven/woenselse-markt",
+   "id": "https://housinganywhere.com/room/ut1737544/nl/Eindhoven/woenselse-markt",
+   "title": "Flexible cancellation 8 Apartment in Woenselse Markt, Eindhoven 4.8 (12) 70 m² • 2 Bedrooms €2800 /month, incl. utilitie",
+   "address": "Flexible cancellation 8 Apartment in Woenselse Markt, Eindhoven 4.8 (12) 70 m² • 2 Bedrooms €2800 /month, incl. utilitie",
+   "price": 2800,
+   "price_text": "Flexible cancellation 8 Apartment in Woenselse Markt, Eindhoven 4.8 (12) 70 m² • 2 Bedrooms €2800 /month, incl. utilities Available now",
+   "size_m2": 70,
+   "source": "housinganywhere",
+   "type": "apartment",
+   "two_people": null,
+   "utilities_included": true,
+   "key": "flexiblecancellation8",
+   "links": [
+    {
+     "source": "housinganywhere",
+     "url": "https://housinganywhere.com/room/ut1737544/nl/Eindhoven/woenselse-markt"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://housinganywhere.com/room/ut1688386/nl/Eindhoven/jan-de-oudestraat",
+   "id": "https://housinganywhere.com/room/ut1688386/nl/Eindhoven/jan-de-oudestraat",
+   "title": "Tenant-verified 2 Apartment in Jan de Oudestraat, Eindhoven 5 (1) 40 m² • 1 bedroom €2250 /month, incl. utilities Availa",
+   "address": "Tenant-verified 2 Apartment in Jan de Oudestraat, Eindhoven 5 (1) 40 m² • 1 bedroom €2250 /month, incl. utilities Availa",
+   "price": 2250,
+   "price_text": "Tenant-verified 2 Apartment in Jan de Oudestraat, Eindhoven 5 (1) 40 m² • 1 bedroom €2250 /month, incl. utilities Available from 16 May 2027",
+   "size_m2": 40,
+   "source": "housinganywhere",
+   "type": "apartment",
+   "two_people": null,
+   "utilities_included": true,
+   "key": "tenantverified2",
+   "links": [
+    {
+     "source": "housinganywhere",
+     "url": "https://housinganywhere.com/room/ut1688386/nl/Eindhoven/jan-de-oudestraat"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://housinganywhere.com/room/ut1704628/nl/Eindhoven/strijlant",
+   "id": "https://housinganywhere.com/room/ut1704628/nl/Eindhoven/strijlant",
+   "title": "Tenant-verified 5 House in Strijlant, Eindhoven 5 (1) 140 m² • 4 Bedrooms €3250 /month, incl. utilities Available from 1",
+   "address": "Tenant-verified 5 House in Strijlant, Eindhoven 5 (1) 140 m² • 4 Bedrooms €3250 /month, incl. utilities Available from 1",
+   "price": 3250,
+   "price_text": "Tenant-verified 5 House in Strijlant, Eindhoven 5 (1) 140 m² • 4 Bedrooms €3250 /month, incl. utilities Available from 1 May 2027",
+   "size_m2": 140,
+   "source": "housinganywhere",
+   "type": "house",
+   "two_people": null,
+   "utilities_included": true,
+   "key": "tenantverified5",
+   "links": [
+    {
+     "source": "housinganywhere",
+     "url": "https://housinganywhere.com/room/ut1704628/nl/Eindhoven/strijlant"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.iamexpat.nl/housing/rental-properties/eindhoven/apartment/rDiFXCtwCFjzJACvRj7p97",
+   "id": "https://www.iamexpat.nl/housing/rental-properties/eindhoven/apartment/rDiFXCtwCFjzJACvRj7p97",
+   "title": "Apartment Eindhoven 22m2 Yes € 1.900 per month",
+   "address": "Apartment Eindhoven 22m2 Yes € 1.900 per month",
+   "price": 1900,
+   "price_text": "Apartment Eindhoven 22m2 Yes € 1.900 per month",
+   "size_m2": 22,
+   "source": "iamexpat",
+   "type": "apartment",
+   "two_people": null,
+   "utilities_included": null,
+   "key": "eindhoven22",
+   "links": [
+    {
+     "source": "iamexpat",
+     "url": "https://www.iamexpat.nl/housing/rental-properties/eindhoven/apartment/rDiFXCtwCFjzJACvRj7p97"
+    },
+    {
+     "source": "iamexpat",
+     "url": "https://www.iamexpat.nl/housing/rental-properties/eindhoven/apartment/sKYd1ioxSAxmFp6g1GqARp"
+    },
+    {
+     "source": "iamexpat",
+     "url": "https://www.iamexpat.nl/housing/rental-properties/eindhoven/apartment/3VQLPpQqspthZR8XCKaRM2"
+    },
+    {
+     "source": "iamexpat",
+     "url": "https://www.iamexpat.nl/housing/rental-properties/eindhoven/apartment/4DkwAxXTfgGa4V19JjSRR2"
+    },
+    {
+     "source": "iamexpat",
+     "url": "https://www.iamexpat.nl/housing/rental-properties/eindhoven/apartment/hDBctoJjHzPyoWZ6bBc1k3"
+    },
+    {
+     "source": "iamexpat",
+     "url": "https://www.iamexpat.nl/housing/rental-properties/eindhoven/apartment/nw4YrPJVujfpECzg7JBwEK"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.iamexpat.nl/housing/rental-properties/eindhoven/apartment/5tHQukfdtXydCCnovdBpHG",
+   "id": "https://www.iamexpat.nl/housing/rental-properties/eindhoven/apartment/5tHQukfdtXydCCnovdBpHG",
+   "title": "Apartment Eindhoven 18m2 Yes € 1.900 per month",
+   "address": "Apartment Eindhoven 18m2 Yes € 1.900 per month",
+   "price": 1900,
+   "price_text": "Apartment Eindhoven 18m2 Yes € 1.900 per month",
+   "size_m2": 18,
+   "source": "iamexpat",
+   "type": "apartment",
+   "two_people": null,
+   "utilities_included": null,
+   "key": "eindhoven18",
+   "links": [
+    {
+     "source": "iamexpat",
+     "url": "https://www.iamexpat.nl/housing/rental-properties/eindhoven/apartment/5tHQukfdtXydCCnovdBpHG"
+    },
+    {
+     "source": "iamexpat",
+     "url": "https://www.iamexpat.nl/housing/rental-properties/eindhoven/apartment/eN8mCBowGTR7c9QsbiWk7h"
+    },
+    {
+     "source": "iamexpat",
+     "url": "https://www.iamexpat.nl/housing/rental-properties/eindhoven/apartment/aSPPNt9giFKWS43SqcXCSm"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.iamexpat.nl/housing/rental-properties/eindhoven/apartment/ifRauGjc3ZMDqstwkvgbmh",
+   "id": "https://www.iamexpat.nl/housing/rental-properties/eindhoven/apartment/ifRauGjc3ZMDqstwkvgbmh",
+   "title": "Apartment Eindhoven 15m2 Yes € 1.520 per month",
+   "address": "Apartment Eindhoven 15m2 Yes € 1.520 per month",
+   "price": 1520,
+   "price_text": "Apartment Eindhoven 15m2 Yes € 1.520 per month",
+   "size_m2": 15,
+   "source": "iamexpat",
+   "type": "apartment",
+   "two_people": null,
+   "utilities_included": null,
+   "key": "eindhoven15",
+   "links": [
+    {
+     "source": "iamexpat",
+     "url": "https://www.iamexpat.nl/housing/rental-properties/eindhoven/apartment/ifRauGjc3ZMDqstwkvgbmh"
+    },
+    {
+     "source": "iamexpat",
+     "url": "https://www.iamexpat.nl/housing/rental-properties/eindhoven/apartment/iYtECW5qGVVPkrRAq2ZPBG"
+    },
+    {
+     "source": "iamexpat",
+     "url": "https://www.iamexpat.nl/housing/rental-properties/eindhoven/apartment/nWMyu6UCNdZaszsvoSwnhh"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.iamexpat.nl/housing/rental-properties/eindhoven/apartment/56BY96QEBRCpv2GBiAVpFg",
+   "id": "https://www.iamexpat.nl/housing/rental-properties/eindhoven/apartment/56BY96QEBRCpv2GBiAVpFg",
+   "title": "Apartment Eindhoven 80m2 1 Yes € 1.250 per month",
+   "address": "Apartment Eindhoven 80m2 1 Yes € 1.250 per month",
+   "price": 1250,
+   "price_text": "Apartment Eindhoven 80m2 1 Yes € 1.250 per month",
+   "size_m2": 80,
+   "source": "iamexpat",
+   "type": "apartment",
+   "two_people": null,
+   "utilities_included": null,
+   "key": "eindhoven80",
+   "links": [
+    {
+     "source": "iamexpat",
+     "url": "https://www.iamexpat.nl/housing/rental-properties/eindhoven/apartment/56BY96QEBRCpv2GBiAVpFg"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.iamexpat.nl/housing/rental-properties/eindhoven/apartment/u4jye8WWJSZSkWfbS5BF2x",
+   "id": "https://www.iamexpat.nl/housing/rental-properties/eindhoven/apartment/u4jye8WWJSZSkWfbS5BF2x",
+   "title": "Apartment Eindhoven 70m2 2 Yes € 2.800 per month",
+   "address": "Apartment Eindhoven 70m2 2 Yes € 2.800 per month",
+   "price": 2800,
+   "price_text": "Apartment Eindhoven 70m2 2 Yes € 2.800 per month",
+   "size_m2": 70,
+   "source": "iamexpat",
+   "type": "apartment",
+   "two_people": null,
+   "utilities_included": null,
+   "key": "eindhoven70",
+   "links": [
+    {
+     "source": "iamexpat",
+     "url": "https://www.iamexpat.nl/housing/rental-properties/eindhoven/apartment/u4jye8WWJSZSkWfbS5BF2x"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.iamexpat.nl/housing/rental-properties/eindhoven/house/iioYnP5F6LZHFXqpAqvWmM",
+   "id": "https://www.iamexpat.nl/housing/rental-properties/eindhoven/house/iioYnP5F6LZHFXqpAqvWmM",
+   "title": "House Eindhoven 160m2 4 Yes € 4.500 per month",
+   "address": "House Eindhoven 160m2 4 Yes € 4.500 per month",
+   "price": 4500,
+   "price_text": "House Eindhoven 160m2 4 Yes € 4.500 per month",
+   "size_m2": 160,
+   "source": "iamexpat",
+   "type": "house",
+   "two_people": null,
+   "utilities_included": null,
+   "key": "eindhoven160",
+   "links": [
+    {
+     "source": "iamexpat",
+     "url": "https://www.iamexpat.nl/housing/rental-properties/eindhoven/house/iioYnP5F6LZHFXqpAqvWmM"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.iamexpat.nl/housing/rental-properties/eindhoven/apartment/dEP7WRUZTVXBf8ZeXdUj9U",
+   "id": "https://www.iamexpat.nl/housing/rental-properties/eindhoven/apartment/dEP7WRUZTVXBf8ZeXdUj9U",
+   "title": "Apartment Eindhoven 45m2 Yes € 1.650 per month",
+   "address": "Apartment Eindhoven 45m2 Yes € 1.650 per month",
+   "price": 1650,
+   "price_text": "Apartment Eindhoven 45m2 Yes € 1.650 per month",
+   "size_m2": 45,
+   "source": "iamexpat",
+   "type": "apartment",
+   "two_people": null,
+   "utilities_included": null,
+   "key": "eindhoven45",
+   "links": [
+    {
+     "source": "iamexpat",
+     "url": "https://www.iamexpat.nl/housing/rental-properties/eindhoven/apartment/dEP7WRUZTVXBf8ZeXdUj9U"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.iamexpat.nl/housing/rental-properties/eindhoven/apartment/dDTPVT83SqZWEwYHb2AhiU",
+   "id": "https://www.iamexpat.nl/housing/rental-properties/eindhoven/apartment/dDTPVT83SqZWEwYHb2AhiU",
+   "title": "Apartment Eindhoven 84m2 3 Yes € 3.400 per month",
+   "address": "Apartment Eindhoven 84m2 3 Yes € 3.400 per month",
+   "price": 3400,
+   "price_text": "Apartment Eindhoven 84m2 3 Yes € 3.400 per month",
+   "size_m2": 84,
+   "source": "iamexpat",
+   "type": "apartment",
+   "two_people": null,
+   "utilities_included": null,
+   "key": "eindhoven84",
+   "links": [
+    {
+     "source": "iamexpat",
+     "url": "https://www.iamexpat.nl/housing/rental-properties/eindhoven/apartment/dDTPVT83SqZWEwYHb2AhiU"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.iamexpat.nl/housing/rental-properties/eindhoven/house/4TMw4UPTqfDQmuU4DGRNFz",
+   "id": "https://www.iamexpat.nl/housing/rental-properties/eindhoven/house/4TMw4UPTqfDQmuU4DGRNFz",
+   "title": "House Eindhoven 140m2 4 Yes € 3.250 per month",
+   "address": "House Eindhoven 140m2 4 Yes € 3.250 per month",
+   "price": 3250,
+   "price_text": "House Eindhoven 140m2 4 Yes € 3.250 per month",
+   "size_m2": 140,
+   "source": "iamexpat",
+   "type": "house",
+   "two_people": null,
+   "utilities_included": null,
+   "key": "eindhoven140",
+   "links": [
+    {
+     "source": "iamexpat",
+     "url": "https://www.iamexpat.nl/housing/rental-properties/eindhoven/house/4TMw4UPTqfDQmuU4DGRNFz"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.iamexpat.nl/housing/rental-properties/eindhoven/house/v8v5U4G56f76DgWEVpEcgw",
+   "id": "https://www.iamexpat.nl/housing/rental-properties/eindhoven/house/v8v5U4G56f76DgWEVpEcgw",
+   "title": "House Eindhoven 100m2 1 Yes € 650 per month",
+   "address": "House Eindhoven 100m2 1 Yes € 650 per month",
+   "price": 650,
+   "price_text": "House Eindhoven 100m2 1 Yes € 650 per month",
+   "size_m2": 100,
+   "source": "iamexpat",
+   "type": "house",
+   "two_people": null,
+   "utilities_included": null,
+   "key": "eindhoven100",
+   "links": [
+    {
+     "source": "iamexpat",
+     "url": "https://www.iamexpat.nl/housing/rental-properties/eindhoven/house/v8v5U4G56f76DgWEVpEcgw"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.iamexpat.nl/housing/rental-properties/eindhoven/apartment/wt4QUGfBoKscbuR6rxs2Ak",
+   "id": "https://www.iamexpat.nl/housing/rental-properties/eindhoven/apartment/wt4QUGfBoKscbuR6rxs2Ak",
+   "title": "Apartment Eindhoven 50m2 1 Yes € 2.250 per month",
+   "address": "Apartment Eindhoven 50m2 1 Yes € 2.250 per month",
+   "price": 2250,
+   "price_text": "Apartment Eindhoven 50m2 1 Yes € 2.250 per month",
+   "size_m2": 50,
+   "source": "iamexpat",
+   "type": "apartment",
+   "two_people": null,
+   "utilities_included": null,
+   "key": "eindhoven50",
+   "links": [
+    {
+     "source": "iamexpat",
+     "url": "https://www.iamexpat.nl/housing/rental-properties/eindhoven/apartment/wt4QUGfBoKscbuR6rxs2Ak"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.iamexpat.nl/housing/rental-properties/eindhoven/apartment/jzHoJEsYvNf9xJMuPm3JpQ",
+   "id": "https://www.iamexpat.nl/housing/rental-properties/eindhoven/apartment/jzHoJEsYvNf9xJMuPm3JpQ",
+   "title": "Apartment Eindhoven 40m2 1 Yes € 2.250 per month",
+   "address": "Apartment Eindhoven 40m2 1 Yes € 2.250 per month",
+   "price": 2250,
+   "price_text": "Apartment Eindhoven 40m2 1 Yes € 2.250 per month",
+   "size_m2": 40,
+   "source": "iamexpat",
+   "type": "apartment",
+   "two_people": null,
+   "utilities_included": null,
+   "key": "eindhoven40",
+   "links": [
+    {
+     "source": "iamexpat",
+     "url": "https://www.iamexpat.nl/housing/rental-properties/eindhoven/apartment/jzHoJEsYvNf9xJMuPm3JpQ"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  },
+  {
+   "url": "https://househunting.nl/woningaanbod/434db2df-373b-41ad-8981-b03c3ce60eeb-heezerweg-eindhoven/",
+   "id": "https://househunting.nl/woningaanbod/434db2df-373b-41ad-8981-b03c3ce60eeb-heezerweg-eindhoven/",
+   "title": "434db2df 373b 41ad 8981 b03c3ce60eeb heezerweg eindhoven",
+   "address": "434db2df 373b 41ad 8981 b03c3ce60eeb heezerweg eindhoven",
+   "price": 1995,
+   "price_text": "Heezerweg Eindhoven €1995,- /mnd MEER INFO HouseHunting Eindhoven Eindhoven",
+   "size_m2": null,
+   "source": "househunting",
+   "type": "unknown",
+   "two_people": null,
+   "utilities_included": null,
+   "key": "https://househunting.nl/woningaanbod/434db2df-373b-41ad-8981-b03c3ce60eeb-heezerweg-eindhoven/",
+   "links": [
+    {
+     "source": "househunting",
+     "url": "https://househunting.nl/woningaanbod/434db2df-373b-41ad-8981-b03c3ce60eeb-heezerweg-eindhoven/"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2026-12-07T16:34+00:00",
+   "active": true
+  }
+ ]
+}
