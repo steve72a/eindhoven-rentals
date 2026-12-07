@@ -20,6 +20,9 @@ def wooniezie(s, cache):
             continue
         if (o.get("dwellingType") or {}).get("categorie") not in (None, "woning"):
             continue  # parking, storage, business
+        label = ((o.get("actionLabel") or {}).get("localizedLabel") or "").lower()
+        if "deelwonen" in label or "senior" in label or "55+" in label or (o.get("aantalMedebewoners") or 0) > 0:
+            continue  # shared housing / seniors-only: not for this search
         oid = o.get("id")
         key = o.get("urlKey") or str(oid)
         street = f"{o.get('street','')} {o.get('houseNumber','')}{o.get('houseNumberAddition') or ''}".strip()
