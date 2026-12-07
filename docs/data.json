@@ -2,9 +2,9 @@
  "updated": "2026-12-07T17:42+00:00",
  "health": {
   "kamernet": {
-   "status": "dropped",
+   "status": "ok",
    "count": 21,
-   "avg": 66.5
+   "avg": null
   },
   "marktplaats": {
    "status": "ok",
@@ -12,9 +12,9 @@
    "avg": 13.2
   },
   "wooniezie": {
-   "status": "dropped",
+   "status": "ok",
    "count": 1,
-   "avg": 2.5
+   "avg": null
   },
   "housinganywhere": {
    "status": "ok",
