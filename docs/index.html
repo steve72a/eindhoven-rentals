@@ -40,6 +40,10 @@
   .links a { margin-right:10px; font-size:13px; color:var(--blue); }
   details { font-size:13px; color:var(--mute); }
   .count { padding:0 20px; font-size:13px; color:var(--mute); }
+  .mystatus { margin-top:8px; font-size:13px; }
+  .card.st-potential { border-color:var(--amber); border-width:2px; }
+  .card.st-contacted { border-color:var(--green); border-width:2px; }
+  .card.st-no { opacity:.45; }
 </style>
 </head>
 <body>
@@ -63,6 +67,15 @@
       <option value="yes">Confirmed only</option>
       <option value="all">Show all</option>
     </select></label>
+  <label>My status
+    <select id="status">
+      <option value="hideNo" selected>All except "Not interested"</option>
+      <option value="all">All</option>
+      <option value="none">Not reviewed yet</option>
+      <option value="potential">Potential</option>
+      <option value="contacted">Contacted</option>
+      <option value="no">Not interested</option>
+    </select></label>
   <label><input type="checkbox" id="onlyNew"> new in last 48h</label>
   <label><input type="checkbox" id="showGone"> show removed</label>
   <label>Sort
@@ -78,6 +91,13 @@
 
 <script>
 let DATA = null;
+const STATUS_KEY = "listingStatus";
+let STATUS = JSON.parse(localStorage.getItem(STATUS_KEY) || "{}");
+function setStatus(key, val) {
+  if (val) STATUS[key] = val; else delete STATUS[key];
+  localStorage.setItem(STATUS_KEY, JSON.stringify(STATUS));
+  render();
+}
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const ago = iso => { const h = (Date.now() - new Date(iso)) / 36e5;
@@ -86,7 +106,7 @@ const ago = iso => { const h = (Date.now() - new Date(iso)) / 36e5;
 function render() {
   const max = +$("maxPrice").value || 99999, slack = $("slack").checked ? 150 : 0;
   const types = $("type").value, two = $("two").value;
-  const onlyNew = $("onlyNew").checked, showGone = $("showGone").checked;
+  const onlyNew = $("onlyNew").checked, showGone = $("showGone").checked, st = $("status").value;
   let rows = DATA.listings.filter(l => {
     if (!showGone && l.active === false) return false;
     if (l.price) {
@@ -96,6 +116,9 @@ function render() {
     if (types !== "all" && !types.split(",").includes(l.type || "unknown")) return false;
     if (two === "notno" && l.two_people === false) return false;
     if (two === "yes" && l.two_people !== true) return false;
+    const my = STATUS[l.key] || "none";
+    if (st === "hideNo" && my === "no") return false;
+    if (!["hideNo", "all"].includes(st) && my !== st) return false;
     if (onlyNew && (Date.now() - new Date(l.first_seen)) > 48 * 36e5) return false;
     return true;
   });
@@ -113,7 +136,9 @@ function render() {
     const ut = l.utilities_included === true ? '<span class="tag yes">incl. utilities</span>'
              : l.utilities_included === false ? '<span class="tag maybe">excl. utilities</span>'
              : '<span class="tag">utilities ?</span>';
-    return `<div class="card ${l.active === false ? "gone" : ""}">
+    const my = STATUS[l.key] || "";
+    const opt = (v, t) => `<option value="${v}" ${my === v ? "selected" : ""}>${t}</option>`;
+    return `<div class="card ${l.active === false ? "gone" : ""} ${my ? "st-" + my : ""}">
       <div class="top"><div class="price">${l.price ? "€" + l.price : "€ ?"}</div>
         <div class="meta">${l.size_m2 ? l.size_m2 + " m²" : ""}${l.bedrooms != null ? " · " + l.bedrooms + " bed" : ""}</div></div>
       <div class="title">${esc(l.title || l.address)}</div>
@@ -126,9 +151,13 @@ function render() {
       <div class="meta">First seen ${ago(l.first_seen)}${l.available ? " · available " + esc(l.available) : ""}${l.agent ? " · " + esc(l.agent) : ""}</div>
       ${l.notes ? `<div class="meta">${esc(l.notes)}</div>` : ""}
       <div class="links">${(l.links || [{source:l.source,url:l.url}]).map(x => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.source)} ↗</a>`).join("")}</div>
+      <div class="mystatus">My status: <select data-key="${esc(l.key)}" class="st">
+        ${opt("", "—")}${opt("potential", "Potential")}${opt("contacted", "Contacted")}${opt("no", "Not interested")}</select></div>
       ${l.description ? `<details><summary>Description</summary>${esc(l.description)}</details>` : ""}
     </div>`;
   }).join("");
+  document.querySelectorAll("select.st").forEach(el =>
+    el.addEventListener("change", e => setStatus(e.target.dataset.key, e.target.value)));
 }
 
 fetch("data.json?" + Date.now()).then(r => r.json()).then(d => {
@@ -136,7 +165,7 @@ fetch("data.json?" + Date.now()).then(r => r.json()).then(d => {
   $("updated").textContent = `Updated ${new Date(d.updated).toLocaleString("en-GB", {timeZone:"Europe/Amsterdam"})} · ${d.listings.filter(l => l.active !== false).length} active listings tracked`;
   $("health").innerHTML = "Sources: " + Object.entries(d.health).map(([n, h]) =>
     `<span class="${h.status === "ok" ? "" : "bad"}" title="${esc(h.error || "")}">${h.status === "ok" ? "✓" : "⚠"} ${n} ${h.count}${h.status !== "ok" ? " (" + h.status + ")" : ""}</span>`).join("");
-  ["maxPrice","slack","type","two","onlyNew","showGone","sort"].forEach(id => $(id).addEventListener("input", render));
+  ["maxPrice","slack","type","two","status","onlyNew","showGone","sort"].forEach(id => $(id).addEventListener("input", render));
   render();
 });
 </script>
