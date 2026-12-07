@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Eindhoven rentals</title>
+<style>
+  :root { --bg:#fafaf8; --card:#fff; --ink:#1f2328; --mute:#6b7280; --line:#e5e7eb;
+          --green:#15803d; --red:#b91c1c; --amber:#b45309; --blue:#1d4ed8; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#141414; --card:#1e1e1e; --ink:#e8e8e8; --mute:#9ca3af; --line:#333;
+            --green:#4ade80; --red:#f87171; --amber:#fbbf24; --blue:#93c5fd; } }
+  * { box-sizing:border-box; }
+  body { margin:0; font:15px/1.45 system-ui, -apple-system, Segoe UI, sans-serif; background:var(--bg); color:var(--ink); }
+  header { padding:16px 20px 8px; }
+  h1 { margin:0; font-size:22px; }
+  .sub { color:var(--mute); font-size:13px; }
+  .filters { display:flex; flex-wrap:wrap; gap:10px 18px; padding:10px 20px; border-bottom:1px solid var(--line);
+             position:sticky; top:0; background:var(--bg); z-index:2; align-items:center; }
+  .filters label { font-size:13px; white-space:nowrap; }
+  .filters input[type=number] { width:80px; }
+  select, input { background:var(--card); color:var(--ink); border:1px solid var(--line); border-radius:6px; padding:3px 6px; }
+  .health { padding:6px 20px; font-size:12px; color:var(--mute); }
+  .health span { margin-right:10px; white-space:nowrap; }
+  .bad { color:var(--red); font-weight:600; }
+  main { padding:12px 20px 40px; display:grid; gap:10px; grid-template-columns:repeat(auto-fill,minmax(320px,1fr)); }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px 14px; }
+  .card.gone { opacity:.5; }
+  .top { display:flex; justify-content:space-between; gap:8px; align-items:baseline; }
+  .price { font-size:20px; font-weight:700; }
+  .title { font-weight:600; margin:2px 0 4px; }
+  .meta { color:var(--mute); font-size:13px; }
+  .tags { margin:6px 0; display:flex; flex-wrap:wrap; gap:5px; }
+  .tag { font-size:12px; border:1px solid var(--line); border-radius:99px; padding:1px 8px; }
+  .yes { color:var(--green); border-color:var(--green); }
+  .no { color:var(--red); border-color:var(--red); }
+  .maybe { color:var(--amber); border-color:var(--amber); }
+  .new { background:var(--blue); color:#fff; border-color:var(--blue); }
+  .links a { margin-right:10px; font-size:13px; color:var(--blue); }
+  details { font-size:13px; color:var(--mute); }
+  .count { padding:0 20px; font-size:13px; color:var(--mute); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Eindhoven rentals</h1>
+  <div class="sub" id="updated">Loading…</div>
+</header>
+<div class="filters">
+  <label>Max rent € <input type="number" id="maxPrice" value="1400" step="50"></label>
+  <label><input type="checkbox" id="slack" checked> include up to +€150 if utilities are excluded/unclear</label>
+  <label>Type
+    <select id="type">
+      <option value="studio,apartment,unknown" selected>Studio + apartment</option>
+      <option value="studio">Studio only</option>
+      <option value="apartment">Apartment only</option>
+      <option value="all">Everything (incl. rooms, houses)</option>
+    </select></label>
+  <label>For 2 people
+    <select id="two">
+      <option value="notno" selected>Hide "1 person only"</option>
+      <option value="yes">Confirmed only</option>
+      <option value="all">Show all</option>
+    </select></label>
+  <label><input type="checkbox" id="onlyNew"> new in last 48h</label>
+  <label><input type="checkbox" id="showGone"> show removed</label>
+  <label>Sort
+    <select id="sort">
+      <option value="new">Newest first</option>
+      <option value="price">Cheapest first</option>
+      <option value="size">Largest first</option>
+    </select></label>
+</div>
+<div class="health" id="health"></div>
+<div class="count" id="count"></div>
+<main id="list"></main>
+
+<script>
+let DATA = null;
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const ago = iso => { const h = (Date.now() - new Date(iso)) / 36e5;
+  return h < 1 ? "just now" : h < 24 ? Math.round(h) + "h ago" : Math.round(h/24) + "d ago"; };
+
+function render() {
+  const max = +$("maxPrice").value || 99999, slack = $("slack").checked ? 150 : 0;
+  const types = $("type").value, two = $("two").value;
+  const onlyNew = $("onlyNew").checked, showGone = $("showGone").checked;
+  let rows = DATA.listings.filter(l => {
+    if (!showGone && l.active === false) return false;
+    if (l.price) {
+      const lim = l.utilities_included === true ? max : max + slack;
+      if (l.price > lim) return false;
+    }
+    if (types !== "all" && !types.split(",").includes(l.type || "unknown")) return false;
+    if (two === "notno" && l.two_people === false) return false;
+    if (two === "yes" && l.two_people !== true) return false;
+    if (onlyNew && (Date.now() - new Date(l.first_seen)) > 48 * 36e5) return false;
+    return true;
+  });
+  const s = $("sort").value;
+  rows.sort((a, b) => s === "price" ? (a.price || 1e9) - (b.price || 1e9)
+                    : s === "size" ? (b.size_m2 || 0) - (a.size_m2 || 0)
+                    : (b.first_seen || "").localeCompare(a.first_seen || ""));
+  $("count").textContent = `${rows.length} listings match`;
+  $("list").innerHTML = rows.map(l => {
+    const isNew = (Date.now() - new Date(l.first_seen)) < 36 * 36e5;
+    const tp = l.two_people === true ? '<span class="tag yes">2 people OK</span>'
+             : l.two_people === false ? '<span class="tag no">1 person only</span>'
+             : l.two_people === "likely" ? '<span class="tag maybe">2 people likely</span>'
+             : '<span class="tag maybe">2 people: unclear</span>';
+    const ut = l.utilities_included === true ? '<span class="tag yes">incl. utilities</span>'
+             : l.utilities_included === false ? '<span class="tag maybe">excl. utilities</span>'
+             : '<span class="tag">utilities ?</span>';
+    return `<div class="card ${l.active === false ? "gone" : ""}">
+      <div class="top"><div class="price">${l.price ? "€" + l.price : "€ ?"}</div>
+        <div class="meta">${l.size_m2 ? l.size_m2 + " m²" : ""}${l.bedrooms != null ? " · " + l.bedrooms + " bed" : ""}</div></div>
+      <div class="title">${esc(l.title || l.address)}</div>
+      <div class="meta">${esc(l.address && l.address !== l.title ? l.address : "")}</div>
+      <div class="tags">${isNew ? '<span class="tag new">NEW</span>' : ""}
+        <span class="tag">${esc(l.type)}</span>${tp}${ut}
+        ${l.furnished ? `<span class="tag">${esc(l.furnished)}</span>` : ""}
+        ${l.active === false ? '<span class="tag no">removed</span>' : ""}
+        ${l.stale ? '<span class="tag maybe">source down, may be outdated</span>' : ""}</div>
+      <div class="meta">First seen ${ago(l.first_seen)}${l.available ? " · available " + esc(l.available) : ""}${l.agent ? " · " + esc(l.agent) : ""}</div>
+      ${l.notes ? `<div class="meta">${esc(l.notes)}</div>` : ""}
+      <div class="links">${(l.links || [{source:l.source,url:l.url}]).map(x => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.source)} ↗</a>`).join("")}</div>
+      ${l.description ? `<details><summary>Description</summary>${esc(l.description)}</details>` : ""}
+    </div>`;
+  }).join("");
+}
+
+fetch("data.json?" + Date.now()).then(r => r.json()).then(d => {
+  DATA = d;
+  $("updated").textContent = `Updated ${new Date(d.updated).toLocaleString("en-GB", {timeZone:"Europe/Amsterdam"})} · ${d.listings.filter(l => l.active !== false).length} active listings tracked`;
+  $("health").innerHTML = "Sources: " + Object.entries(d.health).map(([n, h]) =>
+    `<span class="${h.status === "ok" ? "" : "bad"}" title="${esc(h.error || "")}">${h.status === "ok" ? "✓" : "⚠"} ${n} ${h.count}${h.status !== "ok" ? " (" + h.status + ")" : ""}</span>`).join("");
+  ["maxPrice","slack","type","two","onlyNew","showGone","sort"].forEach(id => $(id).addEventListener("input", render));
+  render();
+});
+</script>
+</body>
+</html>
