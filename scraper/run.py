@@ -18,7 +18,6 @@ SOURCES = {
     "kamernet": kamernet.kamernet,
     "marktplaats": marktplaats.marktplaats,
     "wooniezie": api_sources.wooniezie,
-    "holland2stay": api_sources.holland2stay,
     **generic.SOURCES,
     "email_alerts": email_alerts.email_alerts,
 }

@@ -6,10 +6,9 @@ than the dedicated parsers, but it means a new listing on that site still
 shows up.
 """
 import re
-import json
 from urllib.parse import urljoin, urlparse
 from bs4 import BeautifulSoup
-from ..common import get, save_debug, parse_price, parse_int
+from ..common import get, save_debug, parse_price
 
 SKIP = re.compile(r"(contact|vestiging|about|over-ons|blog|news|nieuws|login|register|faq|privacy|"
                   r"cookie|vacature|verhuren|landlord|verhuurder|makelaars?/|real-estate-agent|"
@@ -78,11 +77,7 @@ SOURCES = {
     # Letting agencies (own websites)
     "househunting": make("househunting", "https://househunting.nl/woningaanbod/",
                          r"/woningaanbod/[0-9a-f-]{20,}", require_eindhoven="url"),
-    "friendlyhousing": make("friendlyhousing", "https://friendlyhousing.nl/woningaanbod/",
-                            r"/woningaanbod/h\d+", require_eindhoven="url"),
-    "stoit": make("stoit", "https://www.stoit.nl/huren/eindhoven/", r"stoit\.nl/(woningen|huren)/.+/.+"),
-    "holland2stay_page": make("holland2stay_page", "https://www.holland2stay.com/residences?city%5B0%5D=29",
-                              r"/residences/.+\.html", require_eindhoven=False),
 }
 # Not fetched directly (block automated requests; covered via email alerts): pararius, huurwoningen, funda.
-# Rotsvast lists via JavaScript and posts everything on Pararius.
+# Rotsvast, Friendly Housing, Stoit and Holland2Stay load listings with JavaScript; all of them
+# also publish on Pararius, which the email alerts cover.

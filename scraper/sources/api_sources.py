@@ -1,5 +1,4 @@
 """Sources that expose JSON: Wooniezie (ZIG portal) and Holland2Stay (GraphQL)."""
-import json
 from ..common import get, save_debug, parse_int
 
 
