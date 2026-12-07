@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-07T17:33+00:00",
+ "updated": "2026-12-07T17:42+00:00",
  "health": {
   "kamernet": {
-   "status": "ok",
-   "count": 66,
-   "avg": 66.7
+   "status": "dropped",
+   "count": 21,
+   "avg": 66.5
   },
   "marktplaats": {
    "status": "ok",
    "count": 11,
-   "avg": 14.0
+   "avg": 13.2
   },
   "wooniezie": {
    "status": "dropped",
    "count": 1,
-   "avg": 3.0
+   "avg": 2.5
   },
   "housinganywhere": {
    "status": "ok",
@@ -62,241 +62,7 @@
     }
    ],
    "first_seen": "2026-12-07T17:02+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
-   "active": true
-  },
-  {
-   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/bennekelstraat/room-2424039",
-   "id": "2424039",
-   "title": "Room Bennekelstraat",
-   "address": "Bennekelstraat, Eindhoven",
-   "price": 906,
-   "price_text": "incl. utilities",
-   "utilities_included": true,
-   "size_m2": 12,
-   "furnished": "Unfurnished",
-   "available": "2026-12-07",
-   "notes": "Kamernet: paid membership needed to reply.",
-   "source": "kamernet",
-   "type": "room",
-   "two_people": null,
-   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/bennekelstraat/room-2424039",
-   "links": [
-    {
-     "source": "kamernet",
-     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/bennekelstraat/room-2424039"
-    }
-   ],
-   "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
-   "active": true
-  },
-  {
-   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/kempensebaan/room-2423955",
-   "id": "2423955",
-   "title": "Room Kempensebaan",
-   "address": "Kempensebaan, Eindhoven",
-   "price": 1250,
-   "price_text": "incl. utilities",
-   "utilities_included": true,
-   "size_m2": 15,
-   "furnished": "Furnished",
-   "available": "2026-12-20",
-   "notes": "Kamernet: paid membership needed to reply.",
-   "source": "kamernet",
-   "type": "room",
-   "two_people": null,
-   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/kempensebaan/room-2423955",
-   "links": [
-    {
-     "source": "kamernet",
-     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/kempensebaan/room-2423955"
-    }
-   ],
-   "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
-   "active": true
-  },
-  {
-   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/klundertstraat/room-2423950",
-   "id": "2423950",
-   "title": "Room Klundertstraat",
-   "address": "Klundertstraat, Eindhoven",
-   "price": 550,
-   "price_text": "incl. utilities",
-   "utilities_included": true,
-   "size_m2": 12,
-   "furnished": "Furnished",
-   "available": "2027-02-01",
-   "notes": "Kamernet: paid membership needed to reply.",
-   "source": "kamernet",
-   "type": "room",
-   "two_people": null,
-   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/klundertstraat/room-2423950",
-   "links": [
-    {
-     "source": "kamernet",
-     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/klundertstraat/room-2423950"
-    }
-   ],
-   "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
-   "active": true
-  },
-  {
-   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/fuutlaan/room-2423838",
-   "id": "2423838",
-   "title": "Room Fuutlaan",
-   "address": "Fuutlaan, Eindhoven",
-   "price": 295,
-   "price_text": "incl. utilities",
-   "utilities_included": true,
-   "size_m2": 12,
-   "furnished": "Unfurnished",
-   "available": "2026-12-06",
-   "notes": "Kamernet: paid membership needed to reply.",
-   "source": "kamernet",
-   "type": "room",
-   "two_people": null,
-   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/fuutlaan/room-2423838",
-   "links": [
-    {
-     "source": "kamernet",
-     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/fuutlaan/room-2423838"
-    }
-   ],
-   "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
-   "active": true
-  },
-  {
-   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/kruisstraat/room-2423799",
-   "id": "2423799",
-   "title": "Room Kruisstraat",
-   "address": "Kruisstraat, Eindhoven",
-   "price": 850,
-   "price_text": "excl. utilities",
-   "utilities_included": false,
-   "size_m2": 35,
-   "furnished": "Furnished",
-   "available": "2027-02-01",
-   "notes": "Kamernet: paid membership needed to reply.",
-   "source": "kamernet",
-   "type": "room",
-   "two_people": null,
-   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/kruisstraat/room-2423799",
-   "links": [
-    {
-     "source": "kamernet",
-     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/kruisstraat/room-2423799"
-    }
-   ],
-   "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
-   "active": true
-  },
-  {
-   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/tongelresestraat/room-2423708",
-   "id": "2423708",
-   "title": "Room Tongelresestraat",
-   "address": "Tongelresestraat, Eindhoven",
-   "price": 475,
-   "price_text": "incl. utilities",
-   "utilities_included": true,
-   "size_m2": 14,
-   "furnished": "Furnished",
-   "available": "2027-01-01",
-   "notes": "Kamernet: paid membership needed to reply.",
-   "source": "kamernet",
-   "type": "room",
-   "two_people": null,
-   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/tongelresestraat/room-2423708",
-   "links": [
-    {
-     "source": "kamernet",
-     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/tongelresestraat/room-2423708"
-    }
-   ],
-   "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
-   "active": true
-  },
-  {
-   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/margrietstraat/room-2423636",
-   "id": "2423636",
-   "title": "Room Margrietstraat",
-   "address": "Margrietstraat, Eindhoven",
-   "price": 645,
-   "price_text": "incl. utilities",
-   "utilities_included": true,
-   "size_m2": 16,
-   "furnished": "Unfurnished",
-   "available": "2027-01-01",
-   "notes": "Kamernet: paid membership needed to reply.",
-   "source": "kamernet",
-   "type": "room",
-   "two_people": null,
-   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/margrietstraat/room-2423636",
-   "links": [
-    {
-     "source": "kamernet",
-     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/margrietstraat/room-2423636"
-    }
-   ],
-   "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
-   "active": true
-  },
-  {
-   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/hobbemastraat/room-2423554",
-   "id": "2423554",
-   "title": "Room Hobbemastraat",
-   "address": "Hobbemastraat, Eindhoven",
-   "price": 745,
-   "price_text": "incl. utilities",
-   "utilities_included": true,
-   "size_m2": 16,
-   "furnished": "Unfurnished",
-   "available": "2026-12-06",
-   "notes": "Kamernet: paid membership needed to reply.",
-   "source": "kamernet",
-   "type": "room",
-   "two_people": null,
-   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/hobbemastraat/room-2423554",
-   "links": [
-    {
-     "source": "kamernet",
-     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/hobbemastraat/room-2423554"
-    }
-   ],
-   "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
-   "active": true
-  },
-  {
-   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/st-nicasiusstraat/room-2423515",
-   "id": "2423515",
-   "title": "Room St Nicasiusstraat",
-   "address": "St Nicasiusstraat, Eindhoven",
-   "price": 500,
-   "price_text": "excl. utilities",
-   "utilities_included": false,
-   "size_m2": 15,
-   "furnished": "Furnished",
-   "available": "2027-01-01",
-   "notes": "Kamernet: paid membership needed to reply.",
-   "source": "kamernet",
-   "type": "room",
-   "two_people": null,
-   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/st-nicasiusstraat/room-2423515",
-   "links": [
-    {
-     "source": "kamernet",
-     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/st-nicasiusstraat/room-2423515"
-    }
-   ],
-   "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
+   "last_seen": "2026-12-07T17:42+00:00",
    "active": true
   },
   {
@@ -322,163 +88,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
-   "active": true
-  },
-  {
-   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/tramstraat/room-2423349",
-   "id": "2423349",
-   "title": "Room Tramstraat",
-   "address": "Tramstraat, Eindhoven",
-   "price": 340,
-   "price_text": "incl. utilities",
-   "utilities_included": true,
-   "size_m2": 16,
-   "furnished": "Unfurnished",
-   "available": "2026-12-04",
-   "notes": "Kamernet: paid membership needed to reply.",
-   "source": "kamernet",
-   "type": "room",
-   "two_people": null,
-   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/tramstraat/room-2423349",
-   "links": [
-    {
-     "source": "kamernet",
-     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/tramstraat/room-2423349"
-    }
-   ],
-   "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
-   "active": true
-  },
-  {
-   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/dauphinelaan/room-2423172",
-   "id": "2423172",
-   "title": "Room Dauphinelaan",
-   "address": "Dauphinelaan, Eindhoven",
-   "price": 900,
-   "price_text": "incl. utilities",
-   "utilities_included": true,
-   "size_m2": 16,
-   "furnished": "Furnished",
-   "available": "2027-02-01",
-   "notes": "Kamernet: paid membership needed to reply.",
-   "source": "kamernet",
-   "type": "room",
-   "two_people": null,
-   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/dauphinelaan/room-2423172",
-   "links": [
-    {
-     "source": "kamernet",
-     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/dauphinelaan/room-2423172"
-    }
-   ],
-   "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
-   "active": true
-  },
-  {
-   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/zeelsterstraat/room-2423291",
-   "id": "2423291",
-   "title": "Room Zeelsterstraat",
-   "address": "Zeelsterstraat, Eindhoven",
-   "price": 598,
-   "price_text": "incl. utilities",
-   "utilities_included": true,
-   "size_m2": 17,
-   "furnished": "Unfurnished",
-   "available": "2027-01-01",
-   "notes": "Kamernet: paid membership needed to reply.",
-   "source": "kamernet",
-   "type": "room",
-   "two_people": null,
-   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/zeelsterstraat/room-2423291",
-   "links": [
-    {
-     "source": "kamernet",
-     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/zeelsterstraat/room-2423291"
-    }
-   ],
-   "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
-   "active": true
-  },
-  {
-   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/noord-brabantlaan/room-2423278",
-   "id": "2423278",
-   "title": "Room Noord Brabantlaan",
-   "address": "Noord Brabantlaan, Eindhoven",
-   "price": 445,
-   "price_text": "incl. utilities",
-   "utilities_included": true,
-   "size_m2": 22,
-   "furnished": "Unfurnished",
-   "available": "2026-12-31",
-   "notes": "Kamernet: paid membership needed to reply.",
-   "source": "kamernet",
-   "type": "room",
-   "two_people": null,
-   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/noord-brabantlaan/room-2423278",
-   "links": [
-    {
-     "source": "kamernet",
-     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/noord-brabantlaan/room-2423278"
-    }
-   ],
-   "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
-   "active": true
-  },
-  {
-   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/bergen-op-zoomstraat/room-2422700",
-   "id": "2422700",
-   "title": "Room Bergen op Zoomstraat",
-   "address": "Bergen op Zoomstraat, Eindhoven",
-   "price": 595,
-   "price_text": "excl. utilities",
-   "utilities_included": false,
-   "size_m2": 16,
-   "furnished": "Unfurnished",
-   "available": "2027-01-11",
-   "notes": "Kamernet: paid membership needed to reply.",
-   "source": "kamernet",
-   "type": "room",
-   "two_people": null,
-   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/bergen-op-zoomstraat/room-2422700",
-   "links": [
-    {
-     "source": "kamernet",
-     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/bergen-op-zoomstraat/room-2422700"
-    }
-   ],
-   "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
-   "active": true
-  },
-  {
-   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/mauritsstraat/room-2423085",
-   "id": "2423085",
-   "title": "Room Mauritsstraat",
-   "address": "Mauritsstraat, Eindhoven",
-   "price": 300,
-   "price_text": "excl. utilities",
-   "utilities_included": false,
-   "size_m2": 10,
-   "furnished": "Unfurnished",
-   "available": "2026-12-04",
-   "notes": "Kamernet: paid membership needed to reply.",
-   "source": "kamernet",
-   "type": "room",
-   "two_people": null,
-   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/mauritsstraat/room-2423085",
-   "links": [
-    {
-     "source": "kamernet",
-     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/mauritsstraat/room-2423085"
-    }
-   ],
-   "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
+   "last_seen": "2026-12-07T17:42+00:00",
    "active": true
   },
   {
@@ -504,85 +114,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
-   "active": true
-  },
-  {
-   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/st-leonardusstraat/room-2422973",
-   "id": "2422973",
-   "title": "Room St Leonardusstraat",
-   "address": "St Leonardusstraat, Eindhoven",
-   "price": 1030,
-   "price_text": "incl. utilities",
-   "utilities_included": true,
-   "size_m2": 83,
-   "furnished": "Furnished",
-   "available": "2027-02-01",
-   "notes": "Kamernet: paid membership needed to reply.",
-   "source": "kamernet",
-   "type": "room",
-   "two_people": null,
-   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/st-leonardusstraat/room-2422973",
-   "links": [
-    {
-     "source": "kamernet",
-     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/st-leonardusstraat/room-2422973"
-    }
-   ],
-   "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
-   "active": true
-  },
-  {
-   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/nassaustraat/room-2422924",
-   "id": "2422924",
-   "title": "Room Nassaustraat",
-   "address": "Nassaustraat, Eindhoven",
-   "price": 378,
-   "price_text": "incl. utilities",
-   "utilities_included": true,
-   "size_m2": 20,
-   "furnished": "Unfurnished",
-   "available": "2026-12-02",
-   "notes": "Kamernet: paid membership needed to reply.",
-   "source": "kamernet",
-   "type": "room",
-   "two_people": null,
-   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/nassaustraat/room-2422924",
-   "links": [
-    {
-     "source": "kamernet",
-     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/nassaustraat/room-2422924"
-    }
-   ],
-   "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
-   "active": true
-  },
-  {
-   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/1e-bottelroosstraat/room-2422867",
-   "id": "2422867",
-   "title": "Room 1e Bottelroosstraat",
-   "address": "1e Bottelroosstraat, Eindhoven",
-   "price": 520,
-   "price_text": "excl. utilities",
-   "utilities_included": false,
-   "size_m2": 12,
-   "furnished": "Furnished",
-   "available": "2026-12-09",
-   "notes": "Kamernet: paid membership needed to reply.",
-   "source": "kamernet",
-   "type": "room",
-   "two_people": null,
-   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/1e-bottelroosstraat/room-2422867",
-   "links": [
-    {
-     "source": "kamernet",
-     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/1e-bottelroosstraat/room-2422867"
-    }
-   ],
-   "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
+   "last_seen": "2026-12-07T17:42+00:00",
    "active": true
   },
   {
@@ -608,59 +140,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
-   "active": true
-  },
-  {
-   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/st-adrianusstraat/room-2341999",
-   "id": "2341999",
-   "title": "Room St Adrianusstraat",
-   "address": "St Adrianusstraat, Eindhoven",
-   "price": 750,
-   "price_text": "excl. utilities",
-   "utilities_included": false,
-   "size_m2": 19,
-   "furnished": "Unfurnished",
-   "available": "2026-12-03",
-   "notes": "Kamernet: paid membership needed to reply.",
-   "source": "kamernet",
-   "type": "room",
-   "two_people": true,
-   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/st-adrianusstraat/room-2341999",
-   "links": [
-    {
-     "source": "kamernet",
-     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/st-adrianusstraat/room-2341999"
-    }
-   ],
-   "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
-   "active": true
-  },
-  {
-   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/hoogstraat/room-2422803",
-   "id": "2422803",
-   "title": "Room Hoogstraat",
-   "address": "Hoogstraat, Eindhoven",
-   "price": 640,
-   "price_text": "excl. utilities",
-   "utilities_included": false,
-   "size_m2": 16,
-   "furnished": "Unfurnished",
-   "available": "2026-12-03",
-   "notes": "Kamernet: paid membership needed to reply.",
-   "source": "kamernet",
-   "type": "room",
-   "two_people": null,
-   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/hoogstraat/room-2422803",
-   "links": [
-    {
-     "source": "kamernet",
-     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/hoogstraat/room-2422803"
-    }
-   ],
-   "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
+   "last_seen": "2026-12-07T17:42+00:00",
    "active": true
   },
   {
@@ -686,7 +166,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
+   "last_seen": "2026-12-07T17:42+00:00",
    "active": true
   },
   {
@@ -712,7 +192,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
+   "last_seen": "2026-12-07T17:42+00:00",
    "active": true
   },
   {
@@ -738,7 +218,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
+   "last_seen": "2026-12-07T17:42+00:00",
    "active": true
   },
   {
@@ -764,7 +244,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
+   "last_seen": "2026-12-07T17:42+00:00",
    "active": true
   },
   {
@@ -790,7 +270,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
+   "last_seen": "2026-12-07T17:42+00:00",
    "active": true
   },
   {
@@ -816,33 +296,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
-   "active": true
-  },
-  {
-   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/piuslaan/room-2422524",
-   "id": "2422524",
-   "title": "Room Piuslaan",
-   "address": "Piuslaan, Eindhoven",
-   "price": 642,
-   "price_text": "excl. utilities",
-   "utilities_included": false,
-   "size_m2": 25,
-   "furnished": "Unfurnished",
-   "available": "2026-12-01",
-   "notes": "Kamernet: paid membership needed to reply.",
-   "source": "kamernet",
-   "type": "room",
-   "two_people": null,
-   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/piuslaan/room-2422524",
-   "links": [
-    {
-     "source": "kamernet",
-     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/piuslaan/room-2422524"
-    }
-   ],
-   "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
+   "last_seen": "2026-12-07T17:42+00:00",
    "active": true
   },
   {
@@ -868,85 +322,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
-   "active": true
-  },
-  {
-   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/hastelweg/room-2421902",
-   "id": "2421902",
-   "title": "Room Hastelweg",
-   "address": "Hastelweg, Eindhoven",
-   "price": 710,
-   "price_text": "incl. utilities",
-   "utilities_included": true,
-   "size_m2": 24,
-   "furnished": "Furnished",
-   "available": "2027-01-01",
-   "notes": "Kamernet: paid membership needed to reply.",
-   "source": "kamernet",
-   "type": "room",
-   "two_people": null,
-   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/hastelweg/room-2421902",
-   "links": [
-    {
-     "source": "kamernet",
-     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/hastelweg/room-2421902"
-    }
-   ],
-   "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
-   "active": true
-  },
-  {
-   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/hoogstraat/room-2422057",
-   "id": "2422057",
-   "title": "Room Hoogstraat",
-   "address": "Hoogstraat, Eindhoven",
-   "price": 800,
-   "price_text": "excl. utilities",
-   "utilities_included": false,
-   "size_m2": 14,
-   "furnished": "Furnished",
-   "available": "2026-12-07",
-   "notes": "Kamernet: paid membership needed to reply.",
-   "source": "kamernet",
-   "type": "room",
-   "two_people": null,
-   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/hoogstraat/room-2422057",
-   "links": [
-    {
-     "source": "kamernet",
-     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/hoogstraat/room-2422057"
-    }
-   ],
-   "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
-   "active": true
-  },
-  {
-   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/heezerweg/room-2421338",
-   "id": "2421338",
-   "title": "Room Heezerweg",
-   "address": "Heezerweg, Eindhoven",
-   "price": 550,
-   "price_text": "incl. utilities",
-   "utilities_included": true,
-   "size_m2": 12,
-   "furnished": "Uncarpeted",
-   "available": "2026-12-01",
-   "notes": "Kamernet: paid membership needed to reply.",
-   "source": "kamernet",
-   "type": "room",
-   "two_people": null,
-   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/heezerweg/room-2421338",
-   "links": [
-    {
-     "source": "kamernet",
-     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/heezerweg/room-2421338"
-    }
-   ],
-   "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
+   "last_seen": "2026-12-07T17:42+00:00",
    "active": true
   },
   {
@@ -972,293 +348,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
-   "active": true
-  },
-  {
-   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/grote-berg/room-2420842",
-   "id": "2420842",
-   "title": "Room Grote Berg",
-   "address": "Grote Berg, Eindhoven",
-   "price": 330,
-   "price_text": "excl. utilities",
-   "utilities_included": false,
-   "size_m2": 10,
-   "furnished": "Uncarpeted",
-   "available": "2027-01-01",
-   "notes": "Kamernet: paid membership needed to reply.",
-   "source": "kamernet",
-   "type": "room",
-   "two_people": null,
-   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/grote-berg/room-2420842",
-   "links": [
-    {
-     "source": "kamernet",
-     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/grote-berg/room-2420842"
-    }
-   ],
-   "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
-   "active": true
-  },
-  {
-   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/dr-cuyperslaan/room-2421381",
-   "id": "2421381",
-   "title": "Room Dr Cuyperslaan",
-   "address": "Dr Cuyperslaan, Eindhoven",
-   "price": 637,
-   "price_text": "excl. utilities",
-   "utilities_included": false,
-   "size_m2": 16,
-   "furnished": "Furnished",
-   "available": "2026-12-01",
-   "notes": "Kamernet: paid membership needed to reply.",
-   "source": "kamernet",
-   "type": "room",
-   "two_people": null,
-   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/dr-cuyperslaan/room-2421381",
-   "links": [
-    {
-     "source": "kamernet",
-     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/dr-cuyperslaan/room-2421381"
-    }
-   ],
-   "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
-   "active": true
-  },
-  {
-   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/strijpsestraat/room-2421247",
-   "id": "2421247",
-   "title": "Room Strijpsestraat",
-   "address": "Strijpsestraat, Eindhoven",
-   "price": 676,
-   "price_text": "incl. utilities",
-   "utilities_included": true,
-   "size_m2": 15,
-   "furnished": "Furnished",
-   "available": "2027-01-01",
-   "notes": null,
-   "source": "kamernet",
-   "type": "room",
-   "two_people": null,
-   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/strijpsestraat/room-2421247",
-   "links": [
-    {
-     "source": "kamernet",
-     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/strijpsestraat/room-2421247"
-    }
-   ],
-   "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
-   "active": true
-  },
-  {
-   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/dolonstraat/room-2421237",
-   "id": "2421237",
-   "title": "Room Dolonstraat",
-   "address": "Dolonstraat, Eindhoven",
-   "price": 600,
-   "price_text": "excl. utilities",
-   "utilities_included": false,
-   "size_m2": 8,
-   "furnished": "Furnished",
-   "available": "2026-12-06",
-   "notes": "Kamernet: paid membership needed to reply.",
-   "source": "kamernet",
-   "type": "room",
-   "two_people": null,
-   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/dolonstraat/room-2421237",
-   "links": [
-    {
-     "source": "kamernet",
-     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/dolonstraat/room-2421237"
-    }
-   ],
-   "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
-   "active": true
-  },
-  {
-   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/gershwinstraat/room-2421168",
-   "id": "2421168",
-   "title": "Room Gershwinstraat",
-   "address": "Gershwinstraat, Eindhoven",
-   "price": 1050,
-   "price_text": "incl. utilities",
-   "utilities_included": true,
-   "size_m2": 20,
-   "furnished": "Furnished",
-   "available": "2027-02-01",
-   "notes": "Kamernet: paid membership needed to reply.",
-   "source": "kamernet",
-   "type": "room",
-   "two_people": null,
-   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/gershwinstraat/room-2421168",
-   "links": [
-    {
-     "source": "kamernet",
-     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/gershwinstraat/room-2421168"
-    }
-   ],
-   "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
-   "active": true
-  },
-  {
-   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/schoenmakerstraat/room-2420895",
-   "id": "2420895",
-   "title": "Room Schoenmakerstraat",
-   "address": "Schoenmakerstraat, Eindhoven",
-   "price": 650,
-   "price_text": "incl. utilities",
-   "utilities_included": true,
-   "size_m2": 14,
-   "furnished": "Furnished",
-   "available": "2026-12-15",
-   "notes": "Kamernet: paid membership needed to reply.",
-   "source": "kamernet",
-   "type": "room",
-   "two_people": null,
-   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/schoenmakerstraat/room-2420895",
-   "links": [
-    {
-     "source": "kamernet",
-     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/schoenmakerstraat/room-2420895"
-    }
-   ],
-   "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
-   "active": true
-  },
-  {
-   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/tongelresestraat/room-2420866",
-   "id": "2420866",
-   "title": "Room Tongelresestraat",
-   "address": "Tongelresestraat, Eindhoven",
-   "price": 1100,
-   "price_text": "excl. utilities",
-   "utilities_included": false,
-   "size_m2": 17,
-   "furnished": "Furnished",
-   "available": "2026-11-24",
-   "notes": "Kamernet: paid membership needed to reply.",
-   "source": "kamernet",
-   "type": "room",
-   "two_people": true,
-   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/tongelresestraat/room-2420866",
-   "links": [
-    {
-     "source": "kamernet",
-     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/tongelresestraat/room-2420866"
-    }
-   ],
-   "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
-   "active": true
-  },
-  {
-   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/ockeghemstraat/room-2420850",
-   "id": "2420850",
-   "title": "Room Ockeghemstraat",
-   "address": "Ockeghemstraat, Eindhoven",
-   "price": 950,
-   "price_text": "excl. utilities",
-   "utilities_included": false,
-   "size_m2": 90,
-   "furnished": "Furnished",
-   "available": "2026-12-13",
-   "notes": "Kamernet: paid membership needed to reply.",
-   "source": "kamernet",
-   "type": "room",
-   "two_people": null,
-   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/ockeghemstraat/room-2420850",
-   "links": [
-    {
-     "source": "kamernet",
-     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/ockeghemstraat/room-2420850"
-    }
-   ],
-   "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
-   "active": true
-  },
-  {
-   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/hoogstraat/room-2420808",
-   "id": "2420808",
-   "title": "Room Hoogstraat",
-   "address": "Hoogstraat, Eindhoven",
-   "price": 658,
-   "price_text": "incl. utilities",
-   "utilities_included": true,
-   "size_m2": 18,
-   "furnished": "Uncarpeted",
-   "available": "2026-12-01",
-   "notes": "Kamernet: paid membership needed to reply.",
-   "source": "kamernet",
-   "type": "room",
-   "two_people": null,
-   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/hoogstraat/room-2420808",
-   "links": [
-    {
-     "source": "kamernet",
-     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/hoogstraat/room-2420808"
-    }
-   ],
-   "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
-   "active": true
-  },
-  {
-   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/juliusstraat/room-2420577",
-   "id": "2420577",
-   "title": "Room Juliusstraat",
-   "address": "Juliusstraat, Eindhoven",
-   "price": 580,
-   "price_text": "excl. utilities",
-   "utilities_included": false,
-   "size_m2": 17,
-   "furnished": "Furnished",
-   "available": "2027-01-01",
-   "notes": "Kamernet: paid membership needed to reply.",
-   "source": "kamernet",
-   "type": "room",
-   "two_people": null,
-   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/juliusstraat/room-2420577",
-   "links": [
-    {
-     "source": "kamernet",
-     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/juliusstraat/room-2420577"
-    }
-   ],
-   "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
-   "active": true
-  },
-  {
-   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/bourgognelaan/room-2419875",
-   "id": "2419875",
-   "title": "Room Bourgognelaan",
-   "address": "Bourgognelaan, Eindhoven",
-   "price": 800,
-   "price_text": "incl. utilities",
-   "utilities_included": true,
-   "size_m2": 18,
-   "furnished": "Furnished",
-   "available": "2027-01-01",
-   "notes": "Kamernet: paid membership needed to reply.",
-   "source": "kamernet",
-   "type": "room",
-   "two_people": null,
-   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/bourgognelaan/room-2419875",
-   "links": [
-    {
-     "source": "kamernet",
-     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/bourgognelaan/room-2419875"
-    }
-   ],
-   "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
+   "last_seen": "2026-12-07T17:42+00:00",
    "active": true
   },
   {
@@ -1284,7 +374,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
+   "last_seen": "2026-12-07T17:42+00:00",
    "active": true
   },
   {
@@ -1310,7 +400,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
+   "last_seen": "2026-12-07T17:42+00:00",
    "active": true
   },
   {
@@ -1336,85 +426,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
-   "active": true
-  },
-  {
-   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/tongelresestraat/room-2419638",
-   "id": "2419638",
-   "title": "Room Tongelresestraat",
-   "address": "Tongelresestraat, Eindhoven",
-   "price": 1100,
-   "price_text": "excl. utilities",
-   "utilities_included": false,
-   "size_m2": 14,
-   "furnished": "Furnished",
-   "available": "2026-11-19",
-   "notes": "Kamernet: paid membership needed to reply.",
-   "source": "kamernet",
-   "type": "room",
-   "two_people": true,
-   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/tongelresestraat/room-2419638",
-   "links": [
-    {
-     "source": "kamernet",
-     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/tongelresestraat/room-2419638"
-    }
-   ],
-   "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
-   "active": true
-  },
-  {
-   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/tongelresestraat/room-2419637",
-   "id": "2419637",
-   "title": "Room Tongelresestraat",
-   "address": "Tongelresestraat, Eindhoven",
-   "price": 1100,
-   "price_text": "excl. utilities",
-   "utilities_included": false,
-   "size_m2": 12,
-   "furnished": "Furnished",
-   "available": "2026-11-19",
-   "notes": "Kamernet: paid membership needed to reply.",
-   "source": "kamernet",
-   "type": "room",
-   "two_people": true,
-   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/tongelresestraat/room-2419637",
-   "links": [
-    {
-     "source": "kamernet",
-     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/tongelresestraat/room-2419637"
-    }
-   ],
-   "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
-   "active": true
-  },
-  {
-   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/tongelresestraat/room-2419634",
-   "id": "2419634",
-   "title": "Room Tongelresestraat",
-   "address": "Tongelresestraat, Eindhoven",
-   "price": 1250,
-   "price_text": "excl. utilities",
-   "utilities_included": false,
-   "size_m2": 18,
-   "furnished": "Furnished",
-   "available": "2026-11-19",
-   "notes": "Kamernet: paid membership needed to reply.",
-   "source": "kamernet",
-   "type": "room",
-   "two_people": true,
-   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/tongelresestraat/room-2419634",
-   "links": [
-    {
-     "source": "kamernet",
-     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/tongelresestraat/room-2419634"
-    }
-   ],
-   "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
+   "last_seen": "2026-12-07T17:42+00:00",
    "active": true
   },
   {
@@ -1440,33 +452,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
-   "active": true
-  },
-  {
-   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/poeijersstraat/room-2419553",
-   "id": "2419553",
-   "title": "Room Poeijersstraat",
-   "address": "Poeijersstraat, Eindhoven",
-   "price": 695,
-   "price_text": "excl. utilities",
-   "utilities_included": false,
-   "size_m2": 19,
-   "furnished": "Unfurnished",
-   "available": "2026-12-01",
-   "notes": "Kamernet: paid membership needed to reply.",
-   "source": "kamernet",
-   "type": "room",
-   "two_people": null,
-   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/poeijersstraat/room-2419553",
-   "links": [
-    {
-     "source": "kamernet",
-     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/poeijersstraat/room-2419553"
-    }
-   ],
-   "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
+   "last_seen": "2026-12-07T17:42+00:00",
    "active": true
   },
   {
@@ -1492,7 +478,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
+   "last_seen": "2026-12-07T17:42+00:00",
    "active": true
   },
   {
@@ -1518,7 +504,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
+   "last_seen": "2026-12-07T17:42+00:00",
    "active": true
   },
   {
@@ -1544,7 +530,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
+   "last_seen": "2026-12-07T17:42+00:00",
    "active": true
   },
   {
@@ -1570,7 +556,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
+   "last_seen": "2026-12-07T17:42+00:00",
    "active": true
   },
   {
@@ -1596,7 +582,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
+   "last_seen": "2026-12-07T17:42+00:00",
    "active": true
   },
   {
@@ -1622,163 +608,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
-   "active": true
-  },
-  {
-   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/dordognelaan/room-2418749",
-   "id": "2418749",
-   "title": "Room Dordognelaan",
-   "address": "Dordognelaan, Eindhoven",
-   "price": 850,
-   "price_text": "incl. utilities",
-   "utilities_included": true,
-   "size_m2": 18,
-   "furnished": "Furnished",
-   "available": "2026-11-02",
-   "notes": "Kamernet: paid membership needed to reply.",
-   "source": "kamernet",
-   "type": "room",
-   "two_people": null,
-   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/dordognelaan/room-2418749",
-   "links": [
-    {
-     "source": "kamernet",
-     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/dordognelaan/room-2418749"
-    }
-   ],
-   "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
-   "active": true
-  },
-  {
-   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/louise-de-colignystraat/room-2418467",
-   "id": "2418467",
-   "title": "Room Louise de Colignystraat",
-   "address": "Louise de Colignystraat, Eindhoven",
-   "price": 900,
-   "price_text": "incl. utilities",
-   "utilities_included": true,
-   "size_m2": 18,
-   "furnished": "Furnished",
-   "available": "2027-01-04",
-   "notes": "Kamernet: paid membership needed to reply.",
-   "source": "kamernet",
-   "type": "room",
-   "two_people": null,
-   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/louise-de-colignystraat/room-2418467",
-   "links": [
-    {
-     "source": "kamernet",
-     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/louise-de-colignystraat/room-2418467"
-    }
-   ],
-   "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
-   "active": true
-  },
-  {
-   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/leenderweg/room-2417607",
-   "id": "2417607",
-   "title": "Room Leenderweg",
-   "address": "Leenderweg, Eindhoven",
-   "price": 546,
-   "price_text": "excl. utilities",
-   "utilities_included": false,
-   "size_m2": 11,
-   "furnished": "Unfurnished",
-   "available": "2026-11-15",
-   "notes": "Kamernet: paid membership needed to reply.",
-   "source": "kamernet",
-   "type": "room",
-   "two_people": null,
-   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/leenderweg/room-2417607",
-   "links": [
-    {
-     "source": "kamernet",
-     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/leenderweg/room-2417607"
-    }
-   ],
-   "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
-   "active": true
-  },
-  {
-   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/wapendragerstraat/room-2417591",
-   "id": "2417591",
-   "title": "Room Wapendragerstraat",
-   "address": "Wapendragerstraat, Eindhoven",
-   "price": 425,
-   "price_text": "incl. utilities",
-   "utilities_included": true,
-   "size_m2": 8,
-   "furnished": "Unfurnished",
-   "available": "2026-12-01",
-   "notes": "Kamernet: paid membership needed to reply.",
-   "source": "kamernet",
-   "type": "room",
-   "two_people": null,
-   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/wapendragerstraat/room-2417591",
-   "links": [
-    {
-     "source": "kamernet",
-     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/wapendragerstraat/room-2417591"
-    }
-   ],
-   "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
-   "active": true
-  },
-  {
-   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/eckartseweg-zuid/room-2417507",
-   "id": "2417507",
-   "title": "Room Eckartseweg Zuid",
-   "address": "Eckartseweg Zuid, Eindhoven",
-   "price": 650,
-   "price_text": "incl. utilities",
-   "utilities_included": true,
-   "size_m2": 14,
-   "furnished": "Furnished",
-   "available": "2026-12-14",
-   "notes": "Kamernet: paid membership needed to reply.",
-   "source": "kamernet",
-   "type": "room",
-   "two_people": null,
-   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/eckartseweg-zuid/room-2417507",
-   "links": [
-    {
-     "source": "kamernet",
-     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/eckartseweg-zuid/room-2417507"
-    }
-   ],
-   "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
-   "active": true
-  },
-  {
-   "url": "https://kamernet.nl/en/for-rent/room-eindhoven/cornelis-krusemanstraat/room-2417469",
-   "id": "2417469",
-   "title": "Room Cornelis Krusemanstraat",
-   "address": "Cornelis Krusemanstraat, Eindhoven",
-   "price": 1050,
-   "price_text": "excl. utilities",
-   "utilities_included": false,
-   "size_m2": 100,
-   "furnished": "Furnished",
-   "available": "2026-11-10",
-   "notes": "Kamernet: paid membership needed to reply.",
-   "source": "kamernet",
-   "type": "room",
-   "two_people": true,
-   "key": "https://kamernet.nl/en/for-rent/room-eindhoven/cornelis-krusemanstraat/room-2417469",
-   "links": [
-    {
-     "source": "kamernet",
-     "url": "https://kamernet.nl/en/for-rent/room-eindhoven/cornelis-krusemanstraat/room-2417469"
-    }
-   ],
-   "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
+   "last_seen": "2026-12-07T17:42+00:00",
    "active": true
   },
   {
@@ -1805,7 +635,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
+   "last_seen": "2026-12-07T17:42+00:00",
    "active": true
   },
   {
@@ -1832,7 +662,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
+   "last_seen": "2026-12-07T17:42+00:00",
    "active": true
   },
   {
@@ -1859,7 +689,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
+   "last_seen": "2026-12-07T17:42+00:00",
    "active": true
   },
   {
@@ -1886,7 +716,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
+   "last_seen": "2026-12-07T17:42+00:00",
    "active": true
   },
   {
@@ -1913,7 +743,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
+   "last_seen": "2026-12-07T17:42+00:00",
    "active": true
   },
   {
@@ -1940,7 +770,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
+   "last_seen": "2026-12-07T17:42+00:00",
    "active": true
   },
   {
@@ -1966,7 +796,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
+   "last_seen": "2026-12-07T17:42+00:00",
    "active": true
   },
   {
@@ -1993,7 +823,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
+   "last_seen": "2026-12-07T17:42+00:00",
    "active": true
   },
   {
@@ -2020,7 +850,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
+   "last_seen": "2026-12-07T17:42+00:00",
    "active": true
   },
   {
@@ -2047,7 +877,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
+   "last_seen": "2026-12-07T17:42+00:00",
    "active": true
   },
   {
@@ -2075,7 +905,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
+   "last_seen": "2026-12-07T17:42+00:00",
    "active": true
   },
   {
@@ -2098,7 +928,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
+   "last_seen": "2026-12-07T17:42+00:00",
    "active": true
   },
   {
@@ -2121,7 +951,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
+   "last_seen": "2026-12-07T17:42+00:00",
    "active": true
   },
   {
@@ -2144,7 +974,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
+   "last_seen": "2026-12-07T17:42+00:00",
    "active": true
   },
   {
@@ -2187,7 +1017,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
+   "last_seen": "2026-12-07T17:42+00:00",
    "active": true
   },
   {
@@ -2218,7 +1048,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
+   "last_seen": "2026-12-07T17:42+00:00",
    "active": true
   },
   {
@@ -2249,7 +1079,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
+   "last_seen": "2026-12-07T17:42+00:00",
    "active": true
   },
   {
@@ -2272,7 +1102,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
+   "last_seen": "2026-12-07T17:42+00:00",
    "active": true
   },
   {
@@ -2295,7 +1125,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
+   "last_seen": "2026-12-07T17:42+00:00",
    "active": true
   },
   {
@@ -2318,7 +1148,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
+   "last_seen": "2026-12-07T17:42+00:00",
    "active": true
   },
   {
@@ -2341,7 +1171,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
+   "last_seen": "2026-12-07T17:42+00:00",
    "active": true
   },
   {
@@ -2364,7 +1194,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
+   "last_seen": "2026-12-07T17:42+00:00",
    "active": true
   },
   {
@@ -2387,7 +1217,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
+   "last_seen": "2026-12-07T17:42+00:00",
    "active": true
   },
   {
@@ -2410,7 +1240,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
+   "last_seen": "2026-12-07T17:42+00:00",
    "active": true
   },
   {
@@ -2433,7 +1263,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
+   "last_seen": "2026-12-07T17:42+00:00",
    "active": true
   },
   {
@@ -2456,7 +1286,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
+   "last_seen": "2026-12-07T17:42+00:00",
    "active": true
   },
   {
@@ -2479,7 +1309,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-07T17:33+00:00",
+   "last_seen": "2026-12-07T17:42+00:00",
    "active": true
   },
   {
