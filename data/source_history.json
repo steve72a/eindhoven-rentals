@@ -1,20 +1,26 @@
 {
  "kamernet": [
+  67,
   67
  ],
  "marktplaats": [
-  20
+  20,
+  11
  ],
  "wooniezie": [
+  4,
   4
  ],
  "housinganywhere": [
+  3,
   3
  ],
  "iamexpat": [
+  21,
   21
  ],
  "househunting": [
+  1,
   1
  ],
  "friendlyhousing": [
@@ -27,6 +33,7 @@
   0
  ],
  "email_alerts": [
+  0,
   0
  ]
 }
