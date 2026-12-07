@@ -37,6 +37,8 @@ def marktplaats(s, cache):
             if "eindhoven" not in low or re.search(r"gevonden|gezocht|zoek|ruil", low):
                 continue
             price = (it.get("offers") or {}).get("price")
+            desc = it.get("description") or ""
+            paid = bool(re.search(r"Op onze website vindt u|meer foto's bekijken", desc))
             m2 = re.search(r"(\d+)\s*m²", name)
             out.append({
                 "url": u,
@@ -48,7 +50,9 @@ def marktplaats(s, cache):
                 "size_m2": int(m2.group(1)) if m2 else None,
                 "rooms": int(it["numberOfRooms"]) if str(it.get("numberOfRooms", "")).isdigit() else None,
                 "description": it.get("description"),
-                "notes": "Marktplaats: often agencies; watch for scams (never pay before viewing).",
+                "notes": ("Ad for a PAID platform (e.g. Woning-plein, ~€25/month to reply). Search the street on "
+                          "Pararius/Funda or the agency's own site first, where replying is free."
+                          if paid else "Marktplaats: never pay anything before a viewing."),
             })
         if not new:
             break
