@@ -32,10 +32,11 @@ def _all(s, extra, debug_name=None):
 
 
 def kamernet(s, cache):
-    listings = _all(s, {}, "kamernet.html")
+    private = {"isKitchenPrivate": "true", "isBathroomPrivate": "true", "isToiletPrivate": "true"}
+    listings = _all(s, private, "kamernet.html")
     two_ok = set()
     try:
-        two_ok = {l["listingId"] for l in _all(s, {"suitableForNumberOfPersons": 2})}
+        two_ok = {l["listingId"] for l in _all(s, {**private, "suitableForNumberOfPersons": 2})}
     except Exception:
         pass
     if len(two_ok) >= len(listings):  # filter ignored by the site; don't trust it
@@ -45,6 +46,8 @@ def kamernet(s, cache):
         if (l.get("city") or "").lower() != "eindhoven":
             continue
         t = TYPES.get(l.get("listingType"), "unknown")
+        if t == "room":
+            continue
         lid = l["listingId"]
         url = f"https://kamernet.nl/en/for-rent/{t}-eindhoven/{l.get('streetSlug')}/{t}-{lid}"
         out.append({

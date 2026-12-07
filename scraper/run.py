@@ -76,6 +76,20 @@ def enrich(l):
     return l
 
 
+SHARED = re.compile(
+    r"gedeelde\s+(keuken|badkamer|douche|toilet|voorzieningen)|shared\s+(kitchen|bathroom|toilet|facilities|house|flat|apartment)"
+    r"|huisgenoten|housemates?|flatmates?|roommates?|onzelfstandig|non[- ]self[- ]contained|deelwonen|kamer\s+in\s+(een|studentenhuis)"
+    r"|room\s+in\s+(a\s+)?(shared|student)|studentenhuis|student\s+house|hospita", re.I)
+
+
+def is_shared(l):
+    text = " ".join(str(l.get(k) or "") for k in ("title", "description", "features_text", "search_text", "dwelling_type"))
+    title = (l.get("title") or "").lower()
+    if l.get("type_hint") == "room" or re.match(r"\s*(kamer|room)\b", title):
+        return True
+    return bool(SHARED.search(text))
+
+
 def name_of(l):
     return "email_alerts" if l.get("notes", "") and "email alert" in (l.get("notes") or "") else l.get("source")
 
@@ -112,6 +126,9 @@ def main(only=None):
             health[name] = {"status": "error", "count": 0, "error": str(e)[:200]}
         print(f"{name}: {health[name]}", flush=True)
 
+    # Private homes only: drop rooms and anything with shared facilities
+    fresh = [l for l in fresh if not is_shared(l)]
+
     # Merge sources by address
     merged = {}
     for l in fresh:
@@ -142,7 +159,7 @@ def main(only=None):
         l["last_seen"] = now
         l["active"] = True
     for key, p in prev.items():
-        if key in merged:
+        if key in merged or p.get("type") == "room" or is_shared(p):
             continue
         src = "email_alerts" if p.get("via_email") else p.get("source")
         if src in failed or (only and src not in only):
