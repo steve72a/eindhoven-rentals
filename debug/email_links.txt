@@ -1,7 +1,7 @@
-huurwoningen	http://track.huurwoningen.nl/ls/click	->	http://track.huurwoningen.nl/ls/click	
-huurwoningen	http://track.huurwoningen.nl/ls/click	->	http://track.huurwoningen.nl/ls/click	
-huurwoningen	http://track.huurwoningen.nl/ls/click	->	http://track.huurwoningen.nl/ls/click	
-huurwoningen	http://track.huurwoningen.nl/ls/click	->	http://track.huurwoningen.nl/ls/click	
-huurwoningen	http://track.huurwoningen.nl/ls/click	->	http://track.huurwoningen.nl/ls/click	
-pararius	https://url2220.pararius.nl/ls/click	->	https://url2220.pararius.nl/ls/click	
-pararius	https://url2220.pararius.nl/ls/click	->	https://url2220.pararius.nl/ls/click	
+huurwoningen	http://track.huurwoningen.nl/ls/click	->	https://www.huurwoningen.nl/in/eindhoven/	403
+huurwoningen	http://track.huurwoningen.nl/ls/click	->	https://www.huurwoningen.nl/in/eindhoven/	403
+huurwoningen	http://track.huurwoningen.nl/ls/click	->	https://www.huurwoningen.nl/in/eindhoven/	403
+huurwoningen	http://track.huurwoningen.nl/ls/click	->	https://www.huurwoningen.nl/in/eindhoven/	403
+huurwoningen	http://track.huurwoningen.nl/ls/click	->	https://www.huurwoningen.nl/in/eindhoven/	403
+pararius	https://url2220.pararius.nl/ls/click	->	https://www.pararius.nl/huurwoningen/eindhoven	403
+pararius	https://url2220.pararius.nl/ls/click	->	https://www.pararius.nl/huurwoningen/eindhoven	403
