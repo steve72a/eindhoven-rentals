@@ -2,8 +2,8 @@ name: Update listings
 
 on:
   schedule:
-    - cron: "0 5 * * *"   # 06:00 Amsterdam (winter)
-    - cron: "0 15 * * *"  # 16:00 Amsterdam, second pass for same-day listings
+    - cron: "17 5 * * *"  # ~06:17 Amsterdam (off the hour: GitHub delays top-of-hour jobs)
+    - cron: "17 15 * * *" # ~16:17 Amsterdam, second pass
   workflow_dispatch:
     inputs:
       only:
