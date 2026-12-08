@@ -9,6 +9,7 @@ import hashlib
 import imaplib
 import os
 import re
+import unicodedata
 from datetime import datetime, timedelta
 from email.header import decode_header, make_header
 from email.utils import parsedate_to_datetime
@@ -88,6 +89,44 @@ def clean_link(url, src):
     if TRACKING.search(url):
         return FALLBACK.get(src, url.split("?")[0] if not re.search(r"/ls/click", url) else "")
     return url
+
+
+PHOTO_ID = re.compile(r"casco-media[^'\"\s)]*/listings/api/media/([0-9a-f]{8})-[0-9a-f-]{27}", re.I)
+PARARIUS_TYPE = {"studio": "studio", "huis": "huis", "house": "huis", "woning": "huis", "kamer": "kamer", "room": "kamer"}
+
+
+def _slug(text):
+    t = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", "-", t).strip("-")
+
+
+def _photo_id(a):
+    """Listing id from the card's photo URL: Pararius/Huurwoningen use its first 8 hex chars in listing URLs."""
+    node = a
+    for _ in range(12):
+        node = node.parent
+        if node is None:
+            return None
+        if len(node.get_text(" ", strip=True)) > 600:
+            return None
+        ids = {m.lower() for m in PHOTO_ID.findall(str(node))}
+        if len(ids) > 1:
+            return None  # reached a block with several listings: not this card
+        if ids:
+            return ids.pop()
+    return None
+
+
+def _direct_url(src, pid, street, kind):
+    """Rebuild the public listing URL (the tracking links are blocked for servers and carry a login)."""
+    if not pid or not street:
+        return None
+    if src == "huurwoningen":
+        return f"https://www.huurwoningen.nl/huren/eindhoven/{pid}/{_slug(street)}/"
+    if src == "pararius":
+        t = PARARIUS_TYPE.get((kind or "").lower(), "appartement")
+        return f"https://www.pararius.nl/{t}-te-huur/eindhoven/{pid}/{_slug(street)}"
+    return None
 
 
 def _sanitize(html):
@@ -191,7 +230,9 @@ def email_alerts(s, cache):
                     break
             if not card:
                 continue
-            url = href if re.search(SITES[src], href) else _unwrap(href, resolver)
+            kind = re.search(r"\b(Appartement|Apartment|Studio|Huis|House|Kamer|Room|Woning)\b", card, re.I)
+            direct = None if re.search(SITES[src], href) else _direct_url(src, _photo_id(a), name, kind and kind.group(1))
+            url = href if re.search(SITES[src], href) else (direct or _unwrap(href, resolver))
             if re.search(SITES[src], url):
                 url = url.split("?")[0].split("#")[0]
             else:
@@ -208,7 +249,6 @@ def email_alerts(s, cache):
             if dedup in seen:
                 continue
             seen.add(dedup)
-            kind = re.search(r"\b(Appartement|Apartment|Studio|Huis|House|Kamer|Room|Woning)\b", card, re.I)
             out.append({
                 "url": url,
                 "id": dedup,
