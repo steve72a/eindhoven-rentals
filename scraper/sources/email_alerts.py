@@ -63,7 +63,10 @@ def _unwrap(href, resolver):
 
 
 def _sanitize(html):
+    """Public repo: strip emails, tokens and every query string, in links AND in visible text."""
     html = re.sub(r"[\w.+-]+@[\w-]+\.[\w.]+", "[email]", html)
+    html = re.sub(r"(https?://[^\s\"'<>?]+)\?[^\s\"'<>]*", r"\1", html)
+    html = re.sub(r"(token|code|key|hash|sig|signature|auth)[=:][^\s\"'<>&]+", r"\1=[redacted]", html, flags=re.I)
     html = re.sub(r'href="[^"]*"', lambda m: 'href="[redacted]"' if SENSITIVE.search(m.group(0))
                   else re.sub(r"\?[^\"]*", "", m.group(0)), html)
     return html
