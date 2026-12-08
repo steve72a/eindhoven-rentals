@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T17:45+00:00",
+ "updated": "2026-12-08T18:24+00:00",
  "health": {
   "kamernet": {
    "status": "ok",
@@ -9,12 +9,12 @@
   "marktplaats": {
    "status": "dropped",
    "count": 1,
-   "avg": 17.1
+   "avg": 15.1
   },
   "wooniezie": {
    "status": "ok",
    "count": 5,
-   "avg": 1.3
+   "avg": 2.2
   },
   "housinganywhere": {
    "status": "ok",
@@ -34,7 +34,7 @@
   "email_alerts": {
    "status": "ok",
    "count": 7,
-   "avg": 0.8
+   "avg": 1.4
   }
  },
  "listings": [
@@ -63,7 +63,7 @@
     }
    ],
    "first_seen": "2026-12-08T17:45+00:00",
-   "last_seen": "2026-12-08T17:45+00:00",
+   "last_seen": "2026-12-08T18:24+00:00",
    "active": true
   },
   {
@@ -91,7 +91,7 @@
     }
    ],
    "first_seen": "2026-12-08T17:45+00:00",
-   "last_seen": "2026-12-08T17:45+00:00",
+   "last_seen": "2026-12-08T18:24+00:00",
    "active": true
   },
   {
@@ -119,7 +119,7 @@
     }
    ],
    "first_seen": "2026-12-08T17:45+00:00",
-   "last_seen": "2026-12-08T17:45+00:00",
+   "last_seen": "2026-12-08T18:24+00:00",
    "active": true
   },
   {
@@ -142,7 +142,7 @@
     }
    ],
    "first_seen": "2026-12-08T17:45+00:00",
-   "last_seen": "2026-12-08T17:45+00:00",
+   "last_seen": "2026-12-08T18:24+00:00",
    "active": true
   },
   {
@@ -170,11 +170,11 @@
     }
    ],
    "first_seen": "2026-12-08T11:05+00:00",
-   "last_seen": "2026-12-08T17:45+00:00",
+   "last_seen": "2026-12-08T18:24+00:00",
    "active": true
   },
   {
-   "url": "https://www.huurwoningen.nl/in/eindhoven/",
+   "url": "https://www.huurwoningen.nl/huren/eindhoven/c9308317/grenenhout/",
    "id": "huurwoningen|grenenhout|5621DA|1540",
    "title": "Appartement Grenenhout",
    "address": "Grenenhout, 5621DA Eindhoven (Erp)",
@@ -193,16 +193,16 @@
    "key": "grenenhout|5621da|1540",
    "links": [
     {
-     "source": "huurwoningen (search)",
-     "url": "https://www.huurwoningen.nl/in/eindhoven/"
+     "source": "huurwoningen",
+     "url": "https://www.huurwoningen.nl/huren/eindhoven/c9308317/grenenhout/"
     }
    ],
    "first_seen": "2026-12-08T11:05+00:00",
-   "last_seen": "2026-12-08T17:45+00:00",
+   "last_seen": "2026-12-08T18:24+00:00",
    "active": true
   },
   {
-   "url": "https://www.huurwoningen.nl/in/eindhoven/",
+   "url": "https://www.huurwoningen.nl/huren/eindhoven/3ae0b962/penelopestraat/",
    "id": "huurwoningen|penelopestraat|5631CJ|1056",
    "title": "Appartement Penelopestraat",
    "address": "Penelopestraat, 5631CJ Eindhoven (Begijnenbroek)",
@@ -221,20 +221,20 @@
    "key": "penelopestraat|5631cj|1056",
    "links": [
     {
-     "source": "huurwoningen (search)",
-     "url": "https://www.huurwoningen.nl/in/eindhoven/"
+     "source": "huurwoningen",
+     "url": "https://www.huurwoningen.nl/huren/eindhoven/3ae0b962/penelopestraat/"
     },
     {
-     "source": "pararius (search)",
-     "url": "https://www.pararius.nl/huurwoningen/eindhoven"
+     "source": "pararius",
+     "url": "https://www.pararius.nl/appartement-te-huur/eindhoven/6d5ddb4b/penelopestraat"
     }
    ],
    "first_seen": "2026-12-08T11:05+00:00",
-   "last_seen": "2026-12-08T17:45+00:00",
+   "last_seen": "2026-12-08T18:24+00:00",
    "active": true
   },
   {
-   "url": "https://www.huurwoningen.nl/in/eindhoven/",
+   "url": "https://www.huurwoningen.nl/huren/eindhoven/ceb42055/primulastraat/",
    "id": "huurwoningen|primulastraat|5644LK|1085",
    "title": "Appartement Primulastraat",
    "address": "Primulastraat, 5644LK Eindhoven (Kortonjo)",
@@ -253,16 +253,16 @@
    "key": "primulastraat|5644lk|1085",
    "links": [
     {
-     "source": "huurwoningen (search)",
-     "url": "https://www.huurwoningen.nl/in/eindhoven/"
+     "source": "huurwoningen",
+     "url": "https://www.huurwoningen.nl/huren/eindhoven/ceb42055/primulastraat/"
     }
    ],
    "first_seen": "2026-12-08T11:05+00:00",
-   "last_seen": "2026-12-08T17:45+00:00",
+   "last_seen": "2026-12-08T18:24+00:00",
    "active": true
   },
   {
-   "url": "https://www.huurwoningen.nl/in/eindhoven/",
+   "url": "https://www.huurwoningen.nl/huren/eindhoven/25b86c3a/vincent-van-den-heuvellaan/",
    "id": "huurwoningen|vincent van den heuvellaan|5612MZ|1493",
    "title": "Appartement Vincent van den Heuvellaan",
    "address": "Vincent van den Heuvellaan, 5612MZ Eindhoven (Oud-Woensel)",
@@ -281,16 +281,16 @@
    "key": "vincentvandenheuvellaan|5612mz|1493",
    "links": [
     {
-     "source": "huurwoningen (search)",
-     "url": "https://www.huurwoningen.nl/in/eindhoven/"
+     "source": "huurwoningen",
+     "url": "https://www.huurwoningen.nl/huren/eindhoven/25b86c3a/vincent-van-den-heuvellaan/"
     }
    ],
    "first_seen": "2026-12-08T11:05+00:00",
-   "last_seen": "2026-12-08T17:45+00:00",
+   "last_seen": "2026-12-08T18:24+00:00",
    "active": true
   },
   {
-   "url": "https://www.huurwoningen.nl/in/eindhoven/",
+   "url": "https://www.huurwoningen.nl/huren/eindhoven/c6c51241/campinastraat/",
    "id": "huurwoningen|campinastraat|5613MT|1215",
    "title": "Appartement Campinastraat",
    "address": "Campinastraat, 5613MT Eindhoven (Oud-Stratum)",
@@ -309,12 +309,12 @@
    "key": "campinastraat|5613mt|1215",
    "links": [
     {
-     "source": "huurwoningen (search)",
-     "url": "https://www.huurwoningen.nl/in/eindhoven/"
+     "source": "huurwoningen",
+     "url": "https://www.huurwoningen.nl/huren/eindhoven/c6c51241/campinastraat/"
     }
    ],
    "first_seen": "2026-12-08T11:05+00:00",
-   "last_seen": "2026-12-08T17:45+00:00",
+   "last_seen": "2026-12-08T18:24+00:00",
    "active": true
   },
   {
@@ -509,7 +509,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-08T17:45+00:00",
+   "last_seen": "2026-12-08T18:24+00:00",
    "active": true
   },
   {
@@ -535,7 +535,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-08T17:45+00:00",
+   "last_seen": "2026-12-08T18:24+00:00",
    "active": true
   },
   {
@@ -561,7 +561,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-08T17:45+00:00",
+   "last_seen": "2026-12-08T18:24+00:00",
    "active": true
   },
   {
@@ -587,7 +587,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-08T17:45+00:00",
+   "last_seen": "2026-12-08T18:24+00:00",
    "active": true
   },
   {
@@ -613,7 +613,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-08T17:45+00:00",
+   "last_seen": "2026-12-08T18:24+00:00",
    "active": true
   },
   {
@@ -639,7 +639,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-08T17:45+00:00",
+   "last_seen": "2026-12-08T18:24+00:00",
    "active": true
   },
   {
@@ -665,7 +665,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-08T17:45+00:00",
+   "last_seen": "2026-12-08T18:24+00:00",
    "active": true
   },
   {
@@ -691,7 +691,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-08T17:45+00:00",
+   "last_seen": "2026-12-08T18:24+00:00",
    "active": true
   },
   {
@@ -717,7 +717,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-08T17:45+00:00",
+   "last_seen": "2026-12-08T18:24+00:00",
    "active": true
   },
   {
@@ -743,7 +743,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-08T17:45+00:00",
+   "last_seen": "2026-12-08T18:24+00:00",
    "active": true
   },
   {
@@ -769,7 +769,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-08T17:45+00:00",
+   "last_seen": "2026-12-08T18:24+00:00",
    "active": true
   },
   {
@@ -795,7 +795,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-08T17:45+00:00",
+   "last_seen": "2026-12-08T18:24+00:00",
    "active": true
   },
   {
@@ -821,7 +821,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-08T17:45+00:00",
+   "last_seen": "2026-12-08T18:24+00:00",
    "active": true
   },
   {
@@ -847,7 +847,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-08T17:45+00:00",
+   "last_seen": "2026-12-08T18:24+00:00",
    "active": true
   },
   {
@@ -873,7 +873,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-08T17:45+00:00",
+   "last_seen": "2026-12-08T18:24+00:00",
    "active": true
   },
   {
@@ -899,7 +899,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-08T17:45+00:00",
+   "last_seen": "2026-12-08T18:24+00:00",
    "active": true
   },
   {
@@ -925,7 +925,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-08T17:45+00:00",
+   "last_seen": "2026-12-08T18:24+00:00",
    "active": true
   },
   {
@@ -951,7 +951,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-08T17:45+00:00",
+   "last_seen": "2026-12-08T18:24+00:00",
    "active": true
   },
   {
@@ -977,7 +977,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-08T17:45+00:00",
+   "last_seen": "2026-12-08T18:24+00:00",
    "active": true
   },
   {
@@ -1003,7 +1003,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-08T17:45+00:00",
+   "last_seen": "2026-12-08T18:24+00:00",
    "active": true
   },
   {
@@ -1029,7 +1029,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-08T17:45+00:00",
+   "last_seen": "2026-12-08T18:24+00:00",
    "active": true
   },
   {
@@ -1055,7 +1055,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-08T17:45+00:00",
+   "last_seen": "2026-12-08T18:24+00:00",
    "active": true
   },
   {
@@ -1083,7 +1083,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-08T17:45+00:00",
+   "last_seen": "2026-12-08T18:24+00:00",
    "active": true
   },
   {
@@ -1106,7 +1106,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-08T17:45+00:00",
+   "last_seen": "2026-12-08T18:24+00:00",
    "active": true
   },
   {
@@ -1129,7 +1129,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-08T17:45+00:00",
+   "last_seen": "2026-12-08T18:24+00:00",
    "active": true
   },
   {
@@ -1152,7 +1152,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-08T17:45+00:00",
+   "last_seen": "2026-12-08T18:24+00:00",
    "active": true
   },
   {
@@ -1195,7 +1195,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-08T17:45+00:00",
+   "last_seen": "2026-12-08T18:24+00:00",
    "active": true
   },
   {
@@ -1226,7 +1226,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-08T17:45+00:00",
+   "last_seen": "2026-12-08T18:24+00:00",
    "active": true
   },
   {
@@ -1257,7 +1257,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-08T17:45+00:00",
+   "last_seen": "2026-12-08T18:24+00:00",
    "active": true
   },
   {
@@ -1280,7 +1280,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-08T17:45+00:00",
+   "last_seen": "2026-12-08T18:24+00:00",
    "active": true
   },
   {
@@ -1303,7 +1303,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-08T17:45+00:00",
+   "last_seen": "2026-12-08T18:24+00:00",
    "active": true
   },
   {
@@ -1326,7 +1326,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-08T17:45+00:00",
+   "last_seen": "2026-12-08T18:24+00:00",
    "active": true
   },
   {
@@ -1349,7 +1349,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-08T17:45+00:00",
+   "last_seen": "2026-12-08T18:24+00:00",
    "active": true
   },
   {
@@ -1372,7 +1372,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-08T17:45+00:00",
+   "last_seen": "2026-12-08T18:24+00:00",
    "active": true
   },
   {
@@ -1395,7 +1395,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-08T17:45+00:00",
+   "last_seen": "2026-12-08T18:24+00:00",
    "active": true
   },
   {
@@ -1418,7 +1418,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-08T17:45+00:00",
+   "last_seen": "2026-12-08T18:24+00:00",
    "active": true
   },
   {
@@ -1441,7 +1441,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-08T17:45+00:00",
+   "last_seen": "2026-12-08T18:24+00:00",
    "active": true
   },
   {
@@ -1464,7 +1464,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-08T17:45+00:00",
+   "last_seen": "2026-12-08T18:24+00:00",
    "active": true
   },
   {

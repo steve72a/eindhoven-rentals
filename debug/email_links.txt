@@ -1,7 +1,7 @@
-huurwoningen	http://track.huurwoningen.nl/ls/click	->	https://www.huurwoningen.nl/in/eindhoven/	403
-huurwoningen	http://track.huurwoningen.nl/ls/click	->	https://www.huurwoningen.nl/in/eindhoven/	403
-huurwoningen	http://track.huurwoningen.nl/ls/click	->	https://www.huurwoningen.nl/in/eindhoven/	403
-huurwoningen	http://track.huurwoningen.nl/ls/click	->	https://www.huurwoningen.nl/in/eindhoven/	403
-huurwoningen	http://track.huurwoningen.nl/ls/click	->	https://www.huurwoningen.nl/in/eindhoven/	403
-pararius	https://url2220.pararius.nl/ls/click	->	https://www.pararius.nl/huurwoningen/eindhoven	403
-pararius	https://url2220.pararius.nl/ls/click	->	https://www.pararius.nl/huurwoningen/eindhoven	403
+huurwoningen	http://track.huurwoningen.nl/ls/click	->	https://www.huurwoningen.nl/huren/eindhoven/c9308317/grenenhout/	
+huurwoningen	http://track.huurwoningen.nl/ls/click	->	https://www.huurwoningen.nl/huren/eindhoven/3ae0b962/penelopestraat/	
+huurwoningen	http://track.huurwoningen.nl/ls/click	->	https://www.huurwoningen.nl/huren/eindhoven/ceb42055/primulastraat/	
+huurwoningen	http://track.huurwoningen.nl/ls/click	->	https://www.huurwoningen.nl/huren/eindhoven/25b86c3a/vincent-van-den-heuvellaan/	
+huurwoningen	http://track.huurwoningen.nl/ls/click	->	https://www.huurwoningen.nl/huren/eindhoven/c6c51241/campinastraat/	
+pararius	https://url2220.pararius.nl/ls/click	->	https://www.pararius.nl/kamer-te-huur/eindhoven/98379bc0/scheidingstraat	
+pararius	https://url2220.pararius.nl/ls/click	->	https://www.pararius.nl/appartement-te-huur/eindhoven/6d5ddb4b/penelopestraat	
