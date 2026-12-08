@@ -27,6 +27,7 @@ SITES = {
     "holland2stay": r"holland2stay\.com/residences/",
     "wooniezie": r"wooniezie\.nl/aanbod/",
 }
+POSTCODE = re.compile(r"\b56\d{2}\s?[A-Z]{2}\b")  # Eindhoven postcodes
 SENSITIVE = re.compile(r"unsubscribe|afmeld|uitschrijv|abmeld|account|settings|instelling|login|token|profile", re.I)
 
 
@@ -86,6 +87,7 @@ def email_alerts(s, cache):
         raise RuntimeError("GMAIL_USER / GMAIL_APP_PASSWORD secrets not set yet")
 
     resolved = cache.setdefault("_redirects", {})
+    resolved_status = {}
 
     def resolver(url):
         if url in resolved:
@@ -95,6 +97,7 @@ def email_alerts(s, cache):
             for _ in range(4):
                 r = s.get(target, allow_redirects=False, timeout=15, stream=True)
                 r.close()
+                resolved_status[url] = r.status_code
                 loc = r.headers.get("Location")
                 if not loc or r.status_code not in (301, 302, 303, 307, 308):
                     break
@@ -133,43 +136,56 @@ def email_alerts(s, cache):
         soup = BeautifulSoup(html, "html.parser")
         for a in soup.find_all("a", href=True):
             href = a["href"].strip()
-            if not href.startswith("http") or SENSITIVE.search(href):
+            name = a.get_text(" ", strip=True)
+            if not href.startswith("http") or SENSITIVE.search(href) or len(name) < 3:
                 continue
-            url = href if re.search(SITES[src], href) else _unwrap(href, resolver)
-            url = url.split("?")[0].split("#")[0]
-            link_log.append(f"{src}\t{href.split('?')[0][:80]}\t->\t{url[:120]}")
-            if not re.search(SITES[src], url) or url in seen:
-                continue
-            seen.add(url)
-            # the listing "card" = nearest ancestor that mentions a price
-            card, node = a.get_text(" ", strip=True), a
+            # the listing "card" = nearest small ancestor with a postcode and a price
+            card, node = "", a
             for _ in range(8):
                 node = node.parent
                 if node is None:
                     break
                 t = node.get_text(" ", strip=True)
-                if "€" in t:
+                if len(t) > 500:
+                    break
+                if "€" in t and POSTCODE.search(t):
                     card = t
                     break
-            if len(card) > 600:  # ancestor spans several listings: fall back to the link text
-                card = a.get_text(" ", strip=True) or card[:300]
+            if not card:
+                continue
+            url = href if re.search(SITES[src], href) else _unwrap(href, resolver)
+            if re.search(SITES[src], url):
+                url = url.split("?")[0].split("#")[0]
+            else:
+                url = href  # tracking link; opens the listing in a browser
+            link_log.append(f"{src}\t{href.split('?')[0][:60]}\t->\t{url.split('?')[0][:120]}\t{resolved_status.get(href, '')}")
+            pc = POSTCODE.search(card)
             m2 = re.search(r"(\d{2,3})\s*m(²|2)", card)
             rooms = re.search(r"(\d+)\s*(kamers?|rooms?)", card, re.I)
-            slug = urlparse(url).path.rstrip("/").split("/")[-1].replace("-", " ")
-            title = a.get_text(" ", strip=True) or slug
+            hood = re.search(r"Eindhoven\s*\(([^)]+)\)", card)
+            if "eindhoven" not in card.lower():
+                continue
+            price = parse_price(card)
+            dedup = f"{src}|{name.lower()}|{pc.group(0).replace(' ', '').upper()}|{price}"
+            if dedup in seen:
+                continue
+            seen.add(dedup)
+            kind = re.search(r"\b(Appartement|Apartment|Studio|Huis|House|Kamer|Room|Woning)\b", card, re.I)
             out.append({
                 "url": url,
-                "id": url,
-                "title": title[:120] if len(title) > 3 else slug,
-                "address": f"{title[:120]}, Eindhoven",
-                "price": parse_price(card) if "€" in card else None,
+                "id": dedup,
+                "title": f"{kind.group(1).title() + ' ' if kind else ''}{name}",
+                "address": f"{name}, {pc.group(0)} Eindhoven" + (f" ({hood.group(1)})" if hood else ""),
+                "price": price,
                 "price_text": card[:200],
                 "size_m2": int(m2.group(1)) if m2 else None,
                 "rooms": int(rooms.group(1)) if rooms else None,
+                "furnished": "Furnished" if re.search(r"gemeubileerd|furnished", card, re.I) else
+                             ("Upholstered" if re.search(r"gestoffeerd|upholstered", card, re.I) else None),
                 "search_text": card,
                 "alert_source": src,
                 "first_seen_hint": when,
-                "notes": f"From {src} email alert.",
+                "notes": f"From {src} email alert (link opens via the alert; utilities usually excluded).",
             })
     M.logout()
     save_debug("email_links.txt", "\n".join(l for l in link_log if not SENSITIVE.search(l))[:50000])

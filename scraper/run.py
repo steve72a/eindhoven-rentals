@@ -43,6 +43,10 @@ def addr_key(l):
     t = re.sub(r"^(appartement|apartment|studio|huis|house|flat|kamer|room|woning)\s+", "", t)
     m = re.search(r"([a-zà-ÿ][a-zà-ÿ .'-]{2,}?)\s+(\d+)(?:\s*[-/ ]\s*([a-z0-9]{1,4})\b(?!\s*[a-z]{2}\b))?", t)
     if not m:
+        pc = re.search(r"\b(\d{4})\s?([a-z]{2})\b", t)
+        street = re.match(r"\s*([a-zà-ÿ][a-zà-ÿ .'-]{2,}?)\s*,", t)
+        if pc and street:
+            return f"{re.sub(r'[^a-z]', '', street.group(1))}|{pc.group(1)}{pc.group(2)}|{l.get('price')}"
         return None
     street = re.sub(r"[^a-z]", "", m.group(1))
     return f"{street}{m.group(2)}{('-' + m.group(3)) if m.group(3) else ''}"
@@ -51,6 +55,8 @@ def addr_key(l):
 def enrich(l):
     text = " ".join(str(l.get(k) or "") for k in
                     ("title", "description", "features_text", "search_text", "dwelling_type", "price_text"))
+    if l.get("bedrooms") is None and l.get("rooms"):
+        l["bedrooms"] = max(l["rooms"] - 1, 0)
     l["type"] = l.get("type_hint") or classify_type(l.get("title") or "", f"{l.get('dwelling_type') or ''} {text}")
     if l["type"] == "unknown" and (l.get("bedrooms") or 0) >= 1:
         l["type"] = "apartment"
@@ -67,8 +73,6 @@ def enrich(l):
         l["utilities_included"] = utilities_flag(l.get("price_text") or "") if l.get("price_text") else None
         if l["utilities_included"] is None:
             l["utilities_included"] = utilities_flag(text)
-    if l.get("bedrooms") is None and l.get("rooms"):
-        l["bedrooms"] = max(l["rooms"] - 1, 0)
     for k in ("search_text", "features_text", "type_hint", "two_people_hint", "first_seen_hint", "alert_source"):
         l.pop(k, None)
     if l.get("description"):
