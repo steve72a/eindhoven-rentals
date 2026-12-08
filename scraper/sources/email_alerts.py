@@ -5,6 +5,7 @@ from the last DAYS days is parsed; listings are matched across runs by URL, so
 re-reading the same email is harmless.
 """
 import email
+import hashlib
 import imaplib
 import os
 import re
@@ -27,6 +28,17 @@ SITES = {
     "holland2stay": r"holland2stay\.com/residences/",
     "wooniezie": r"wooniezie\.nl/aanbod/",
 }
+# Public search pages, used when a tracking link can't be resolved. Alert-email tracking links
+# carry the alerts account's auto-login, so they must never be published.
+FALLBACK = {
+    "pararius": "https://www.pararius.nl/huurwoningen/eindhoven",
+    "huurwoningen": "https://www.huurwoningen.nl/in/eindhoven/",
+    "funda": "https://www.funda.nl/zoeken/huur?selected_area=%5B%22eindhoven%22%5D",
+    "kamernet": "https://kamernet.nl/en/for-rent/properties-eindhoven",
+    "holland2stay": "https://www.holland2stay.com/residences?city=Eindhoven",
+    "wooniezie": "https://www.wooniezie.nl/aanbod/nu-te-huur",
+}
+TRACKING = re.compile(r"/ls/click|sendgrid|mandrillapp|list-manage|/wf/click|[?&](upn|token|login|auth)=", re.I)
 POSTCODE = re.compile(r"\b56\d{2}\s?[A-Z]{2}\b")  # Eindhoven postcodes
 SENSITIVE = re.compile(r"unsubscribe|afmeld|uitschrijv|abmeld|account|settings|instelling|login|token|profile", re.I)
 
@@ -54,13 +66,28 @@ def _html_of(msg):
     return html, text
 
 
+def _embedded(href):
+    """A real URL carried in a query parameter (redirect=..., url=...), if any."""
+    for vals in parse_qs(urlparse(href).query).values():
+        for v in vals:
+            v = unquote(v)
+            if v.startswith("http"):
+                return v
+    return None
+
+
 def _unwrap(href, resolver):
     """Return the real listing URL behind tracking links when we can."""
-    q = parse_qs(urlparse(href).query)
-    for k in ("url", "u", "redirect", "target", "destination", "link"):
-        if k in q and q[k][0].startswith("http"):
-            return unquote(q[k][0])
-    return resolver(href)
+    return _embedded(href) or resolver(href)
+
+
+def clean_link(url, src):
+    """Plain listing URL with no query/fragment; a public search page if it is still a tracking link."""
+    if not url:
+        return url
+    if TRACKING.search(url):
+        return FALLBACK.get(src, url.split("?")[0] if not re.search(r"/ls/click", url) else "")
+    return url
 
 
 def _sanitize(html):
@@ -89,12 +116,18 @@ def email_alerts(s, cache):
     resolved = cache.setdefault("_redirects", {})
     resolved_status = {}
 
+    # Old cache entries were keyed by the raw tracking URL (which logs you in): drop them.
+    for k in [k for k in resolved if k.startswith("http")]:
+        del resolved[k]
+
     def resolver(url):
-        if url in resolved:
-            return resolved[url]
-        target = url
+        ck = hashlib.sha256(url.encode()).hexdigest()[:24]
+        if ck in resolved:
+            return resolved[ck]
+        target, found = url, None
         try:
-            for _ in range(4):
+            # Stop as soon as a listing URL shows up, so we never follow it into an auto-login.
+            for _ in range(6):
                 r = s.get(target, allow_redirects=False, timeout=15, stream=True)
                 r.close()
                 resolved_status[url] = r.status_code
@@ -102,12 +135,17 @@ def email_alerts(s, cache):
                 if not loc or r.status_code not in (301, 302, 303, 307, 308):
                     break
                 target = loc if loc.startswith("http") else requests_join(target, loc)
-                if any(re.search(p, target) for p in SITES.values()):
+                for cand in (target, _embedded(target) or ""):
+                    if any(re.search(p, cand) for p in SITES.values()):
+                        found = cand.split("?")[0].split("#")[0]
+                        break
+                if found:
                     break
-        except Exception:
-            pass
-        resolved[url] = target.split("?")[0]
-        return resolved[url]
+        except Exception as e:
+            resolved_status[url] = type(e).__name__
+        if found:
+            resolved[ck] = found  # cache successes only, so a failed lookup is retried next run
+        return found or url
 
     M = imaplib.IMAP4_SSL("imap.gmail.com")
     M.login(user, pw)
@@ -157,7 +195,7 @@ def email_alerts(s, cache):
             if re.search(SITES[src], url):
                 url = url.split("?")[0].split("#")[0]
             else:
-                url = href  # tracking link; opens the listing in a browser
+                url = clean_link(href, src)  # never publish the tracking link itself
             link_log.append(f"{src}\t{href.split('?')[0][:60]}\t->\t{url.split('?')[0][:120]}\t{resolved_status.get(href, '')}")
             pc = POSTCODE.search(card)
             m2 = re.search(r"(\d{2,3})\s*m(²|2)", card)
@@ -185,7 +223,7 @@ def email_alerts(s, cache):
                 "search_text": card,
                 "alert_source": src,
                 "first_seen_hint": when,
-                "notes": f"From {src} email alert (link opens via the alert; utilities usually excluded).",
+                "notes": f"From {src} email alert (utilities usually excluded)." + ("" if re.search(SITES[src], url) else f" Direct link not found: search {name} on {src}."),
             })
     M.logout()
     save_debug("email_links.txt", "\n".join(l for l in link_log if not SENSITIVE.search(l))[:50000])

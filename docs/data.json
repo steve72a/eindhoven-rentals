@@ -67,7 +67,7 @@
    "active": true
   },
   {
-   "url": "http://track.huurwoningen.nl/ls/click?upn=u001.oxVdrKqP5m2pyDGSL9KjB6kbMW9ajMVQQtMs533-2FO7wI4dJwAx-2FLO346guhkQ6BNFO3EoWqVBTYLjbLGMu0vM1gHEjoD8UeJ1n2eLfL4Nhk7PgSr1ohTBZVVkxZWya1cFQj5RPOH85TgCnk8tFTNalXglat0V43yu3d7sKJIRMdxUtLf1t8hvWRGDmwCSBQkgielO94Rs-2B9qG5WUvHSGEUDAix6XJOzeN6B7gjZ-2BnWaJ9vROPU2f5JHTBVCP-2B6BJ3np3VbMKLtpCnXEpB-2B2cJA-3D-3DOWZ5_qGwz6uID0TOQcHvvkIn8EqNPfMFhCVeNMCAU66EJen-2BiYCFdkLBQ3LwiucBxQkSjque0agbfwe-2F2H7cslkVbC4Sxc25wtn2MXNGcnL6-2FnCF5etNrNAR3P2KYR2el7AWbnmXWm2oK8m-2BXkKX5GZYtSLfXZZ09NMW-2B0YfzJQM3rXeNid4-2B4J1dtbfLAMTQdsWaqhcf1AsFl5iLpUvZXdCNGUZkfH98h8My4VCv4wPElO3Ck-2BpDBG9lvK6aH2szBurrl2XSHcBy7qZw8pWxmdWvE7OptEceolvvaNjQHtAgeiF-2Flig-2FqcZeK1RxMW-2FO-2FvSptut00URyPi6dmdZUd6dEla65zHAuaavrfIJMF9B8igl7tiW3nQZiVHLEddC-2Bd2AmHwHIGR6rCBxM5FyLAxPa0HO-2B3N6hSStXzWCHBYcS7DC6lZ4MndB3SfGGmYIqCr7oGVkpblEEa4oM7vOCpKa2BXL2Ps-2ByFMrYA7mcybQpMrd0iRy6Hxnc4cdyFtx8zgfXoqaOjcvbS-2FcEvACt5kVUz0pPT-2BtYuav7f2UY5GL799fdR0pgnSIc4icwewYP70IJ0lXBjngR4sVYkg1m9k9JhWhY1j0bbo9meNNT7X60JUo-2F7QqzhYRILt4g3KQDnAM1dMIRnfDSMB35wOkKFccujSQwjNA-2FDnn8kkQAS4Yb2AL7gqQsrUwa7ZfJkq3zrfL5v0BGWkGaCI4ELL2ofdIp7GaPiIX9smR7V57GgDSoX3PbgsxV7BYy7xX99I3OpssqpYwzajzVJL1ZDE9t-2FqC4ydzgR989Yy5bmZHisPFX0jBZWVTvE5i4V4LU0iNLNtzr",
+   "url": "https://www.huurwoningen.nl/in/eindhoven/",
    "id": "huurwoningen|grenenhout|5621DA|1540",
    "title": "Appartement Grenenhout",
    "address": "Grenenhout, 5621DA Eindhoven (Erp)",
@@ -76,7 +76,7 @@
    "size_m2": 77,
    "rooms": 3,
    "furnished": null,
-   "notes": "From huurwoningen email alert (link opens via the alert; utilities usually excluded).",
+   "notes": "From huurwoningen email alert (utilities usually excluded). Direct huurwoningen link not found: search the street there.",
    "source": "huurwoningen",
    "bedrooms": 2,
    "type": "apartment",
@@ -86,8 +86,8 @@
    "key": "grenenhout|5621da|1540",
    "links": [
     {
-     "source": "huurwoningen",
-     "url": "http://track.huurwoningen.nl/ls/click?upn=u001.oxVdrKqP5m2pyDGSL9KjB6kbMW9ajMVQQtMs533-2FO7wI4dJwAx-2FLO346guhkQ6BNFO3EoWqVBTYLjbLGMu0vM1gHEjoD8UeJ1n2eLfL4Nhk7PgSr1ohTBZVVkxZWya1cFQj5RPOH85TgCnk8tFTNalXglat0V43yu3d7sKJIRMdxUtLf1t8hvWRGDmwCSBQkgielO94Rs-2B9qG5WUvHSGEUDAix6XJOzeN6B7gjZ-2BnWaJ9vROPU2f5JHTBVCP-2B6BJ3np3VbMKLtpCnXEpB-2B2cJA-3D-3DOWZ5_qGwz6uID0TOQcHvvkIn8EqNPfMFhCVeNMCAU66EJen-2BiYCFdkLBQ3LwiucBxQkSjque0agbfwe-2F2H7cslkVbC4Sxc25wtn2MXNGcnL6-2FnCF5etNrNAR3P2KYR2el7AWbnmXWm2oK8m-2BXkKX5GZYtSLfXZZ09NMW-2B0YfzJQM3rXeNid4-2B4J1dtbfLAMTQdsWaqhcf1AsFl5iLpUvZXdCNGUZkfH98h8My4VCv4wPElO3Ck-2BpDBG9lvK6aH2szBurrl2XSHcBy7qZw8pWxmdWvE7OptEceolvvaNjQHtAgeiF-2Flig-2FqcZeK1RxMW-2FO-2FvSptut00URyPi6dmdZUd6dEla65zHAuaavrfIJMF9B8igl7tiW3nQZiVHLEddC-2Bd2AmHwHIGR6rCBxM5FyLAxPa0HO-2B3N6hSStXzWCHBYcS7DC6lZ4MndB3SfGGmYIqCr7oGVkpblEEa4oM7vOCpKa2BXL2Ps-2ByFMrYA7mcybQpMrd0iRy6Hxnc4cdyFtx8zgfXoqaOjcvbS-2FcEvACt5kVUz0pPT-2BtYuav7f2UY5GL799fdR0pgnSIc4icwewYP70IJ0lXBjngR4sVYkg1m9k9JhWhY1j0bbo9meNNT7X60JUo-2F7QqzhYRILt4g3KQDnAM1dMIRnfDSMB35wOkKFccujSQwjNA-2FDnn8kkQAS4Yb2AL7gqQsrUwa7ZfJkq3zrfL5v0BGWkGaCI4ELL2ofdIp7GaPiIX9smR7V57GgDSoX3PbgsxV7BYy7xX99I3OpssqpYwzajzVJL1ZDE9t-2FqC4ydzgR989Yy5bmZHisPFX0jBZWVTvE5i4V4LU0iNLNtzr"
+     "source": "huurwoningen (search)",
+     "url": "https://www.huurwoningen.nl/in/eindhoven/"
     }
    ],
    "first_seen": "2026-12-08T11:05+00:00",
@@ -95,7 +95,7 @@
    "active": true
   },
   {
-   "url": "http://track.huurwoningen.nl/ls/click?upn=u001.oxVdrKqP5m2pyDGSL9KjB6kbMW9ajMVQQtMs533-2FO7wI4dJwAx-2FLO346guhkQ6BNnCZazNk0ZgPge-2FIAYeMLQ1guO89oFEMAnUxLpudVqWlIh0Bt9wJZcrpXA9GGjpKBTI85Kr-2F0egshkR56z6PLouJT4o4THpdLSc9PeVLyvSu0wuwsOiSXjkvPFGh7bPYwH-2FSrUBPq5V5RldIpR8MB73u5WyysTbL8PPTf4DsKCYN7NdQx64y5ysNVseJYJfpZViENYH1t9gZcL9a7HwQMeA-3D-3DbSh-_qGwz6uID0TOQcHvvkIn8EqNPfMFhCVeNMCAU66EJen-2BiYCFdkLBQ3LwiucBxQkSjque0agbfwe-2F2H7cslkVbC4Sxc25wtn2MXNGcnL6-2FnCF5etNrNAR3P2KYR2el7AWbnmXWm2oK8m-2BXkKX5GZYtSLfXZZ09NMW-2B0YfzJQM3rXeNid4-2B4J1dtbfLAMTQdsWaqhcf1AsFl5iLpUvZXdCNGUZkfH98h8My4VCv4wPElO3Ck-2BpDBG9lvK6aH2szBurrl2XSHcBy7qZw8pWxmdWvE7OptEceolvvaNjQHtAgeiF-2Flig-2FqcZeK1RxMW-2FO-2FvSptut00URyPi6dmdZUd6dEla65zHAuaavrfIJMF9B8igl7tiW3nQZiVHLEddC-2Bd2AmHwHIGR6rCBxM5FyLAxPa0HO-2B3N6hSStXzWCHBYcS7DC6lZ4MndB3SfGGmYIqCr7oGVkpblEEa4oM7vOCpKa2BXL2Ps-2ByFMrYA7mcybQpMrd0iRy6Hxnc4cdyFtx8zgfXoqaOjcvbS-2FcEvACt5kVUz0pPT-2BtYuav7f2UY5GL799fdR0pgnSIc4icwewYP70IJ0lXBjngR4sVYkg1m9k9JhWhY1j0bbo9meNNT7X60JUqwOVKszU0MdMVsnvSqmxW7GOiyXenbYvsXfcR5vUzZksghAZVUUWdkJCSMifkyLY-2BiR1Hd2J7Gkx0xFW-2B9jqQweNX0Wkfd-2F-2BxJ-2FV2l8OtdXEK8JCeQVpRKxC7iI1trPLaXDxqn7NqrNGeqNX7VmEBrFZ-2B6BhnOlP6IIe5htJzzdm7EGab-2Bpn4KyF-2Fqfxut-2FqYTYThLyYHgN09mXgrS9UUV",
+   "url": "https://www.huurwoningen.nl/in/eindhoven/",
    "id": "huurwoningen|penelopestraat|5631CJ|1056",
    "title": "Appartement Penelopestraat",
    "address": "Penelopestraat, 5631CJ Eindhoven (Begijnenbroek)",
@@ -104,7 +104,7 @@
    "size_m2": 55,
    "rooms": 2,
    "furnished": null,
-   "notes": "From huurwoningen email alert (link opens via the alert; utilities usually excluded).",
+   "notes": "From huurwoningen email alert (utilities usually excluded). Direct huurwoningen link not found: search the street there. Direct pararius link not found: search the street there.",
    "source": "huurwoningen",
    "bedrooms": 1,
    "type": "apartment",
@@ -114,12 +114,12 @@
    "key": "penelopestraat|5631cj|1056",
    "links": [
     {
-     "source": "huurwoningen",
-     "url": "http://track.huurwoningen.nl/ls/click?upn=u001.oxVdrKqP5m2pyDGSL9KjB6kbMW9ajMVQQtMs533-2FO7wI4dJwAx-2FLO346guhkQ6BNnCZazNk0ZgPge-2FIAYeMLQ1guO89oFEMAnUxLpudVqWlIh0Bt9wJZcrpXA9GGjpKBTI85Kr-2F0egshkR56z6PLouJT4o4THpdLSc9PeVLyvSu0wuwsOiSXjkvPFGh7bPYwH-2FSrUBPq5V5RldIpR8MB73u5WyysTbL8PPTf4DsKCYN7NdQx64y5ysNVseJYJfpZViENYH1t9gZcL9a7HwQMeA-3D-3DbSh-_qGwz6uID0TOQcHvvkIn8EqNPfMFhCVeNMCAU66EJen-2BiYCFdkLBQ3LwiucBxQkSjque0agbfwe-2F2H7cslkVbC4Sxc25wtn2MXNGcnL6-2FnCF5etNrNAR3P2KYR2el7AWbnmXWm2oK8m-2BXkKX5GZYtSLfXZZ09NMW-2B0YfzJQM3rXeNid4-2B4J1dtbfLAMTQdsWaqhcf1AsFl5iLpUvZXdCNGUZkfH98h8My4VCv4wPElO3Ck-2BpDBG9lvK6aH2szBurrl2XSHcBy7qZw8pWxmdWvE7OptEceolvvaNjQHtAgeiF-2Flig-2FqcZeK1RxMW-2FO-2FvSptut00URyPi6dmdZUd6dEla65zHAuaavrfIJMF9B8igl7tiW3nQZiVHLEddC-2Bd2AmHwHIGR6rCBxM5FyLAxPa0HO-2B3N6hSStXzWCHBYcS7DC6lZ4MndB3SfGGmYIqCr7oGVkpblEEa4oM7vOCpKa2BXL2Ps-2ByFMrYA7mcybQpMrd0iRy6Hxnc4cdyFtx8zgfXoqaOjcvbS-2FcEvACt5kVUz0pPT-2BtYuav7f2UY5GL799fdR0pgnSIc4icwewYP70IJ0lXBjngR4sVYkg1m9k9JhWhY1j0bbo9meNNT7X60JUqwOVKszU0MdMVsnvSqmxW7GOiyXenbYvsXfcR5vUzZksghAZVUUWdkJCSMifkyLY-2BiR1Hd2J7Gkx0xFW-2B9jqQweNX0Wkfd-2F-2BxJ-2FV2l8OtdXEK8JCeQVpRKxC7iI1trPLaXDxqn7NqrNGeqNX7VmEBrFZ-2B6BhnOlP6IIe5htJzzdm7EGab-2Bpn4KyF-2Fqfxut-2FqYTYThLyYHgN09mXgrS9UUV"
+     "source": "huurwoningen (search)",
+     "url": "https://www.huurwoningen.nl/in/eindhoven/"
     },
     {
-     "source": "pararius",
-     "url": "https://url2220.pararius.nl/ls/click?upn=u001.dTRjjQ5KVQtAco72JnKMAkkawmd4iwhSWySa0b0lCqsSOWBz1e-2B0NLBdHNOLOZW-2FFA4QfyHS8-2BSAYjQmqAukXEmzfT-2FdalNEGqvzxBxzER1TMppp4Roan6oPqq9uhL-2FDdONDb3F-2BK-2Br2IpVqeYrpifAQZGduYasYD8k6XIw4vxaPtguzzUEZs3APMzk4gRgaVVWqzt57BphBUsawe-2F-2BkzKXGmeCnzl9jZfqYJm4kuqKli-2FGoVOT-2B7IkXPv8pyEZ4IuNb_qGwz6uID0TOQcHvvkIn8EqNPfMFhCVeNMCAU66EJen-2BiYCFdkLBQ3LwiucBxQkSjque0agbfwe-2F2H7cslkVbC9vp33mLKfyVN9aCM2nrXm8X2sxA40v1-2FwiVRtq7oB1tZLjyEcSDwt2vuPH5TuiYiB2vf5WT0oiAVCRK57uJiDdp22vZHM9jP8-2FDpHUyNFl95NlNSg7MhejuMBMUAsoqgOcbVXPOTqFOeS5trOH7NLBtCCpxGpStxHcG6eGCQ942V9aeJavEZShxG4NIynoOJ0h4e9Ni3Sg7tKX-2FvbZDuy7BSJdTKOukp9MgMZkiX0g2HFC3cgPkpHZFvQGTLLvtb1KK57lQv8uNfhKHS5qQ-2B9hqdwxhRNJaAeEIuQnfFDhk7w-2F-2FgDjjpxQmShq9BL6AUrIR6ptHkwmdA2gngWOp31d9Bs7tQLX8i9mmUSLNe9qf0JsuHm9VEEEQ1bQ19PhdXZmxt0QL00sPICUD6RGXLHTUQJjUuAAatuCuIVf6Qra6EcnmzcParF4dqFyypAznS-2B4aOBFoR9XoxJBMUUhBBwte32s46faNHybASa6HSvyWARpNCdHwkzsFYMkRmMAe4fjsAZEdZbutPcWEMqqU6wQ1e4T896-2BaNKkZHy5y56zZmITQGB-2BufEnf9e8mRoC9EQ-3D-3D"
+     "source": "pararius (search)",
+     "url": "https://www.pararius.nl/huurwoningen/eindhoven"
     }
    ],
    "first_seen": "2026-12-08T11:05+00:00",
@@ -127,7 +127,7 @@
    "active": true
   },
   {
-   "url": "http://track.huurwoningen.nl/ls/click?upn=u001.oxVdrKqP5m2pyDGSL9KjB6kbMW9ajMVQQtMs533-2FO7wI4dJwAx-2FLO346guhkQ6BN8CvA6D37EHrrbhfCQhYfRZB3zn9Os4z4puKrMGilXKXfMbjkYbdmth4e-2F0uZ9VIOy24xeN7bbG0HjgphVN1rTFkjjAHaONw4QBc77qBhINUJaGblKzQioB2on0Ix0Gj6-2F3ZSi-2FK9N4uJs6gCInqdehaRooRo0i5Y5EW5kXsxyA6EXZDK7nuUwI1ZECfF9VuCGM7q-2BptvowQvcW5oVk4tnQ-3D-3DTU5f_qGwz6uID0TOQcHvvkIn8EqNPfMFhCVeNMCAU66EJen-2BiYCFdkLBQ3LwiucBxQkSjque0agbfwe-2F2H7cslkVbC4Sxc25wtn2MXNGcnL6-2FnCF5etNrNAR3P2KYR2el7AWbnmXWm2oK8m-2BXkKX5GZYtSLfXZZ09NMW-2B0YfzJQM3rXeNid4-2B4J1dtbfLAMTQdsWaqhcf1AsFl5iLpUvZXdCNGUZkfH98h8My4VCv4wPElO3Ck-2BpDBG9lvK6aH2szBurrl2XSHcBy7qZw8pWxmdWvE7OptEceolvvaNjQHtAgeiF-2Flig-2FqcZeK1RxMW-2FO-2FvSptut00URyPi6dmdZUd6dEla65zHAuaavrfIJMF9B8igl7tiW3nQZiVHLEddC-2Bd2AmHwHIGR6rCBxM5FyLAxPa0HO-2B3N6hSStXzWCHBYcS7DC6lZ4MndB3SfGGmYIqCr7oGVkpblEEa4oM7vOCpKa2BXL2Ps-2ByFMrYA7mcybQpMrd0iRy6Hxnc4cdyFtx8zgfXoqaOjcvbS-2FcEvACt5kVUz0pPT-2BtYuav7f2UY5GL799fdR0pgnSIc4icwewYP70IJ0lXBjngR4sVYkg1m9k9JhWhY1j0bbo9meNNT7X60JUprN2VMKDifpau0xpfQtwsNMhyiCwrnp3HxCqLZAANsTmQyPrAJbQzwIbuZoLSOD-2F1z9PMJmYVIDEed-2F-2FCA5RGVKxhzBj3WAmulCj2dj8WXdyWEDjx4zCNGbr4tAkxtUqW6kpMxwL61VwqT-2BT3OqZh9to5dwrMNSPlcfcz9jzBZisrtYQ-2FAbDsVzrJJtnckS-2F-2BPHJqUbrmDBBWDkfEBXsxu",
+   "url": "https://www.huurwoningen.nl/in/eindhoven/",
    "id": "huurwoningen|primulastraat|5644LK|1085",
    "title": "Appartement Primulastraat",
    "address": "Primulastraat, 5644LK Eindhoven (Kortonjo)",
@@ -136,7 +136,7 @@
    "size_m2": 55,
    "rooms": 3,
    "furnished": "Furnished",
-   "notes": "From huurwoningen email alert (link opens via the alert; utilities usually excluded).",
+   "notes": "From huurwoningen email alert (utilities usually excluded). Direct huurwoningen link not found: search the street there.",
    "source": "huurwoningen",
    "bedrooms": 2,
    "type": "apartment",
@@ -146,8 +146,8 @@
    "key": "primulastraat|5644lk|1085",
    "links": [
     {
-     "source": "huurwoningen",
-     "url": "http://track.huurwoningen.nl/ls/click?upn=u001.oxVdrKqP5m2pyDGSL9KjB6kbMW9ajMVQQtMs533-2FO7wI4dJwAx-2FLO346guhkQ6BN8CvA6D37EHrrbhfCQhYfRZB3zn9Os4z4puKrMGilXKXfMbjkYbdmth4e-2F0uZ9VIOy24xeN7bbG0HjgphVN1rTFkjjAHaONw4QBc77qBhINUJaGblKzQioB2on0Ix0Gj6-2F3ZSi-2FK9N4uJs6gCInqdehaRooRo0i5Y5EW5kXsxyA6EXZDK7nuUwI1ZECfF9VuCGM7q-2BptvowQvcW5oVk4tnQ-3D-3DTU5f_qGwz6uID0TOQcHvvkIn8EqNPfMFhCVeNMCAU66EJen-2BiYCFdkLBQ3LwiucBxQkSjque0agbfwe-2F2H7cslkVbC4Sxc25wtn2MXNGcnL6-2FnCF5etNrNAR3P2KYR2el7AWbnmXWm2oK8m-2BXkKX5GZYtSLfXZZ09NMW-2B0YfzJQM3rXeNid4-2B4J1dtbfLAMTQdsWaqhcf1AsFl5iLpUvZXdCNGUZkfH98h8My4VCv4wPElO3Ck-2BpDBG9lvK6aH2szBurrl2XSHcBy7qZw8pWxmdWvE7OptEceolvvaNjQHtAgeiF-2Flig-2FqcZeK1RxMW-2FO-2FvSptut00URyPi6dmdZUd6dEla65zHAuaavrfIJMF9B8igl7tiW3nQZiVHLEddC-2Bd2AmHwHIGR6rCBxM5FyLAxPa0HO-2B3N6hSStXzWCHBYcS7DC6lZ4MndB3SfGGmYIqCr7oGVkpblEEa4oM7vOCpKa2BXL2Ps-2ByFMrYA7mcybQpMrd0iRy6Hxnc4cdyFtx8zgfXoqaOjcvbS-2FcEvACt5kVUz0pPT-2BtYuav7f2UY5GL799fdR0pgnSIc4icwewYP70IJ0lXBjngR4sVYkg1m9k9JhWhY1j0bbo9meNNT7X60JUprN2VMKDifpau0xpfQtwsNMhyiCwrnp3HxCqLZAANsTmQyPrAJbQzwIbuZoLSOD-2F1z9PMJmYVIDEed-2F-2FCA5RGVKxhzBj3WAmulCj2dj8WXdyWEDjx4zCNGbr4tAkxtUqW6kpMxwL61VwqT-2BT3OqZh9to5dwrMNSPlcfcz9jzBZisrtYQ-2FAbDsVzrJJtnckS-2F-2BPHJqUbrmDBBWDkfEBXsxu"
+     "source": "huurwoningen (search)",
+     "url": "https://www.huurwoningen.nl/in/eindhoven/"
     }
    ],
    "first_seen": "2026-12-08T11:05+00:00",
@@ -155,7 +155,7 @@
    "active": true
   },
   {
-   "url": "http://track.huurwoningen.nl/ls/click?upn=u001.oxVdrKqP5m2pyDGSL9KjB6kbMW9ajMVQQtMs533-2FO7wI4dJwAx-2FLO346guhkQ6BNRemQD2zD9sLIZLtaOa7BtsN30a99wF3refFTamQeB9rowVdYpUuSVIvfho2Tw3dStbheooDoWVk3u4It0xNRBpHkZom8OlxMHPAA0r9IipBk7FlZPHAPTqPD82JVe3BLdz2IO5u-2FMtEYWDylboTrW7JpzF0pqZdCM9WZEFvnezNqfabZnB3ruVhQLv-2FBqi-2Bi-2BWgj-2BI4kfmZq7j8nYpvPWg-3D-3DphlN_qGwz6uID0TOQcHvvkIn8EqNPfMFhCVeNMCAU66EJen-2BiYCFdkLBQ3LwiucBxQkSjque0agbfwe-2F2H7cslkVbC4Sxc25wtn2MXNGcnL6-2FnCF5etNrNAR3P2KYR2el7AWbnmXWm2oK8m-2BXkKX5GZYtSLfXZZ09NMW-2B0YfzJQM3rXeNid4-2B4J1dtbfLAMTQdsWaqhcf1AsFl5iLpUvZXdCNGUZkfH98h8My4VCv4wPElO3Ck-2BpDBG9lvK6aH2szBurrl2XSHcBy7qZw8pWxmdWvE7OptEceolvvaNjQHtAgeiF-2Flig-2FqcZeK1RxMW-2FO-2FvSptut00URyPi6dmdZUd6dEla65zHAuaavrfIJMF9B8igl7tiW3nQZiVHLEddC-2Bd2AmHwHIGR6rCBxM5FyLAxPa0HO-2B3N6hSStXzWCHBYcS7DC6lZ4MndB3SfGGmYIqCr7oGVkpblEEa4oM7vOCpKa2BXL2Ps-2ByFMrYA7mcybQpMrd0iRy6Hxnc4cdyFtx8zgfXoqaOjcvbS-2FcEvACt5kVUz0pPT-2BtYuav7f2UY5GL799fdR0pgnSIc4icwewYP70IJ0lXBjngR4sVYkg1m9k9JhWhY1j0bbo9meNNT7X60JUr8bmoKcpjIDrBG41JJe-2B86Gc4U85TgMCN3Q5unYRGyrmhbUo7QQJS-2Fw7J7V0GXe68vF6ALg3BiSv0Yd6oq3urW-2FnMLcf6R8JOV9hX3CLbZU5p-2BF6-2BYEbIIxJVx7vWkkfHBYJxXt5pvE1hy9bSq159-2FHdWs2fxkHtCMj2QKcnFsFHL1LCmhARVP9mkq5L0oWNIiIVkANtyF-2FjBiqjcH7iFI",
+   "url": "https://www.huurwoningen.nl/in/eindhoven/",
    "id": "huurwoningen|vincent van den heuvellaan|5612MZ|1493",
    "title": "Appartement Vincent van den Heuvellaan",
    "address": "Vincent van den Heuvellaan, 5612MZ Eindhoven (Oud-Woensel)",
@@ -164,7 +164,7 @@
    "size_m2": 70,
    "rooms": 2,
    "furnished": null,
-   "notes": "From huurwoningen email alert (link opens via the alert; utilities usually excluded).",
+   "notes": "From huurwoningen email alert (utilities usually excluded). Direct huurwoningen link not found: search the street there.",
    "source": "huurwoningen",
    "bedrooms": 1,
    "type": "apartment",
@@ -174,8 +174,8 @@
    "key": "vincentvandenheuvellaan|5612mz|1493",
    "links": [
     {
-     "source": "huurwoningen",
-     "url": "http://track.huurwoningen.nl/ls/click?upn=u001.oxVdrKqP5m2pyDGSL9KjB6kbMW9ajMVQQtMs533-2FO7wI4dJwAx-2FLO346guhkQ6BNRemQD2zD9sLIZLtaOa7BtsN30a99wF3refFTamQeB9rowVdYpUuSVIvfho2Tw3dStbheooDoWVk3u4It0xNRBpHkZom8OlxMHPAA0r9IipBk7FlZPHAPTqPD82JVe3BLdz2IO5u-2FMtEYWDylboTrW7JpzF0pqZdCM9WZEFvnezNqfabZnB3ruVhQLv-2FBqi-2Bi-2BWgj-2BI4kfmZq7j8nYpvPWg-3D-3DphlN_qGwz6uID0TOQcHvvkIn8EqNPfMFhCVeNMCAU66EJen-2BiYCFdkLBQ3LwiucBxQkSjque0agbfwe-2F2H7cslkVbC4Sxc25wtn2MXNGcnL6-2FnCF5etNrNAR3P2KYR2el7AWbnmXWm2oK8m-2BXkKX5GZYtSLfXZZ09NMW-2B0YfzJQM3rXeNid4-2B4J1dtbfLAMTQdsWaqhcf1AsFl5iLpUvZXdCNGUZkfH98h8My4VCv4wPElO3Ck-2BpDBG9lvK6aH2szBurrl2XSHcBy7qZw8pWxmdWvE7OptEceolvvaNjQHtAgeiF-2Flig-2FqcZeK1RxMW-2FO-2FvSptut00URyPi6dmdZUd6dEla65zHAuaavrfIJMF9B8igl7tiW3nQZiVHLEddC-2Bd2AmHwHIGR6rCBxM5FyLAxPa0HO-2B3N6hSStXzWCHBYcS7DC6lZ4MndB3SfGGmYIqCr7oGVkpblEEa4oM7vOCpKa2BXL2Ps-2ByFMrYA7mcybQpMrd0iRy6Hxnc4cdyFtx8zgfXoqaOjcvbS-2FcEvACt5kVUz0pPT-2BtYuav7f2UY5GL799fdR0pgnSIc4icwewYP70IJ0lXBjngR4sVYkg1m9k9JhWhY1j0bbo9meNNT7X60JUr8bmoKcpjIDrBG41JJe-2B86Gc4U85TgMCN3Q5unYRGyrmhbUo7QQJS-2Fw7J7V0GXe68vF6ALg3BiSv0Yd6oq3urW-2FnMLcf6R8JOV9hX3CLbZU5p-2BF6-2BYEbIIxJVx7vWkkfHBYJxXt5pvE1hy9bSq159-2FHdWs2fxkHtCMj2QKcnFsFHL1LCmhARVP9mkq5L0oWNIiIVkANtyF-2FjBiqjcH7iFI"
+     "source": "huurwoningen (search)",
+     "url": "https://www.huurwoningen.nl/in/eindhoven/"
     }
    ],
    "first_seen": "2026-12-08T11:05+00:00",
@@ -183,7 +183,7 @@
    "active": true
   },
   {
-   "url": "http://track.huurwoningen.nl/ls/click?upn=u001.oxVdrKqP5m2pyDGSL9KjB6kbMW9ajMVQQtMs533-2FO7wI4dJwAx-2FLO346guhkQ6BNgnDmEvpNu-2FDpy8fKvxgq-2F6otXYYRhk1MEcNsK7sy-2FsmUHsJR63subWYeD5J-2FrqfQLVCoag5zSDV7FBZQdEgy8LGQaeFa-2FaYa0xLNODYJC3xe4-2BImgkqUQ6d-2Fau9ojzWgiXHW-2BghJNO9G7mctKCZLfW1d5L1Lyug0g4KithR2F9OEXM6fCeTp4uHLYxekuHMO5Iiu8QAwjYzGE715bc9W6A-3D-3DDIKY_qGwz6uID0TOQcHvvkIn8EqNPfMFhCVeNMCAU66EJen-2BiYCFdkLBQ3LwiucBxQkSjque0agbfwe-2F2H7cslkVbC4Sxc25wtn2MXNGcnL6-2FnCF5etNrNAR3P2KYR2el7AWbnmXWm2oK8m-2BXkKX5GZYtSLfXZZ09NMW-2B0YfzJQM3rXeNid4-2B4J1dtbfLAMTQdsWaqhcf1AsFl5iLpUvZXdCNGUZkfH98h8My4VCv4wPElO3Ck-2BpDBG9lvK6aH2szBurrl2XSHcBy7qZw8pWxmdWvE7OptEceolvvaNjQHtAgeiF-2Flig-2FqcZeK1RxMW-2FO-2FvSptut00URyPi6dmdZUd6dEla65zHAuaavrfIJMF9B8igl7tiW3nQZiVHLEddC-2Bd2AmHwHIGR6rCBxM5FyLAxPa0HO-2B3N6hSStXzWCHBYcS7DC6lZ4MndB3SfGGmYIqCr7oGVkpblEEa4oM7vOCpKa2BXL2Ps-2ByFMrYA7mcybQpMrd0iRy6Hxnc4cdyFtx8zgfXoqaOjcvbS-2FcEvACt5kVUz0pPT-2BtYuav7f2UY5GL799fdR0pgnSIc4icwewYP70IJ0lXBjngR4sVYkg1m9k9JhWhY1j0bbo9meNNT7X60JUoROAmOimqr6tRlBL4oS8tt6b1kb0rGdmjmZJtKyQ4p6S3fdJCPKPc-2B2sxP268Dk3H4rHcD-2F3KumhzUbJthl-2B4bB4CFQvWSQcGMMc8jgP9nL-2FcQ0dTBE-2FrBXrMg4XFKaZxUaB8Y487EfZON-2F8oMGSSAlVnTaGGCHmaRbOdhxkcKKVZ16siEMeHj7iOFjwrSEuuvkD1qun9a4w69-2FoM9Ngvl",
+   "url": "https://www.huurwoningen.nl/in/eindhoven/",
    "id": "huurwoningen|campinastraat|5613MT|1215",
    "title": "Appartement Campinastraat",
    "address": "Campinastraat, 5613MT Eindhoven (Oud-Stratum)",
@@ -192,7 +192,7 @@
    "size_m2": 59,
    "rooms": 2,
    "furnished": null,
-   "notes": "From huurwoningen email alert (link opens via the alert; utilities usually excluded).",
+   "notes": "From huurwoningen email alert (utilities usually excluded). Direct huurwoningen link not found: search the street there.",
    "source": "huurwoningen",
    "bedrooms": 1,
    "type": "apartment",
@@ -202,8 +202,8 @@
    "key": "campinastraat|5613mt|1215",
    "links": [
     {
-     "source": "huurwoningen",
-     "url": "http://track.huurwoningen.nl/ls/click?upn=u001.oxVdrKqP5m2pyDGSL9KjB6kbMW9ajMVQQtMs533-2FO7wI4dJwAx-2FLO346guhkQ6BNgnDmEvpNu-2FDpy8fKvxgq-2F6otXYYRhk1MEcNsK7sy-2FsmUHsJR63subWYeD5J-2FrqfQLVCoag5zSDV7FBZQdEgy8LGQaeFa-2FaYa0xLNODYJC3xe4-2BImgkqUQ6d-2Fau9ojzWgiXHW-2BghJNO9G7mctKCZLfW1d5L1Lyug0g4KithR2F9OEXM6fCeTp4uHLYxekuHMO5Iiu8QAwjYzGE715bc9W6A-3D-3DDIKY_qGwz6uID0TOQcHvvkIn8EqNPfMFhCVeNMCAU66EJen-2BiYCFdkLBQ3LwiucBxQkSjque0agbfwe-2F2H7cslkVbC4Sxc25wtn2MXNGcnL6-2FnCF5etNrNAR3P2KYR2el7AWbnmXWm2oK8m-2BXkKX5GZYtSLfXZZ09NMW-2B0YfzJQM3rXeNid4-2B4J1dtbfLAMTQdsWaqhcf1AsFl5iLpUvZXdCNGUZkfH98h8My4VCv4wPElO3Ck-2BpDBG9lvK6aH2szBurrl2XSHcBy7qZw8pWxmdWvE7OptEceolvvaNjQHtAgeiF-2Flig-2FqcZeK1RxMW-2FO-2FvSptut00URyPi6dmdZUd6dEla65zHAuaavrfIJMF9B8igl7tiW3nQZiVHLEddC-2Bd2AmHwHIGR6rCBxM5FyLAxPa0HO-2B3N6hSStXzWCHBYcS7DC6lZ4MndB3SfGGmYIqCr7oGVkpblEEa4oM7vOCpKa2BXL2Ps-2ByFMrYA7mcybQpMrd0iRy6Hxnc4cdyFtx8zgfXoqaOjcvbS-2FcEvACt5kVUz0pPT-2BtYuav7f2UY5GL799fdR0pgnSIc4icwewYP70IJ0lXBjngR4sVYkg1m9k9JhWhY1j0bbo9meNNT7X60JUoROAmOimqr6tRlBL4oS8tt6b1kb0rGdmjmZJtKyQ4p6S3fdJCPKPc-2B2sxP268Dk3H4rHcD-2F3KumhzUbJthl-2B4bB4CFQvWSQcGMMc8jgP9nL-2FcQ0dTBE-2FrBXrMg4XFKaZxUaB8Y487EfZON-2F8oMGSSAlVnTaGGCHmaRbOdhxkcKKVZ16siEMeHj7iOFjwrSEuuvkD1qun9a4w69-2FoM9Ngvl"
+     "source": "huurwoningen (search)",
+     "url": "https://www.huurwoningen.nl/in/eindhoven/"
     }
    ],
    "first_seen": "2026-12-08T11:05+00:00",

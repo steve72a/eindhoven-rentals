@@ -8,6 +8,7 @@ from datetime import datetime, timezone
 
 from .common import session, two_people, classify_type, utilities_flag
 from .sources import api_sources, generic, kamernet, marktplaats, email_alerts
+from .sources.email_alerts import clean_link, FALLBACK
 
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 DATA = os.path.join(ROOT, "docs", "data.json")
@@ -175,6 +176,16 @@ def main(only=None):
             merged[key] = p
         elif p.get("gone_since", now) > _days_ago(14):
             merged[key] = p
+
+    # Safety net: no alert-email tracking link (auto-login) may reach the public page
+    for l in merged.values():
+        for x in l.get("links") or []:
+            x["url"] = clean_link(x["url"], x.get("source")) or x["url"]
+            if x["url"] in FALLBACK.values() and "(search)" not in (x.get("source") or ""):
+                x["source"] = f'{x.get("source")} (search)'
+        l["links"] = [x for x in l.get("links") or [] if x["url"]]
+        if l.get("url"):
+            l["url"] = clean_link(l["url"], l.get("source")) or (l["links"][0]["url"] if l["links"] else "")
 
     listings = sorted(merged.values(), key=lambda x: x.get("first_seen", ""), reverse=True)
     save(DATA, {"updated": now, "health": health, "listings": listings})
