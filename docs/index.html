@@ -44,6 +44,9 @@
   .card.st-potential { border-color:var(--amber); border-width:2px; }
   .card.st-contacted { border-color:var(--green); border-width:2px; }
   .card.st-no { opacity:.45; }
+  .tag.mark-potential { color:var(--amber); border-color:var(--amber); font-weight:600; }
+  .tag.mark-contacted { color:var(--green); border-color:var(--green); font-weight:600; }
+  #ownerBtn { color:var(--blue); }
 </style>
 </head>
 <body>
@@ -67,7 +70,7 @@
       <option value="yes">Confirmed only</option>
       <option value="all">Show all</option>
     </select></label>
-  <label>My status
+  <label id="statusLabel">My status
     <select id="status">
       <option value="hideNo" selected>All except "Not interested"</option>
       <option value="all">All</option>
@@ -86,22 +89,88 @@
     </select></label>
 </div>
 <div class="health" id="health"></div>
+<div class="health"><a href="#" id="ownerBtn">Edit marks</a> <span id="saveMsg"></span></div>
 <div class="count" id="count"></div>
 <main id="list"></main>
 
 <script>
 let DATA = null;
-const STATUS_KEY = "listingStatus";
-let STATUS = JSON.parse(localStorage.getItem(STATUS_KEY) || "{}");
+// Marks are shared: they live in docs/marks.json in the repo, so anyone with the link sees them.
+// Only the owner can change them: the owner pastes a GitHub token once (kept in their own browser,
+// never in this page or the repo) and the page saves marks.json through the GitHub API.
+const REPO = "steve72a/eindhoven-rentals", MARKS_PATH = "docs/marks.json";
+const TOKEN_KEY = "ghMarksToken", OLD_KEY = "listingStatus";
+let STATUS = {}, MARKS_SHA = null;
+let TOKEN = localStorage.getItem(TOKEN_KEY) || "";
+const OWNER = () => !!TOKEN;
+const api = (path, opts = {}) => fetch(`https://api.github.com/repos/${REPO}/contents/${path}`, {
+  ...opts, cache: "no-store",
+  headers: { "Authorization": "Bearer " + TOKEN, "Accept": "application/vnd.github+json", ...(opts.headers || {}) } });
+const b64enc = s => btoa(unescape(encodeURIComponent(s)));
+const b64dec = s => decodeURIComponent(escape(atob(s.replace(/\n/g, ""))));
+
+async function loadMarks() {
+  if (OWNER()) {  // owner reads straight from the repo, so a fresh save shows at once
+    try {
+      const r = await api(MARKS_PATH);
+      if (r.ok) { const j = await r.json(); MARKS_SHA = j.sha; return JSON.parse(b64dec(j.content) || "{}"); }
+      if (r.status === 401 || r.status === 403) setSaveMsg("Token rejected. Click \"Stop editing\" and log in again with a new token.", true);
+    } catch {}
+  }
+  try { return await (await fetch("marks.json?" + Date.now())).json(); } catch { return {}; }
+}
+let saveChain = Promise.resolve();
+function saveMarks(note) {
+  saveChain = saveChain.then(async () => {
+    setSaveMsg("Saving…");
+    for (let attempt = 0; attempt < 3; attempt++) {
+      if (!MARKS_SHA) { const g = await api(MARKS_PATH); if (g.ok) MARKS_SHA = (await g.json()).sha; }
+      const body = JSON.stringify(Object.fromEntries(Object.entries(STATUS).sort()), null, 1) + "\n";
+      const r = await api(MARKS_PATH, { method: "PUT", body: JSON.stringify({
+        message: "Update marks: " + note, content: b64enc(body), sha: MARKS_SHA || undefined }) });
+      if (r.ok) { MARKS_SHA = (await r.json()).content.sha; setSaveMsg("Saved. Visitors see it within a minute or two."); return; }
+      if (r.status === 409 || r.status === 422) { MARKS_SHA = null; continue; }  // file changed meanwhile: refetch sha
+      setSaveMsg(`Not saved (GitHub said ${r.status}). Check your token.`, true); return;
+    }
+    setSaveMsg("Not saved: kept conflicting with another change. Reload and try again.", true);
+  }).catch(e => setSaveMsg("Not saved: " + e.message, true));
+}
 function setStatus(key, val) {
+  if (!OWNER()) return;
   if (val) STATUS[key] = val; else delete STATUS[key];
-  localStorage.setItem(STATUS_KEY, JSON.stringify(STATUS));
+  saveMarks(`${key} -> ${val || "cleared"}`);
   render();
+}
+function setSaveMsg(t, bad) { const el = document.getElementById("saveMsg"); el.textContent = t; el.className = bad ? "bad" : ""; }
+async function ownerLogin() {
+  if (OWNER()) {
+    if (confirm("Stop editing marks on this browser? (Removes the saved token from this browser only.)")) {
+      localStorage.removeItem(TOKEN_KEY); TOKEN = ""; location.reload(); }
+    return;
+  }
+  const t = prompt("Paste your GitHub token (fine-grained, only this repo, Contents: read and write). It is kept in this browser only.");
+  if (!t) return;
+  TOKEN = t.trim();
+  const r = await api(MARKS_PATH).catch(() => ({ ok: false, status: "network error" }));
+  if (!r.ok) { TOKEN = ""; alert(`That token did not work (GitHub said ${r.status}).`); return; }
+  localStorage.setItem(TOKEN_KEY, TOKEN);
+  STATUS = await loadMarks();
+  const old = JSON.parse(localStorage.getItem(OLD_KEY) || "{}");  // marks made before sharing existed
+  const added = Object.keys(old).filter(k => !STATUS[k]);
+  if (added.length) { added.forEach(k => STATUS[k] = old[k]); saveMarks(`import ${added.length} earlier browser marks`); }
+  localStorage.removeItem(OLD_KEY);
+  updateOwnerUI(); render();
+}
+function updateOwnerUI() {
+  document.getElementById("ownerBtn").textContent = OWNER() ? "Stop editing on this browser" : "Edit marks";
+  document.getElementById("statusLabel").firstChild.textContent = OWNER() ? "My status " : "Steven's marks ";
 }
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const ago = iso => { const h = (Date.now() - new Date(iso)) / 36e5;
   return h < 1 ? "just now" : h < 24 ? Math.round(h) + "h ago" : Math.round(h/24) + "d ago"; };
+
+const MARK_LABEL = { potential: "Potential", contacted: "Contacted", no: "Not interested" };
 
 function render() {
   const max = +$("maxPrice").value || 99999, slack = $("slack").checked ? 150 : 0;
@@ -151,8 +220,9 @@ function render() {
       <div class="meta">First seen ${ago(l.first_seen)}${l.available ? " · available " + esc(l.available) : ""}${l.agent ? " · " + esc(l.agent) : ""}</div>
       ${l.notes ? `<div class="meta">${esc(l.notes)}</div>` : ""}
       <div class="links">${(l.links || [{source:l.source,url:l.url}]).map(x => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.source)} ↗</a>`).join("")}</div>
-      <div class="mystatus">My status: <select data-key="${esc(l.key)}" class="st">
-        ${opt("", "—")}${opt("potential", "Potential")}${opt("contacted", "Contacted")}${opt("no", "Not interested")}</select></div>
+      ${OWNER() ? `<div class="mystatus">My status: <select data-key="${esc(l.key)}" class="st">
+        ${opt("", "—")}${opt("potential", "Potential")}${opt("contacted", "Contacted")}${opt("no", "Not interested")}</select></div>`
+        : my ? `<div class="mystatus"><span class="tag mark-${esc(my)}">★ ${esc(MARK_LABEL[my] || my)}</span></div>` : ""}
       ${l.description ? `<details><summary>Description</summary>${esc(l.description)}</details>` : ""}
     </div>`;
   }).join("");
@@ -160,7 +230,10 @@ function render() {
     el.addEventListener("change", e => setStatus(e.target.dataset.key, e.target.value)));
 }
 
-fetch("data.json?" + Date.now()).then(r => r.json()).then(d => {
+document.getElementById("ownerBtn").addEventListener("click", e => { e.preventDefault(); ownerLogin(); });
+updateOwnerUI();
+Promise.all([fetch("data.json?" + Date.now()).then(r => r.json()), loadMarks()]).then(([d, m]) => {
+  STATUS = m || {};
   DATA = d;
   $("updated").textContent = `Updated ${new Date(d.updated).toLocaleString("en-GB", {timeZone:"Europe/Amsterdam"})} · ${d.listings.filter(l => l.active !== false).length} active listings tracked`;
   $("health").innerHTML = "Sources: " + Object.entries(d.health).map(([n, h]) =>
