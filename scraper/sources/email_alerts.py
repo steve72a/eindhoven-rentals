@@ -93,7 +93,8 @@ def email_alerts(s, cache):
         target = url
         try:
             for _ in range(4):
-                r = s.head(target, allow_redirects=False, timeout=15)
+                r = s.get(target, allow_redirects=False, timeout=15, stream=True)
+                r.close()
                 loc = r.headers.get("Location")
                 if not loc or r.status_code not in (301, 302, 303, 307, 308):
                     break
@@ -110,7 +111,7 @@ def email_alerts(s, cache):
     M.select("INBOX", readonly=True)
     since = (datetime.utcnow() - timedelta(days=DAYS)).strftime("%d-%b-%Y")
     _, ids = M.search(None, f'(SINCE "{since}")')
-    out, seen, debug_done = [], set(), set()
+    out, seen, link_log = [], set(), []
     for num in ids[0].split()[-400:]:
         _, data = M.fetch(num, "(RFC822)")
         msg = email.message_from_bytes(data[0][1])
@@ -127,9 +128,8 @@ def email_alerts(s, cache):
             html = "<pre>" + re.sub(r"(https?://\S+)", r'<a href="\1">\1</a>', text) + "</pre>"
         if not html:
             continue
-        if src not in debug_done:
-            save_debug(f"email_{src}.html", f"<!-- subject: {subject} -->\n" + _sanitize(html))
-            debug_done.add(src)
+        # keep the newest email per source as a (sanitized) sample
+        save_debug(f"email_{src}.html", f"<!-- subject: {subject} -->\n" + _sanitize(html))
         soup = BeautifulSoup(html, "html.parser")
         for a in soup.find_all("a", href=True):
             href = a["href"].strip()
@@ -137,6 +137,7 @@ def email_alerts(s, cache):
                 continue
             url = href if re.search(SITES[src], href) else _unwrap(href, resolver)
             url = url.split("?")[0].split("#")[0]
+            link_log.append(f"{src}\t{href.split('?')[0][:80]}\t->\t{url[:120]}")
             if not re.search(SITES[src], url) or url in seen:
                 continue
             seen.add(url)
@@ -171,6 +172,7 @@ def email_alerts(s, cache):
                 "notes": f"From {src} email alert.",
             })
     M.logout()
+    save_debug("email_links.txt", "\n".join(l for l in link_log if not SENSITIVE.search(l))[:50000])
     for l in out:
         l["source"] = l["alert_source"]
     return out
