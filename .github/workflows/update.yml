@@ -2,8 +2,8 @@ name: Update listings
 
 on:
   schedule:
-    - cron: "17 5 * * *"  # ~06:17 Amsterdam (off the hour: GitHub delays top-of-hour jobs)
-    - cron: "17 15 * * *" # ~16:17 Amsterdam, second pass
+    # GitHub often delays or skips scheduled runs, so run every 3 hours (free on public repos).
+    - cron: "17 */3 * * *"
   workflow_dispatch:
     inputs:
       only:
