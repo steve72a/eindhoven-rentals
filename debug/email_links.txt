@@ -29,8 +29,18 @@ pararius	https://url2220.pararius.nl/ls/click	->	https://www.pararius.nl/apparte
 pararius	https://url2220.pararius.nl/ls/click	->	https://www.pararius.nl/appartement-te-huur/eindhoven/145515b5/seringenstraat	
 pararius	https://url2220.pararius.nl/ls/click	->	https://www.pararius.nl/appartement-te-huur/eindhoven/4fdc45a4/hertogstraat	
 huurwoningen	http://track.huurwoningen.nl/ls/click	->	https://www.huurwoningen.nl/huren/eindhoven/c6c51241/campinastraat/	
-funda	https://links.funda.nl/s/c/ytInIWHX-4HQCoVgfGbDBbA2XHXb9inF9	->	https://www.funda.nl/detail/huur/eindhoven/appartement-oude-spoorhof-101-022/44603318/	303
-funda	https://links.funda.nl/s/c/fCtuAWPWRbP3pUJ61INT9_rOnXEBcuY5m	->	https://www.funda.nl/detail/huur/eindhoven/appartement-meergras-73/44603607/	303
-funda	https://links.funda.nl/s/c/vrj7JpnKbWJOwwww6O_5vgRf2eMyynG2g	->	https://www.funda.nl/detail/huur/eindhoven/appartement-ericastraat-33/44603505/	303
-funda	https://links.funda.nl/s/c/3ktVFEPMzwiqdylxrh3t9lScYhCK6cXq5	->	https://www.funda.nl/detail/huur/eindhoven/appartement-oude-spoorhof-101-026/44603380/	303
-funda	https://links.funda.nl/s/c/sHOnCuZ30Ouc7Ox2wBr6RWLe-lp8atLFy	->	https://www.funda.nl/detail/huur/eindhoven/appartement-stuiverstraat-82-06/44603412/	303
+funda	https://links.funda.nl/s/c/ytInIWHX-4HQCoVgfGbDBbA2XHXb9inF9	->	https://www.funda.nl/detail/huur/eindhoven/appartement-oude-spoorhof-101-022/44603318/	
+funda	https://links.funda.nl/s/c/fCtuAWPWRbP3pUJ61INT9_rOnXEBcuY5m	->	https://www.funda.nl/detail/huur/eindhoven/appartement-meergras-73/44603607/	
+funda	https://links.funda.nl/s/c/vrj7JpnKbWJOwwww6O_5vgRf2eMyynG2g	->	https://www.funda.nl/detail/huur/eindhoven/appartement-ericastraat-33/44603505/	
+funda	https://links.funda.nl/s/c/3ktVFEPMzwiqdylxrh3t9lScYhCK6cXq5	->	https://www.funda.nl/detail/huur/eindhoven/appartement-oude-spoorhof-101-026/44603380/	
+funda	https://links.funda.nl/s/c/sHOnCuZ30Ouc7Ox2wBr6RWLe-lp8atLFy	->	https://www.funda.nl/detail/huur/eindhoven/appartement-stuiverstraat-82-06/44603412/	
+huurwoningen	http://track.huurwoningen.nl/ls/click	->	https://www.huurwoningen.nl/huren/eindhoven/44ba70d8/1e-lieven-de-keylaan/	
+huurwoningen	http://track.huurwoningen.nl/ls/click	->	https://www.huurwoningen.nl/huren/eindhoven/23f2db5b/volderhof/	
+huurwoningen	http://track.huurwoningen.nl/ls/click	->	https://www.huurwoningen.nl/huren/eindhoven/58a0b6c6/veldmaarschalk-montgomerylaan/	
+huurwoningen	http://track.huurwoningen.nl/ls/click	->	https://www.huurwoningen.nl/huren/eindhoven/05efe4f1/marconilaan/	
+huurwoningen	http://track.huurwoningen.nl/ls/click	->	https://www.huurwoningen.nl/huren/eindhoven/f17e2bfa/goudenregenstraat/	
+pararius	https://url2220.pararius.nl/ls/click	->	https://www.pararius.nl/appartement-te-huur/eindhoven/aaa13b03/van-der-werffstraat	
+pararius	https://url2220.pararius.nl/ls/click	->	https://www.pararius.nl/appartement-te-huur/eindhoven/c63f0468/1e-lieven-de-keylaan	
+pararius	https://url2220.pararius.nl/ls/click	->	https://www.pararius.nl/appartement-te-huur/eindhoven/e1b0f4c8/volderhof	
+pararius	https://url2220.pararius.nl/ls/click	->	https://www.pararius.nl/appartement-te-huur/eindhoven/0f09309f/schalmstraat	
+pararius	https://url2220.pararius.nl/ls/click	->	https://www.pararius.nl/kamer-te-huur/eindhoven/21d962fb/goudenregenstraat	
