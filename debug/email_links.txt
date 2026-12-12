@@ -44,3 +44,14 @@ pararius	https://url2220.pararius.nl/ls/click	->	https://www.pararius.nl/apparte
 pararius	https://url2220.pararius.nl/ls/click	->	https://www.pararius.nl/appartement-te-huur/eindhoven/e1b0f4c8/volderhof	
 pararius	https://url2220.pararius.nl/ls/click	->	https://www.pararius.nl/appartement-te-huur/eindhoven/0f09309f/schalmstraat	
 pararius	https://url2220.pararius.nl/ls/click	->	https://www.pararius.nl/kamer-te-huur/eindhoven/21d962fb/goudenregenstraat	
+funda	https://links.funda.nl/s/c/bVuxWuHYSXdANNkk7WJn-9ySKRJOXHZdD	->	https://www.funda.nl/detail/huur/eindhoven/appartement-gerard-philipslaan-2-374/44615261/	303
+funda	https://links.funda.nl/s/c/a6ZGYBPtLJMzWVZE2tSD2OQWAqk7QD249	->	https://www.funda.nl/detail/huur/eindhoven/appartement-ir-kalffstraat-256/44615669/	303
+huurwoningen	http://track.huurwoningen.nl/ls/click	->	https://www.huurwoningen.nl/huren/eindhoven/9bfe5307/frits-philipslaan/	
+huurwoningen	http://track.huurwoningen.nl/ls/click	->	https://www.huurwoningen.nl/huren/eindhoven/60ab299b/lichtstraat/	
+huurwoningen	http://track.huurwoningen.nl/ls/click	->	https://www.huurwoningen.nl/huren/eindhoven/19bc5be0/venbergsemolen/	
+huurwoningen	http://track.huurwoningen.nl/ls/click	->	https://www.huurwoningen.nl/huren/eindhoven/6afd7fe7/mgr-swinkelsstraat/	
+huurwoningen	http://track.huurwoningen.nl/ls/click	->	https://www.huurwoningen.nl/huren/eindhoven/2e797647/st-jorislaan/	
+pararius	https://url2220.pararius.nl/ls/click	->	https://www.pararius.nl/appartement-te-huur/eindhoven/005a2bf8/franz-leharplein	
+pararius	https://url2220.pararius.nl/ls/click	->	https://www.pararius.nl/kamer-te-huur/eindhoven/b59fd15c/st-jorislaan	
+pararius	https://url2220.pararius.nl/ls/click	->	https://www.pararius.nl/appartement-te-huur/eindhoven/aaa13b03/van-der-werffstraat	
+pararius	https://url2220.pararius.nl/ls/click	->	https://www.pararius.nl/appartement-te-huur/eindhoven/c63f0468/1e-lieven-de-keylaan	
