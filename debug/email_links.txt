@@ -56,3 +56,6 @@ pararius	https://url2220.pararius.nl/ls/click	->	https://www.pararius.nl/kamer-t
 pararius	https://url2220.pararius.nl/ls/click	->	https://www.pararius.nl/appartement-te-huur/eindhoven/aaa13b03/van-der-werffstraat	
 pararius	https://url2220.pararius.nl/ls/click	->	https://www.pararius.nl/appartement-te-huur/eindhoven/c63f0468/1e-lieven-de-keylaan	
 huurwoningen	http://track.huurwoningen.nl/ls/click	->	https://www.huurwoningen.nl/huren/eindhoven/f943a3dd/scheidingstraat/	
+huurwoningen	http://track.huurwoningen.nl/ls/click	->	https://www.huurwoningen.nl/huren/eindhoven/d8bf0136/vincent-van-den-heuvellaan/	
+huurwoningen	http://track.huurwoningen.nl/ls/click	->	https://www.huurwoningen.nl/huren/eindhoven/f943a3dd/scheidingstraat/	
+pararius	https://url2220.pararius.nl/ls/click	->	https://www.pararius.nl/appartement-te-huur/eindhoven/bda89ccf/kromakkerweg	
