@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T12:02+00:00",
+ "updated": "2026-12-16T05:59+00:00",
  "health": {
   "kamernet": {
    "status": "ok",
@@ -9,12 +9,12 @@
   "marktplaats": {
    "status": "dropped",
    "count": 1,
-   "avg": 10.9
+   "avg": 9.9
   },
   "wooniezie": {
-   "status": "dropped",
-   "count": 4,
-   "avg": 8.2
+   "status": "ok",
+   "count": 9,
+   "avg": 8.5
   },
   "housinganywhere": {
    "status": "ok",
@@ -27,17 +27,241 @@
    "avg": 21.0
   },
   "househunting": {
-   "status": "ok",
-   "count": 2,
-   "avg": 2.2
+   "status": "empty",
+   "count": 0,
+   "avg": 2.3
   },
   "email_alerts": {
    "status": "ok",
-   "count": 58,
-   "avg": 27.7
+   "count": 61,
+   "avg": 32.2
   }
  },
  "listings": [
+  {
+   "url": "https://www.wooniezie.nl/aanbod/nu-te-huur/te-huur/details/157562-frederiklaan-87-eindhoven",
+   "id": "157562",
+   "title": "Frederiklaan 87",
+   "address": "Frederiklaan 87, 5616 ND Eindhoven",
+   "price": 741,
+   "price_text": "total rent €741.03 (net €740), excl. utilities",
+   "utilities_included": false,
+   "size_m2": 85,
+   "bedrooms": 2,
+   "dwelling_type": "Eengezinswoning",
+   "available": "2026-12-23",
+   "description": "",
+   "notes": "Wooniezie social/regulated housing, allocated by registration time. Closes 2026-12-17 23:55. Registration required.",
+   "source": "wooniezie",
+   "type": "apartment",
+   "two_people": "likely",
+   "key": "frederiklaan87",
+   "links": [
+    {
+     "source": "wooniezie",
+     "url": "https://www.wooniezie.nl/aanbod/nu-te-huur/te-huur/details/157562-frederiklaan-87-eindhoven"
+    }
+   ],
+   "first_seen": "2026-12-16T05:59+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.wooniezie.nl/aanbod/nu-te-huur/te-huur/details/157569-harpstraat-18-eindhoven",
+   "id": "157569",
+   "title": "Harpstraat 18",
+   "address": "Harpstraat 18, 5642 RB Eindhoven",
+   "price": 1698,
+   "price_text": "total rent €1698.76 (net €1696.23), excl. utilities",
+   "utilities_included": false,
+   "size_m2": 111,
+   "bedrooms": 4,
+   "dwelling_type": "Eengezinswoning",
+   "available": "2027-01-30",
+   "description": "",
+   "notes": "Wooniezie social/regulated housing, allocated by registration time. Closes 2026-12-17 23:55. Registration required.",
+   "source": "wooniezie",
+   "type": "apartment",
+   "two_people": "likely",
+   "key": "harpstraat18",
+   "links": [
+    {
+     "source": "wooniezie",
+     "url": "https://www.wooniezie.nl/aanbod/nu-te-huur/te-huur/details/157569-harpstraat-18-eindhoven"
+    }
+   ],
+   "first_seen": "2026-12-16T05:59+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.wooniezie.nl/aanbod/nu-te-huur/te-huur/details/157571-cliostraat-223-eindhoven",
+   "id": "157571",
+   "title": "Cliostraat 223",
+   "address": "Cliostraat 223, 5631 HE Eindhoven",
+   "price": 1073,
+   "price_text": "total rent €1073.31 (net €918.93), excl. utilities",
+   "utilities_included": false,
+   "size_m2": 97,
+   "bedrooms": 2,
+   "dwelling_type": "Appartement met lift",
+   "available": "per direct",
+   "description": "",
+   "notes": "Wooniezie social/regulated housing, allocated by registration time. Closes 2026-12-17 23:55. Registration required.",
+   "source": "wooniezie",
+   "type": "apartment",
+   "two_people": "likely",
+   "key": "cliostraat223",
+   "links": [
+    {
+     "source": "wooniezie",
+     "url": "https://www.wooniezie.nl/aanbod/nu-te-huur/te-huur/details/157571-cliostraat-223-eindhoven"
+    }
+   ],
+   "first_seen": "2026-12-16T05:59+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.wooniezie.nl/aanbod/nu-te-huur/te-huur/details/157612-spinnerstraat-17-eindhoven",
+   "id": "157612",
+   "title": "Spinnerstraat 17",
+   "address": "Spinnerstraat 17, 5612 BV Eindhoven",
+   "price": 713,
+   "price_text": "total rent €713.02 (net €713.02), excl. utilities",
+   "utilities_included": false,
+   "size_m2": 59,
+   "bedrooms": 3,
+   "dwelling_type": "Eengezinswoning",
+   "available": "Januari 2027",
+   "description": "",
+   "notes": "Wooniezie social/regulated housing, allocated by random. Closes 2026-12-17 23:55. Registration required. Label: Flexwonen.",
+   "source": "wooniezie",
+   "type": "apartment",
+   "two_people": "likely",
+   "key": "spinnerstraat17",
+   "links": [
+    {
+     "source": "wooniezie",
+     "url": "https://www.wooniezie.nl/aanbod/nu-te-huur/te-huur/details/157612-spinnerstraat-17-eindhoven"
+    }
+   ],
+   "first_seen": "2026-12-16T05:59+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.wooniezie.nl/aanbod/nu-te-huur/te-huur/details/157617-dekenvansomerenstraat-328-eindhoven",
+   "id": "157617",
+   "title": "Deken van Somerenstraat 328",
+   "address": "Deken van Somerenstraat 328, 5611 KX Eindhoven",
+   "price": 730,
+   "price_text": "total rent €730.5 (net €713.02), excl. utilities",
+   "utilities_included": false,
+   "size_m2": 41,
+   "bedrooms": 1,
+   "dwelling_type": "Appartement met lift",
+   "available": "januari 2027",
+   "description": "",
+   "notes": "Wooniezie social/regulated housing, allocated by registration time. Closes 2026-12-17 23:55. Registration required.",
+   "source": "wooniezie",
+   "type": "apartment",
+   "two_people": "likely",
+   "key": "dekenvansomerenstraat328",
+   "links": [
+    {
+     "source": "wooniezie",
+     "url": "https://www.wooniezie.nl/aanbod/nu-te-huur/te-huur/details/157617-dekenvansomerenstraat-328-eindhoven"
+    }
+   ],
+   "first_seen": "2026-12-16T05:59+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.funda.nl/detail/huur/eindhoven/appartement-dirk-boutslaan-10-121/80071472/",
+   "id": "funda|dirk boutslaan 10 121|5613LH|1620",
+   "title": "Dirk Boutslaan 10 121",
+   "address": "Dirk Boutslaan 10 121, 5613 LH Eindhoven",
+   "price": 1620,
+   "price_text": "Dirk Boutslaan 10 121 5613 LH Eindhoven € 1.620 /maand 88 m² • 3 kamers",
+   "size_m2": 88,
+   "rooms": 3,
+   "furnished": null,
+   "notes": "From funda email alert (utilities usually excluded).",
+   "source": "funda",
+   "bedrooms": 2,
+   "type": "apartment",
+   "two_people": "likely",
+   "utilities_included": null,
+   "via_email": true,
+   "key": "dirkboutslaan10-121",
+   "links": [
+    {
+     "source": "funda",
+     "url": "https://www.funda.nl/detail/huur/eindhoven/appartement-dirk-boutslaan-10-121/80071472/"
+    }
+   ],
+   "first_seen": "2026-12-16T05:59+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.funda.nl/detail/huur/eindhoven/huis-overakker-7/44688835/",
+   "id": "funda|overakker 7|5629CM|1228",
+   "title": "Overakker 7",
+   "address": "Overakker 7, 5629 CM Eindhoven",
+   "price": 1228,
+   "price_text": "Overakker 7 5629 CM Eindhoven € 1.228 /maand 84 m² • 4 kamers",
+   "size_m2": 84,
+   "rooms": 4,
+   "furnished": null,
+   "notes": "From funda email alert (utilities usually excluded).",
+   "source": "funda",
+   "bedrooms": 3,
+   "type": "apartment",
+   "two_people": "likely",
+   "utilities_included": null,
+   "via_email": true,
+   "key": "overakker7",
+   "links": [
+    {
+     "source": "funda",
+     "url": "https://www.funda.nl/detail/huur/eindhoven/huis-overakker-7/44688835/"
+    }
+   ],
+   "first_seen": "2026-12-16T05:59+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.funda.nl/detail/huur/eindhoven/appartement-lichtstraat-98/44672432/",
+   "id": "funda|lichtstraat 98|5611XC|1340",
+   "title": "Lichtstraat 98",
+   "address": "Lichtstraat 98, 5611 XC Eindhoven",
+   "price": 1340,
+   "price_text": "Lichtstraat 98 5611 XC Eindhoven € 1.340 /maand 88 m² • 3 kamers",
+   "size_m2": 88,
+   "rooms": 3,
+   "furnished": null,
+   "notes": "From funda email alert (utilities usually excluded).",
+   "source": "funda",
+   "bedrooms": 2,
+   "type": "apartment",
+   "two_people": "likely",
+   "utilities_included": null,
+   "via_email": true,
+   "key": "lichtstraat98",
+   "links": [
+    {
+     "source": "funda",
+     "url": "https://www.funda.nl/detail/huur/eindhoven/appartement-lichtstraat-98/44672432/"
+    }
+   ],
+   "first_seen": "2026-12-16T05:59+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
+   "active": true
+  },
   {
    "url": "https://www.wooniezie.nl/aanbod/nu-te-huur/te-huur/details/157557-neushoornstraat-87-eindhoven",
    "id": "157557",
@@ -63,53 +287,7 @@
     }
    ],
    "first_seen": "2026-12-15T12:02+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
-   "active": true
-  },
-  {
-   "url": "https://househunting.nl/woningaanbod/5fc41da6-f7d3-4b58-b05a-0c71eaac8be8-ulenpas-eindhoven/",
-   "id": "https://househunting.nl/woningaanbod/5fc41da6-f7d3-4b58-b05a-0c71eaac8be8-ulenpas-eindhoven/",
-   "title": "5fc41da6 f7d3 4b58 b05a 0c71eaac8be8 ulenpas eindhoven",
-   "address": "5fc41da6 f7d3 4b58 b05a 0c71eaac8be8 ulenpas eindhoven",
-   "price": 2245,
-   "price_text": "Ulenpas Eindhoven €2245,- /mnd MEER INFO HouseHunting Eindhoven Eindhoven",
-   "size_m2": null,
-   "source": "househunting",
-   "type": "unknown",
-   "two_people": null,
-   "utilities_included": null,
-   "key": "https://househunting.nl/woningaanbod/5fc41da6-f7d3-4b58-b05a-0c71eaac8be8-ulenpas-eindhoven/",
-   "links": [
-    {
-     "source": "househunting",
-     "url": "https://househunting.nl/woningaanbod/5fc41da6-f7d3-4b58-b05a-0c71eaac8be8-ulenpas-eindhoven/"
-    }
-   ],
-   "first_seen": "2026-12-15T12:02+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
-   "active": true
-  },
-  {
-   "url": "https://househunting.nl/woningaanbod/40007e38-763e-4f5e-9aa1-1f13ca14ca76-hertogstraat-eindhoven/",
-   "id": "https://househunting.nl/woningaanbod/40007e38-763e-4f5e-9aa1-1f13ca14ca76-hertogstraat-eindhoven/",
-   "title": "40007e38 763e 4f5e 9aa1 1f13ca14ca76 hertogstraat eindhoven",
-   "address": "40007e38 763e 4f5e 9aa1 1f13ca14ca76 hertogstraat eindhoven",
-   "price": 1075,
-   "price_text": "Hertogstraat Eindhoven €1075,- /mnd MEER INFO HouseHunting Eindhoven Eindhoven",
-   "size_m2": null,
-   "source": "househunting",
-   "type": "unknown",
-   "two_people": null,
-   "utilities_included": null,
-   "key": "https://househunting.nl/woningaanbod/40007e38-763e-4f5e-9aa1-1f13ca14ca76-hertogstraat-eindhoven/",
-   "links": [
-    {
-     "source": "househunting",
-     "url": "https://househunting.nl/woningaanbod/40007e38-763e-4f5e-9aa1-1f13ca14ca76-hertogstraat-eindhoven/"
-    }
-   ],
-   "first_seen": "2026-12-15T12:02+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -136,7 +314,7 @@
     }
    ],
    "first_seen": "2026-12-15T12:02+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -164,7 +342,7 @@
     }
    ],
    "first_seen": "2026-12-15T12:02+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -192,8 +370,56 @@
     }
    ],
    "first_seen": "2026-12-15T12:02+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
+  },
+  {
+   "url": "https://househunting.nl/woningaanbod/5fc41da6-f7d3-4b58-b05a-0c71eaac8be8-ulenpas-eindhoven/",
+   "id": "https://househunting.nl/woningaanbod/5fc41da6-f7d3-4b58-b05a-0c71eaac8be8-ulenpas-eindhoven/",
+   "title": "5fc41da6 f7d3 4b58 b05a 0c71eaac8be8 ulenpas eindhoven",
+   "address": "5fc41da6 f7d3 4b58 b05a 0c71eaac8be8 ulenpas eindhoven",
+   "price": 2245,
+   "price_text": "Ulenpas Eindhoven €2245,- /mnd MEER INFO HouseHunting Eindhoven Eindhoven",
+   "size_m2": null,
+   "source": "househunting",
+   "type": "unknown",
+   "two_people": null,
+   "utilities_included": null,
+   "key": "https://househunting.nl/woningaanbod/5fc41da6-f7d3-4b58-b05a-0c71eaac8be8-ulenpas-eindhoven/",
+   "links": [
+    {
+     "source": "househunting",
+     "url": "https://househunting.nl/woningaanbod/5fc41da6-f7d3-4b58-b05a-0c71eaac8be8-ulenpas-eindhoven/"
+    }
+   ],
+   "first_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-15T12:02+00:00",
+   "active": true,
+   "stale": true
+  },
+  {
+   "url": "https://househunting.nl/woningaanbod/40007e38-763e-4f5e-9aa1-1f13ca14ca76-hertogstraat-eindhoven/",
+   "id": "https://househunting.nl/woningaanbod/40007e38-763e-4f5e-9aa1-1f13ca14ca76-hertogstraat-eindhoven/",
+   "title": "40007e38 763e 4f5e 9aa1 1f13ca14ca76 hertogstraat eindhoven",
+   "address": "40007e38 763e 4f5e 9aa1 1f13ca14ca76 hertogstraat eindhoven",
+   "price": 1075,
+   "price_text": "Hertogstraat Eindhoven €1075,- /mnd MEER INFO HouseHunting Eindhoven Eindhoven",
+   "size_m2": null,
+   "source": "househunting",
+   "type": "unknown",
+   "two_people": null,
+   "utilities_included": null,
+   "key": "https://househunting.nl/woningaanbod/40007e38-763e-4f5e-9aa1-1f13ca14ca76-hertogstraat-eindhoven/",
+   "links": [
+    {
+     "source": "househunting",
+     "url": "https://househunting.nl/woningaanbod/40007e38-763e-4f5e-9aa1-1f13ca14ca76-hertogstraat-eindhoven/"
+    }
+   ],
+   "first_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-15T12:02+00:00",
+   "active": true,
+   "stale": true
   },
   {
    "url": "https://www.wooniezie.nl/aanbod/nu-te-huur/te-huur/details/157567-pauluskerkplein-114-eindhoven",
@@ -220,7 +446,7 @@
     }
    ],
    "first_seen": "2026-12-14T14:17+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -248,7 +474,7 @@
     }
    ],
    "first_seen": "2026-12-14T14:17+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -276,7 +502,7 @@
     }
    ],
    "first_seen": "2026-12-14T14:17+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -304,7 +530,7 @@
     }
    ],
    "first_seen": "2026-12-14T14:17+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -748,7 +974,7 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -774,7 +1000,7 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -801,7 +1027,7 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -828,7 +1054,7 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -856,7 +1082,7 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -884,7 +1110,7 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -912,7 +1138,7 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -940,7 +1166,7 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -968,7 +1194,7 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -1443,7 +1669,7 @@
     }
    ],
    "first_seen": "2026-12-11T23:38+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -1475,7 +1701,7 @@
     }
    ],
    "first_seen": "2026-12-11T23:38+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -1503,7 +1729,7 @@
     }
    ],
    "first_seen": "2026-12-11T23:38+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -1531,7 +1757,7 @@
     }
    ],
    "first_seen": "2026-12-11T23:38+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -1559,7 +1785,7 @@
     }
    ],
    "first_seen": "2026-12-11T23:38+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -1587,7 +1813,7 @@
     }
    ],
    "first_seen": "2026-12-11T23:38+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -1615,7 +1841,7 @@
     }
    ],
    "first_seen": "2026-12-11T23:38+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -1640,7 +1866,8 @@
    "first_seen": "2026-12-11T23:38+00:00",
    "last_seen": "2026-12-14T14:17+00:00",
    "active": false,
-   "gone_since": "2026-12-15T12:02+00:00"
+   "gone_since": "2026-12-15T12:02+00:00",
+   "stale": true
   },
   {
    "url": "https://househunting.nl/woningaanbod/25460e2d-5eae-4066-a5e3-80c29603b8c0-franz-leharplein-eindhoven/",
@@ -1664,7 +1891,8 @@
    "first_seen": "2026-12-11T23:38+00:00",
    "last_seen": "2026-12-14T14:17+00:00",
    "active": false,
-   "gone_since": "2026-12-15T12:02+00:00"
+   "gone_since": "2026-12-15T12:02+00:00",
+   "stale": true
   },
   {
    "url": "https://househunting.nl/woningaanbod/1ce916d3-aba1-4b7e-8fe1-118e4cdcbefc-stratumsedijk-eindhoven/",
@@ -1688,7 +1916,8 @@
    "first_seen": "2026-12-11T23:38+00:00",
    "last_seen": "2026-12-14T14:17+00:00",
    "active": false,
-   "gone_since": "2026-12-15T12:02+00:00"
+   "gone_since": "2026-12-15T12:02+00:00",
+   "stale": true
   },
   {
    "url": "https://househunting.nl/woningaanbod/f39a1897-c9f2-4402-a261-1cf2172411d3-pieter-pauluslaan-eindhoven/",
@@ -1712,7 +1941,8 @@
    "first_seen": "2026-12-11T23:38+00:00",
    "last_seen": "2026-12-14T14:17+00:00",
    "active": false,
-   "gone_since": "2026-12-15T12:02+00:00"
+   "gone_since": "2026-12-15T12:02+00:00",
+   "stale": true
   },
   {
    "url": "https://www.wooniezie.nl/aanbod/nu-te-huur/te-huur/details/157555-quintenmatsyslaan-48-a-eindhoven",
@@ -1970,7 +2200,7 @@
     }
    ],
    "first_seen": "2026-12-11T05:55+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -1997,7 +2227,7 @@
     }
    ],
    "first_seen": "2026-12-11T05:55+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -2024,7 +2254,7 @@
     }
    ],
    "first_seen": "2026-12-11T05:55+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -2051,7 +2281,7 @@
     }
    ],
    "first_seen": "2026-12-11T05:55+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -2078,7 +2308,7 @@
     }
    ],
    "first_seen": "2026-12-11T05:55+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -2275,7 +2505,8 @@
    "first_seen": "2026-12-11T05:55+00:00",
    "last_seen": "2026-12-11T05:55+00:00",
    "active": false,
-   "gone_since": "2026-12-11T23:38+00:00"
+   "gone_since": "2026-12-11T23:38+00:00",
+   "stale": true
   },
   {
    "url": "https://www.wooniezie.nl/aanbod/nu-te-huur/te-huur/details/157575-gagelboschplein-52-eindhoven",
@@ -2302,7 +2533,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -2329,7 +2560,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -2356,7 +2587,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -2383,7 +2614,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -2410,7 +2641,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -2437,7 +2668,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -2465,7 +2696,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -2493,7 +2724,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -2521,7 +2752,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -2549,7 +2780,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -2577,7 +2808,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -2605,7 +2836,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -2715,7 +2946,8 @@
    "first_seen": "2026-12-10T09:44+00:00",
    "last_seen": "2026-12-11T23:38+00:00",
    "active": false,
-   "gone_since": "2026-12-12T14:51+00:00"
+   "gone_since": "2026-12-12T14:51+00:00",
+   "stale": true
   },
   {
    "url": "https://www.huurwoningen.nl/huren/eindhoven/133ff244/dirk-boutslaan/",
@@ -2742,7 +2974,7 @@
     }
    ],
    "first_seen": "2026-12-09T21:10+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -2770,7 +3002,7 @@
     }
    ],
    "first_seen": "2026-12-09T21:10+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -2798,7 +3030,7 @@
     }
    ],
    "first_seen": "2026-12-09T21:10+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -2826,7 +3058,7 @@
     }
    ],
    "first_seen": "2026-12-09T21:10+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -2854,7 +3086,7 @@
     }
    ],
    "first_seen": "2026-12-09T21:10+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -2882,7 +3114,7 @@
     }
    ],
    "first_seen": "2026-12-09T21:10+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -2910,7 +3142,7 @@
     }
    ],
    "first_seen": "2026-12-09T21:10+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -2938,7 +3170,7 @@
     }
    ],
    "first_seen": "2026-12-09T21:10+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -2966,7 +3198,7 @@
     }
    ],
    "first_seen": "2026-12-09T21:10+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -3222,7 +3454,7 @@
     }
    ],
    "first_seen": "2026-12-08T11:05+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -3254,7 +3486,7 @@
     }
    ],
    "first_seen": "2026-12-08T11:05+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -3282,7 +3514,7 @@
     }
    ],
    "first_seen": "2026-12-08T11:05+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -3310,7 +3542,7 @@
     }
    ],
    "first_seen": "2026-12-08T11:05+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -3338,7 +3570,7 @@
     }
    ],
    "first_seen": "2026-12-08T11:05+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -3567,7 +3799,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -3593,7 +3825,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -3601,7 +3833,7 @@
    "id": "2422558",
    "title": "Studio Narcisstraat",
    "address": "Narcisstraat, Eindhoven",
-   "price": 1700,
+   "price": 1620,
    "price_text": "excl. utilities",
    "utilities_included": false,
    "size_m2": 15,
@@ -3619,7 +3851,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -3627,7 +3859,7 @@
    "id": "2422568",
    "title": "Studio Narcisstraat",
    "address": "Narcisstraat, Eindhoven",
-   "price": 2000,
+   "price": 1920,
    "price_text": "excl. utilities",
    "utilities_included": false,
    "size_m2": 22,
@@ -3645,7 +3877,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -3653,7 +3885,7 @@
    "id": "2422551",
    "title": "Studio Narcisstraat",
    "address": "Narcisstraat, Eindhoven",
-   "price": 1850,
+   "price": 1700,
    "price_text": "excl. utilities",
    "utilities_included": false,
    "size_m2": 15,
@@ -3671,7 +3903,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -3679,7 +3911,7 @@
    "id": "2422547",
    "title": "Studio Narcisstraat",
    "address": "Narcisstraat, Eindhoven",
-   "price": 1850,
+   "price": 1900,
    "price_text": "excl. utilities",
    "utilities_included": false,
    "size_m2": 18,
@@ -3697,7 +3929,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -3705,7 +3937,7 @@
    "id": "2422538",
    "title": "Studio Narcisstraat",
    "address": "Narcisstraat, Eindhoven",
-   "price": 2000,
+   "price": 1900,
    "price_text": "excl. utilities",
    "utilities_included": false,
    "size_m2": 22,
@@ -3723,7 +3955,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -3731,7 +3963,7 @@
    "id": "2422552",
    "title": "Studio Narcisstraat",
    "address": "Narcisstraat, Eindhoven",
-   "price": 2000,
+   "price": 1900,
    "price_text": "excl. utilities",
    "utilities_included": false,
    "size_m2": 22,
@@ -3749,7 +3981,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -3775,7 +4007,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -3801,7 +4033,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -3827,7 +4059,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -3853,7 +4085,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -3879,7 +4111,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -3905,7 +4137,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -3931,7 +4163,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -3957,7 +4189,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -3983,7 +4215,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -4009,7 +4241,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -4035,7 +4267,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -4061,7 +4293,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -4084,7 +4316,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -4107,7 +4339,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -4130,7 +4362,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -4173,7 +4405,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -4204,7 +4436,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -4235,7 +4467,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -4258,7 +4490,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -4281,7 +4513,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -4304,7 +4536,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -4327,7 +4559,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -4350,7 +4582,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -4373,7 +4605,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -4396,7 +4628,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -4419,7 +4651,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {
@@ -4442,7 +4674,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-15T12:02+00:00",
+   "last_seen": "2026-12-16T05:59+00:00",
    "active": true
   },
   {

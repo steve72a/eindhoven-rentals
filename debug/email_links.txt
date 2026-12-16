@@ -59,6 +59,9 @@ huurwoningen	http://track.huurwoningen.nl/ls/click	->	https://www.huurwoningen.n
 huurwoningen	http://track.huurwoningen.nl/ls/click	->	https://www.huurwoningen.nl/huren/eindhoven/d8bf0136/vincent-van-den-heuvellaan/	
 huurwoningen	http://track.huurwoningen.nl/ls/click	->	https://www.huurwoningen.nl/huren/eindhoven/f943a3dd/scheidingstraat/	
 pararius	https://url2220.pararius.nl/ls/click	->	https://www.pararius.nl/appartement-te-huur/eindhoven/bda89ccf/kromakkerweg	
-funda	https://links.funda.nl/s/c/cxnX4Xs_57WCJ_wLW5GA-yn5ZSVDWsCRV	->	https://www.funda.nl/detail/huur/eindhoven/appartement-dr-cuyperslaan-42-02/44616957/	303
+funda	https://links.funda.nl/s/c/cxnX4Xs_57WCJ_wLW5GA-yn5ZSVDWsCRV	->	https://www.funda.nl/detail/huur/eindhoven/appartement-dr-cuyperslaan-42-02/44616957/	
 huurwoningen	http://track.huurwoningen.nl/ls/click	->	https://www.huurwoningen.nl/huren/eindhoven/d28b94ca/gagelboschplein/	
 pararius	https://url2220.pararius.nl/ls/click	->	https://www.pararius.nl/appartement-te-huur/eindhoven/5acec758/hertogstraat	
+funda	https://links.funda.nl/s/c/sAr8mrATNo_9FdsEW_llR-JM5cqt8pyRp	->	https://www.funda.nl/detail/huur/eindhoven/appartement-dirk-boutslaan-10-121/80071472/	303
+funda	https://links.funda.nl/s/c/nrwqEGPwAPXSe18m6Agx823EPzx_PfyfS	->	https://www.funda.nl/detail/huur/eindhoven/huis-overakker-7/44688835/	303
+funda	https://links.funda.nl/s/c/7qZjoUxnxYkTi0dFbhLDNKZQcZFntxbKj	->	https://www.funda.nl/detail/huur/eindhoven/appartement-lichtstraat-98/44672432/	303
