@@ -97,6 +97,8 @@
       <option value="new">Newest first</option>
       <option value="price">Cheapest first</option>
       <option value="size">Largest first</option>
+      <option value="contacted">Contacted, then Potential, then unmarked</option>
+      <option value="potential">Potential, then Contacted, then unmarked</option>
     </select></label>
 </div>
 <div class="health" id="health"></div>
@@ -225,7 +227,11 @@ function render() {
     return true;
   });
   const s = $("sort").value;
-  rows.sort((a, b) => s === "agency" && kindOf(a) !== kindOf(b) ? (LISTER_RANK[kindOf(a)] ?? 9) - (LISTER_RANK[kindOf(b)] ?? 9)
+  // Mark sorts: chosen mark first, then the other one, then unmarked, then "Not interested"; newest within each group.
+  const MARK_ORDER = { contacted: ["contacted", "potential", "", "no"], potential: ["potential", "contacted", "", "no"] }[s];
+  const markRank = l => MARK_ORDER.indexOf(STATUS[l.key] || "");
+  rows.sort((a, b) => MARK_ORDER && markRank(a) !== markRank(b) ? markRank(a) - markRank(b)
+                    : s === "agency" && kindOf(a) !== kindOf(b) ? (LISTER_RANK[kindOf(a)] ?? 9) - (LISTER_RANK[kindOf(b)] ?? 9)
                     : s === "price" ? (a.price || 1e9) - (b.price || 1e9)
                     : s === "size" ? (b.size_m2 || 0) - (a.size_m2 || 0)
                     : (b.first_seen || "").localeCompare(a.first_seen || ""));
