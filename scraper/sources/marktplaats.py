@@ -1,7 +1,19 @@
 """Marktplaats: search results carry a schema.org ItemList in JSON-LD."""
 import json
 import re
+from bs4 import BeautifulSoup
 from ..common import get, save_debug
+
+
+def _sellers(html):
+    """Advertiser name per ad id, from the result cards (the JSON-LD doesn't carry it)."""
+    out = {}
+    for li in BeautifulSoup(html, "html.parser").select("li.hz-Listing"):
+        name = li.select_one(".hz-Listing-seller-name-new, [class*=seller-name]")
+        ad = re.search(r"/a(\d{6,})-", str(li))
+        if name and ad and name.get_text(strip=True):
+            out[ad.group(1)] = name.get_text(strip=True)[:80]
+    return out
 
 BASE = "https://www.marktplaats.nl/l/huizen-en-kamers/huizen-te-huur/q/eindhoven/"
 
@@ -18,6 +30,10 @@ def marktplaats(s, cache):
                 raise RuntimeError(f"HTTP {r.status_code}")
             break
         items = []
+        try:
+            sellers = _sellers(r.text)
+        except Exception:
+            sellers = {}
         for m in re.finditer(r'<script type="application/ld\+json"[^>]*>(.*?)</script>', r.text, re.S):
             try:
                 d = json.loads(m.group(1))
@@ -40,9 +56,11 @@ def marktplaats(s, cache):
             desc = it.get("description") or ""
             paid = bool(re.search(r"Op onze website vindt u|meer foto's bekijken", desc))
             m2 = re.search(r"(\d+)\s*m²", name)
+            ad_id = u.split("/a")[-1].split("-")[0]
             out.append({
                 "url": u,
-                "id": u.split("/a")[-1].split("-")[0],
+                "id": ad_id,
+                "advertiser": sellers.get(ad_id),
                 "title": name,
                 "address": name,
                 "price": round(price / 100) if price else None,
