@@ -1,40 +1,40 @@
 {
- "updated": "2026-12-20T12:26+00:00",
+ "updated": "2026-12-20T19:22+00:00",
  "health": {
   "kamernet": {
    "status": "ok",
    "count": 15,
-   "avg": 18.2
+   "avg": 17.8
   },
   "marktplaats": {
    "status": "ok",
    "count": 29,
-   "avg": 15.7
+   "avg": 17.8
   },
   "wooniezie": {
    "status": "ok",
    "count": 8,
-   "avg": 9.7
+   "avg": 9.5
   },
   "housinganywhere": {
    "status": "ok",
    "count": 2,
-   "avg": 2.6
+   "avg": 2.5
   },
   "iamexpat": {
    "status": "ok",
    "count": 19,
-   "avg": 20.2
+   "avg": 20.1
   },
   "househunting": {
    "status": "dropped",
    "count": 1,
-   "avg": 2.3
+   "avg": 2.2
   },
   "email_alerts": {
    "status": "ok",
    "count": 103,
-   "avg": 64.9
+   "avg": 70.7
   }
  },
  "listings": [
@@ -64,7 +64,7 @@
     }
    ],
    "first_seen": "2026-12-20T10:30+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -95,7 +95,7 @@
     }
    ],
    "first_seen": "2026-12-20T10:30+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -127,7 +127,8 @@
    ],
    "first_seen": "2026-12-20T05:09+00:00",
    "last_seen": "2026-12-20T12:26+00:00",
-   "active": true
+   "active": false,
+   "gone_since": "2026-12-20T19:22+00:00"
   },
   {
    "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1535582843-appartement-te-huur-eindhoven-26m2",
@@ -158,7 +159,8 @@
    ],
    "first_seen": "2026-12-20T05:09+00:00",
    "last_seen": "2026-12-20T12:26+00:00",
-   "active": true
+   "active": false,
+   "gone_since": "2026-12-20T19:22+00:00"
   },
   {
    "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1535582809-woning-te-huur-eindhoven-84m2",
@@ -189,7 +191,8 @@
    ],
    "first_seen": "2026-12-20T05:09+00:00",
    "last_seen": "2026-12-20T12:26+00:00",
-   "active": true
+   "active": false,
+   "gone_since": "2026-12-20T19:22+00:00"
   },
   {
    "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1535312285-te-huur-3-kamer-appartement-heeghtakker-in-eindhoven",
@@ -374,7 +377,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -403,7 +406,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -432,7 +435,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -464,7 +467,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -496,7 +499,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -528,36 +531,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
-   "active": true
-  },
-  {
-   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/m2478004337-nieuw-woonruimte-te-huur-bennekelstraat-eindhoven",
-   "id": "https://www.marktplaats.nl/v/huizen",
-   "title": "NIEUW! Woonruimte te huur Bennekelstraat, Eindhoven",
-   "address": "NIEUW! Woonruimte te huur Bennekelstraat, Eindhoven",
-   "price": 740,
-   "price_text": "",
-   "size_m2": null,
-   "rooms": null,
-   "description": "Meer foto's en bezichtiging aanvragen via de link onderaan deze advertentie! Gemeubileerde kamer op ideale locatie in eindhovendeze gemeubileerde kamer bevindt zich op een toplocatie in eindho",
-   "notes": "Marktplaats: never pay anything before a viewing.",
-   "source": "marktplaats",
-   "type": "unknown",
-   "two_people": null,
-   "utilities_included": null,
-   "lister": {
-    "kind": "unknown"
-   },
-   "key": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/m2478004337-nieuw-woonruimte-te-huur-bennekelstraat-eindhoven",
-   "links": [
-    {
-     "source": "marktplaats",
-     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/m2478004337-nieuw-woonruimte-te-huur-bennekelstraat-eindhoven"
-    }
-   ],
-   "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -589,7 +563,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -621,7 +595,66 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/m2478004337-nieuw-woonruimte-te-huur-bennekelstraat-eindhoven",
+   "id": "https://www.marktplaats.nl/v/huizen",
+   "title": "NIEUW! Woonruimte te huur Bennekelstraat, Eindhoven",
+   "address": "NIEUW! Woonruimte te huur Bennekelstraat, Eindhoven",
+   "price": 740,
+   "price_text": "",
+   "size_m2": null,
+   "rooms": null,
+   "description": "Meer foto's en bezichtiging aanvragen via de link onderaan deze advertentie! Gemeubileerde kamer op ideale locatie in eindhovendeze gemeubileerde kamer bevindt zich op een toplocatie in eindho",
+   "notes": "Marktplaats: never pay anything before a viewing.",
+   "source": "marktplaats",
+   "type": "unknown",
+   "two_people": null,
+   "utilities_included": null,
+   "lister": {
+    "kind": "unknown"
+   },
+   "key": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/m2478004337-nieuw-woonruimte-te-huur-bennekelstraat-eindhoven",
+   "links": [
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/m2478004337-nieuw-woonruimte-te-huur-bennekelstraat-eindhoven"
+    }
+   ],
+   "first_seen": "2026-12-19T20:06+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1535312294-te-huur-5-kamer-appartement-nederlandplein-in-eindhoven",
+   "id": "1535312294",
+   "title": "Te Huur 5 Kamer Appartement Nederlandplein In Eindhoven",
+   "address": "Te Huur 5 Kamer Appartement Nederlandplein In Eindhoven",
+   "price": 1050,
+   "price_text": "",
+   "size_m2": null,
+   "rooms": 5,
+   "description": "Nee direct bij de eigenaar borg 1050 garantiestelling mogelijk huurtoeslag niet mogelijk inkomen eis 3,1 x maandhuur bruto huurtermijn onbepaalde termijn oplevering kaal",
+   "notes": "Marktplaats: never pay anything before a viewing.",
+   "source": "marktplaats",
+   "bedrooms": 4,
+   "type": "apartment",
+   "two_people": "likely",
+   "utilities_included": null,
+   "lister": {
+    "kind": "unknown"
+   },
+   "key": "tehuur5",
+   "links": [
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1535312294-te-huur-5-kamer-appartement-nederlandplein-in-eindhoven"
+    }
+   ],
+   "first_seen": "2026-12-19T20:06+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -650,7 +683,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -682,7 +715,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -714,7 +747,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -746,7 +779,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -778,7 +811,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -810,7 +843,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -842,7 +875,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -874,7 +907,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -906,7 +939,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -933,7 +966,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -969,7 +1002,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -1001,7 +1034,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -1033,7 +1066,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -1065,7 +1098,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -1097,7 +1130,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -1128,7 +1161,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -1164,7 +1197,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -1200,7 +1233,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -1232,7 +1265,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -1264,7 +1297,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -1296,7 +1329,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -1327,7 +1360,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -1363,7 +1396,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -1395,7 +1428,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -1427,7 +1460,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -1458,7 +1491,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -1494,7 +1527,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -1526,39 +1559,8 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
-  },
-  {
-   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1535312294-te-huur-5-kamer-appartement-nederlandplein-in-eindhoven",
-   "id": "1535312294",
-   "title": "Te Huur 5 Kamer Appartement Nederlandplein In Eindhoven",
-   "address": "Te Huur 5 Kamer Appartement Nederlandplein In Eindhoven",
-   "price": 1050,
-   "price_text": "",
-   "size_m2": null,
-   "rooms": 5,
-   "description": "Nee direct bij de eigenaar borg 1050 garantiestelling mogelijk huurtoeslag niet mogelijk inkomen eis 3,1 x maandhuur bruto huurtermijn onbepaalde termijn oplevering kaal",
-   "notes": "Marktplaats: never pay anything before a viewing.",
-   "source": "marktplaats",
-   "bedrooms": 4,
-   "type": "apartment",
-   "two_people": "likely",
-   "utilities_included": null,
-   "key": "tehuur5",
-   "links": [
-    {
-     "source": "marktplaats",
-     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1535312294-te-huur-5-kamer-appartement-nederlandplein-in-eindhoven"
-    }
-   ],
-   "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-20T05:09+00:00",
-   "active": false,
-   "gone_since": "2026-12-20T10:30+00:00",
-   "lister": {
-    "kind": "unknown"
-   }
   },
   {
    "url": "https://www.funda.nl/detail/huur/eindhoven/appartement-dirk-boutslaan-10-121/80071472/",
@@ -1589,7 +1591,7 @@
     }
    ],
    "first_seen": "2026-12-16T05:59+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -1621,7 +1623,7 @@
     }
    ],
    "first_seen": "2026-12-16T05:59+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -1653,7 +1655,7 @@
     }
    ],
    "first_seen": "2026-12-16T05:59+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -1849,7 +1851,7 @@
     }
    ],
    "first_seen": "2026-12-15T12:02+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -1880,7 +1882,7 @@
     }
    ],
    "first_seen": "2026-12-15T12:02+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -1912,7 +1914,7 @@
     }
    ],
    "first_seen": "2026-12-15T12:02+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -2034,7 +2036,7 @@
     }
    ],
    "first_seen": "2026-12-14T14:17+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -2066,7 +2068,7 @@
     }
    ],
    "first_seen": "2026-12-14T14:17+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -2164,7 +2166,8 @@
    ],
    "first_seen": "2026-12-13T21:45+00:00",
    "last_seen": "2026-12-20T12:26+00:00",
-   "active": true
+   "active": false,
+   "gone_since": "2026-12-20T19:22+00:00"
   },
   {
    "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1535498073-woning-te-huur-eindhoven-123m2",
@@ -2195,7 +2198,8 @@
    ],
    "first_seen": "2026-12-13T21:45+00:00",
    "last_seen": "2026-12-20T12:26+00:00",
-   "active": true
+   "active": false,
+   "gone_since": "2026-12-20T19:22+00:00"
   },
   {
    "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1535582841-appartement-te-huur-eindhoven-70m2",
@@ -2226,7 +2230,8 @@
    ],
    "first_seen": "2026-12-13T21:45+00:00",
    "last_seen": "2026-12-20T12:26+00:00",
-   "active": true
+   "active": false,
+   "gone_since": "2026-12-20T19:22+00:00"
   },
   {
    "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1535497983-woning-te-huur-eindhoven-78m2",
@@ -2261,7 +2266,8 @@
    ],
    "first_seen": "2026-12-13T21:45+00:00",
    "last_seen": "2026-12-20T12:26+00:00",
-   "active": true
+   "active": false,
+   "gone_since": "2026-12-20T19:22+00:00"
   },
   {
    "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1535497621-appartement-te-huur-eindhoven-38m2",
@@ -2630,7 +2636,7 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -2662,7 +2668,7 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -2680,7 +2686,7 @@
    "bedrooms": 1,
    "type": "apartment",
    "two_people": "likely",
-   "utilities_included": null,
+   "utilities_included": false,
    "lister": {
     "kind": "platform",
     "name": "Huurhuisvinder",
@@ -2691,10 +2697,14 @@
     {
      "source": "marktplaats",
      "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1535355490-appartement-te-huur-in-eindhoven-96-m2-2-kamers"
+    },
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1535290722-appartement-te-huur-in-eindhoven-96-m2"
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -2730,7 +2740,7 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -2762,7 +2772,7 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -2791,10 +2801,46 @@
     {
      "source": "marktplaats",
      "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1535355495-appartement-te-huur-in-eindhoven-93-m2-3-kamers"
+    },
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1535356341-appartement-te-huur-in-eindhoven-93-m2-2-kamers"
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1534767358-woning-te-huur-in-eindhoven-10-m2",
+   "id": "1534767358",
+   "title": "Woning te huur in Eindhoven - 10 m²",
+   "address": "Woning te huur in Eindhoven - 10 m²",
+   "price": 726,
+   "price_text": "",
+   "size_m2": 10,
+   "rooms": 1,
+   "description": "Beschikbare kamer van 10 m² op de eerste verdieping, gedeeld sanitair en keuken. Alleen voor één student of phd-student, rookvrij en zonder huisdieren. Nabij strijp-s station, met gedeeld dakterras en",
+   "notes": "Marktplaats: never pay anything before a viewing.",
+   "source": "marktplaats",
+   "bedrooms": 0,
+   "type": "unknown",
+   "two_people": null,
+   "utilities_included": null,
+   "lister": {
+    "kind": "platform",
+    "name": "Huurzone",
+    "why": "advertiser: Huurzone"
+   },
+   "key": "tehuurineindhoven10",
+   "links": [
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1534767358-woning-te-huur-in-eindhoven-10-m2"
+    }
+   ],
+   "first_seen": "2026-12-12T14:51+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -2826,7 +2872,71 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1535434887-appartement-te-huur-in-eindhoven-65-m2-3-kamers",
+   "id": "1535434887",
+   "title": "Appartement te huur in Eindhoven - 65 m² - 3 kamers",
+   "address": "Appartement te huur in Eindhoven - 65 m² - 3 kamers",
+   "price": 1450,
+   "price_text": "",
+   "size_m2": 65,
+   "rooms": 3,
+   "description": "Wilt u meer foto's bekijken of meer informatie ontvangen over deze woning? Op onze website vindt u uitgebreide woninginformatie, alle beschikbare foto's, huurprijs, huurvoorwaarden, beschikbaa",
+   "notes": "Ad for a PAID platform (e.g. Woning-plein, ~€25/month to reply). Search the street on Pararius/Funda or the agency's own site first, where replying is free.",
+   "source": "marktplaats",
+   "bedrooms": 2,
+   "type": "apartment",
+   "two_people": "likely",
+   "utilities_included": null,
+   "lister": {
+    "kind": "platform",
+    "name": "Huurhuisvinder",
+    "why": "mentions Woning-plein"
+   },
+   "key": "tehuurineindhoven65",
+   "links": [
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1535434887-appartement-te-huur-in-eindhoven-65-m2-3-kamers"
+    }
+   ],
+   "first_seen": "2026-12-12T14:51+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1535355501-appartement-te-huur-in-eindhoven-78-m2-3-kamers",
+   "id": "1535355501",
+   "title": "Appartement te huur in Eindhoven - 78 m² - 3 kamers",
+   "address": "Appartement te huur in Eindhoven - 78 m² - 3 kamers",
+   "price": 1510,
+   "price_text": "",
+   "size_m2": 78,
+   "rooms": 3,
+   "description": "Wilt u meer foto's bekijken of meer informatie ontvangen over deze woning? Op onze website vindt u uitgebreide woninginformatie, alle beschikbare foto's, huurprijs, huurvoorwaarden, beschikbaa",
+   "notes": "Ad for a PAID platform (e.g. Woning-plein, ~€25/month to reply). Search the street on Pararius/Funda or the agency's own site first, where replying is free.",
+   "source": "marktplaats",
+   "bedrooms": 2,
+   "type": "apartment",
+   "two_people": "likely",
+   "utilities_included": null,
+   "lister": {
+    "kind": "platform",
+    "name": "Huurhuisvinder",
+    "why": "mentions Woning-plein"
+   },
+   "key": "tehuurineindhoven78",
+   "links": [
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1535355501-appartement-te-huur-in-eindhoven-78-m2-3-kamers"
+    }
+   ],
+   "first_seen": "2026-12-12T14:51+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -2858,7 +2968,7 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -2889,7 +2999,7 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -2920,7 +3030,7 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -2951,7 +3061,7 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -2982,7 +3092,7 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -3013,7 +3123,7 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -3045,103 +3155,8 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
-  },
-  {
-   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1534767358-woning-te-huur-in-eindhoven-10-m2",
-   "id": "1534767358",
-   "title": "Woning te huur in Eindhoven - 10 m²",
-   "address": "Woning te huur in Eindhoven - 10 m²",
-   "price": 726,
-   "price_text": "",
-   "size_m2": 10,
-   "rooms": 1,
-   "description": "Beschikbare kamer van 10 m² op de eerste verdieping, gedeeld sanitair en keuken. Alleen voor één student of phd-student, rookvrij en zonder huisdieren. Nabij strijp-s station, met gedeeld dakterras en",
-   "notes": "Marktplaats: never pay anything before a viewing.",
-   "source": "marktplaats",
-   "bedrooms": 0,
-   "type": "unknown",
-   "two_people": null,
-   "utilities_included": null,
-   "key": "tehuurineindhoven10",
-   "links": [
-    {
-     "source": "marktplaats",
-     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1534767358-woning-te-huur-in-eindhoven-10-m2"
-    }
-   ],
-   "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-20T05:09+00:00",
-   "active": false,
-   "gone_since": "2026-12-20T10:30+00:00",
-   "lister": {
-    "kind": "unknown"
-   }
-  },
-  {
-   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1535434887-appartement-te-huur-in-eindhoven-65-m2-3-kamers",
-   "id": "1535434887",
-   "title": "Appartement te huur in Eindhoven - 65 m² - 3 kamers",
-   "address": "Appartement te huur in Eindhoven - 65 m² - 3 kamers",
-   "price": 1450,
-   "price_text": "",
-   "size_m2": 65,
-   "rooms": 3,
-   "description": "Wilt u meer foto's bekijken of meer informatie ontvangen over deze woning? Op onze website vindt u uitgebreide woninginformatie, alle beschikbare foto's, huurprijs, huurvoorwaarden, beschikbaa",
-   "notes": "Ad for a PAID platform (e.g. Woning-plein, ~€25/month to reply). Search the street on Pararius/Funda or the agency's own site first, where replying is free.",
-   "source": "marktplaats",
-   "bedrooms": 2,
-   "type": "apartment",
-   "two_people": "likely",
-   "utilities_included": null,
-   "key": "tehuurineindhoven65",
-   "links": [
-    {
-     "source": "marktplaats",
-     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1535434887-appartement-te-huur-in-eindhoven-65-m2-3-kamers"
-    }
-   ],
-   "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-19T23:54+00:00",
-   "active": false,
-   "gone_since": "2026-12-20T05:09+00:00",
-   "lister": {
-    "kind": "platform",
-    "why": "mentions Woning-plein"
-   }
-  },
-  {
-   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1535355501-appartement-te-huur-in-eindhoven-78-m2-3-kamers",
-   "id": "1535355501",
-   "title": "Appartement te huur in Eindhoven - 78 m² - 3 kamers",
-   "address": "Appartement te huur in Eindhoven - 78 m² - 3 kamers",
-   "price": 1510,
-   "price_text": "",
-   "size_m2": 78,
-   "rooms": 3,
-   "description": "Wilt u meer foto's bekijken of meer informatie ontvangen over deze woning? Op onze website vindt u uitgebreide woninginformatie, alle beschikbare foto's, huurprijs, huurvoorwaarden, beschikbaa",
-   "notes": "Ad for a PAID platform (e.g. Woning-plein, ~€25/month to reply). Search the street on Pararius/Funda or the agency's own site first, where replying is free.",
-   "source": "marktplaats",
-   "bedrooms": 2,
-   "type": "apartment",
-   "two_people": "likely",
-   "utilities_included": null,
-   "key": "tehuurineindhoven78",
-   "links": [
-    {
-     "source": "marktplaats",
-     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1535355501-appartement-te-huur-in-eindhoven-78-m2-3-kamers"
-    }
-   ],
-   "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-19T23:54+00:00",
-   "active": false,
-   "gone_since": "2026-12-20T05:09+00:00",
-   "lister": {
-    "kind": "platform",
-    "why": "mentions Woning-plein"
-   }
   },
   {
    "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/m2476133517-nieuw-woonruimte-te-huur-1e-lieven-de-keylaan-eindhoven",
@@ -3423,7 +3438,7 @@
     }
    ],
    "first_seen": "2026-12-11T23:38+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -3459,7 +3474,7 @@
     }
    ],
    "first_seen": "2026-12-11T23:38+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -3490,7 +3505,7 @@
     }
    ],
    "first_seen": "2026-12-11T23:38+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -3521,7 +3536,7 @@
     }
    ],
    "first_seen": "2026-12-11T23:38+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -3553,7 +3568,7 @@
     }
    ],
    "first_seen": "2026-12-11T23:38+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -3585,7 +3600,7 @@
     }
    ],
    "first_seen": "2026-12-11T23:38+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -3617,7 +3632,7 @@
     }
    ],
    "first_seen": "2026-12-11T23:38+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -4029,7 +4044,7 @@
     }
    ],
    "first_seen": "2026-12-11T05:55+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -4060,7 +4075,7 @@
     }
    ],
    "first_seen": "2026-12-11T05:55+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -4091,7 +4106,7 @@
     }
    ],
    "first_seen": "2026-12-11T05:55+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -4123,7 +4138,7 @@
     }
    ],
    "first_seen": "2026-12-11T05:55+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -4154,7 +4169,7 @@
     }
    ],
    "first_seen": "2026-12-11T05:55+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -4409,7 +4424,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -4440,7 +4455,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -4471,7 +4486,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -4502,7 +4517,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -4533,7 +4548,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -4564,7 +4579,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -4595,7 +4610,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -4626,7 +4641,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -4657,7 +4672,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -4689,7 +4704,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -4721,7 +4736,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -4883,6 +4898,38 @@
    }
   },
   {
+   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1534151300-appartement-te-huur-in-eindhoven-68-m2",
+   "id": "1534151300",
+   "title": "Appartement te huur in Eindhoven - 68 m²",
+   "address": "Appartement te huur in Eindhoven - 68 m²",
+   "price": 950,
+   "price_text": "",
+   "size_m2": 68,
+   "rooms": 3,
+   "description": "Ontdek in eindhoven het highlight complex met 2-slaapkamer friends-appartementen van circa 67 tot 108m². De huurprijs is per vriend en start rond €925,-, met oplevering gepland in april 2027. Min",
+   "notes": "Marktplaats: never pay anything before a viewing.",
+   "source": "marktplaats",
+   "bedrooms": 2,
+   "type": "apartment",
+   "two_people": "likely",
+   "utilities_included": null,
+   "lister": {
+    "kind": "platform",
+    "name": "Huurzone",
+    "why": "advertiser: Huurzone"
+   },
+   "key": "tehuurineindhoven68",
+   "links": [
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1534151300-appartement-te-huur-in-eindhoven-68-m2"
+    }
+   ],
+   "first_seen": "2026-12-09T21:10+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
+   "active": true
+  },
+  {
    "url": "https://www.huurwoningen.nl/huren/eindhoven/133ff244/dirk-boutslaan/",
    "id": "huurwoningen|dirk boutslaan|5613LH|1350",
    "title": "Appartement Dirk Boutslaan",
@@ -4910,7 +4957,7 @@
     }
    ],
    "first_seen": "2026-12-09T21:10+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -4941,7 +4988,7 @@
     }
    ],
    "first_seen": "2026-12-09T21:10+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -4972,7 +5019,7 @@
     }
    ],
    "first_seen": "2026-12-09T21:10+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -5003,7 +5050,7 @@
     }
    ],
    "first_seen": "2026-12-09T21:10+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -5035,7 +5082,7 @@
     }
    ],
    "first_seen": "2026-12-09T21:10+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -5067,7 +5114,7 @@
     }
    ],
    "first_seen": "2026-12-09T21:10+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -5099,7 +5146,7 @@
     }
    ],
    "first_seen": "2026-12-09T21:10+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -5131,7 +5178,7 @@
     }
    ],
    "first_seen": "2026-12-09T21:10+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -5163,39 +5210,8 @@
     }
    ],
    "first_seen": "2026-12-09T21:10+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
-  },
-  {
-   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1534151300-appartement-te-huur-in-eindhoven-68-m2",
-   "id": "1534151300",
-   "title": "Appartement te huur in Eindhoven - 68 m²",
-   "address": "Appartement te huur in Eindhoven - 68 m²",
-   "price": 950,
-   "price_text": "",
-   "size_m2": 68,
-   "rooms": 3,
-   "description": "Ontdek in eindhoven het highlight complex met 2-slaapkamer friends-appartementen van circa 67 tot 108m². De huurprijs is per vriend en start rond €925,-, met oplevering gepland in april 2027. Min",
-   "notes": "Marktplaats: never pay anything before a viewing.",
-   "source": "marktplaats",
-   "bedrooms": 2,
-   "type": "apartment",
-   "two_people": "likely",
-   "utilities_included": null,
-   "key": "tehuurineindhoven68",
-   "links": [
-    {
-     "source": "marktplaats",
-     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1534151300-appartement-te-huur-in-eindhoven-68-m2"
-    }
-   ],
-   "first_seen": "2026-12-09T21:10+00:00",
-   "last_seen": "2026-12-20T05:09+00:00",
-   "active": false,
-   "gone_since": "2026-12-20T10:30+00:00",
-   "lister": {
-    "kind": "unknown"
-   }
   },
   {
    "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1534705366-appartement-te-huur-in-eindhoven-40-m2",
@@ -5450,7 +5466,7 @@
     }
    ],
    "first_seen": "2026-12-08T11:05+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -5486,7 +5502,7 @@
     }
    ],
    "first_seen": "2026-12-08T11:05+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -5517,7 +5533,7 @@
     }
    ],
    "first_seen": "2026-12-08T11:05+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -5548,7 +5564,7 @@
     }
    ],
    "first_seen": "2026-12-08T11:05+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -5579,7 +5595,7 @@
     }
    ],
    "first_seen": "2026-12-08T11:05+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -5807,9 +5823,8 @@
     }
    ],
    "first_seen": "2026-12-07T17:02+00:00",
-   "last_seen": "2026-12-20T10:30+00:00",
-   "active": false,
-   "gone_since": "2026-12-20T12:26+00:00"
+   "last_seen": "2026-12-20T19:22+00:00",
+   "active": true
   },
   {
    "url": "https://kamernet.nl/en/for-rent/apartment-eindhoven/willem-de-zwijgerstraat/apartment-2423047",
@@ -5837,7 +5852,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -5866,7 +5881,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -5895,7 +5910,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -5924,7 +5939,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -5953,7 +5968,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -5982,7 +5997,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -6011,7 +6026,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -6040,7 +6055,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -6069,7 +6084,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -6098,7 +6113,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -6142,7 +6157,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -6178,7 +6193,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -6210,7 +6225,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -6236,7 +6251,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -6262,7 +6277,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -6308,7 +6323,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -6342,7 +6357,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -6376,7 +6391,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -6402,7 +6417,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -6428,7 +6443,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -6454,7 +6469,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -6480,7 +6495,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -6506,7 +6521,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -6532,7 +6547,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
@@ -6558,7 +6573,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-20T12:26+00:00",
+   "last_seen": "2026-12-20T19:22+00:00",
    "active": true
   },
   {
