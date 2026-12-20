@@ -58,6 +58,7 @@
   <div class="sub" id="updated">Loading…</div>
 </header>
 <div class="filters">
+  <label title="Hides cheaper listings: at this price in Eindhoven it is almost always a room or a one-person studio. Listings without a price stay visible.">Min rent € <input type="number" id="minPrice" value="800" step="50"></label>
   <label>Max rent € <input type="number" id="maxPrice" value="1400" step="50"></label>
   <label><input type="checkbox" id="slack" checked> include up to +€150 if utilities are excluded/unclear</label>
   <label>Type
@@ -204,7 +205,7 @@ function listerTag(l) {
 const MARK_LABEL = { potential: "Potential", contacted: "Contacted", no: "Not interested" };
 
 function render() {
-  const max = +$("maxPrice").value || 99999, slack = $("slack").checked ? 150 : 0;
+  const min = +$("minPrice").value || 0, max = +$("maxPrice").value || 99999, slack = $("slack").checked ? 150 : 0;
   const types = $("type").value, two = $("two").value;
   const who = $("lister").value;
   const onlyNew = $("onlyNew").checked, showGone = $("showGone").checked, st = $("status").value;
@@ -213,6 +214,7 @@ function render() {
     if (l.price) {
       const lim = l.utilities_included === true ? max : max + slack;
       if (l.price > lim) return false;
+      if (l.price < min) return false;
     }
     if (types !== "all" && !types.split(",").includes(l.type || "unknown")) return false;
     if (two === "notno" && l.two_people === false) return false;
@@ -278,7 +280,7 @@ Promise.all([fetch("data.json?" + Date.now()).then(r => r.json()), loadMarks()])
   $("updated").textContent = `Updated ${new Date(d.updated).toLocaleString("en-GB", {timeZone:"Europe/Amsterdam"})} · ${d.listings.filter(l => l.active !== false).length} active listings tracked`;
   $("health").innerHTML = "Sources: " + Object.entries(d.health).map(([n, h]) =>
     `<span class="${h.status === "ok" ? "" : "bad"}" title="${esc(h.error || "")}">${h.status === "ok" ? "✓" : "⚠"} ${n} ${h.count}${h.status !== "ok" ? " (" + h.status + ")" : ""}</span>`).join("");
-  ["maxPrice","slack","type","two","lister","status","onlyNew","showGone","sort"].forEach(id => $(id).addEventListener("input", render));
+  ["minPrice","maxPrice","slack","type","two","lister","status","onlyNew","showGone","sort"].forEach(id => $(id).addEventListener("input", render));
   render();
 });
 </script>
