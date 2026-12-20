@@ -186,8 +186,19 @@ def email_alerts(s, cache):
             resolved[ck] = found  # cache successes only, so a failed lookup is retried next run
         return found or url
 
-    M = imaplib.IMAP4_SSL("imap.gmail.com")
-    M.login(user, pw)
+    # App passwords are shown as "abcd efgh ijkl mnop"; stray spaces/newlines in the secret break LOGIN.
+    user, pw = user.strip(), re.sub(r"\s+", "", pw)
+    for attempt in range(2):
+        M = imaplib.IMAP4_SSL("imap.gmail.com")
+        try:
+            M.login(user, pw)
+            break
+        except imaplib.IMAP4.error:
+            M.shutdown()
+            if attempt:
+                raise
+            import time
+            time.sleep(20)  # Gmail sometimes rejects a login once; retry before giving up
     M.select("INBOX", readonly=True)
     since = (datetime.utcnow() - timedelta(days=DAYS)).strftime("%d-%b-%Y")
     _, ids = M.search(None, f'(SINCE "{since}")')

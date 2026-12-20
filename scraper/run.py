@@ -7,6 +7,7 @@ import traceback
 from datetime import datetime, timezone
 
 from .common import session, two_people, classify_type, utilities_flag
+from . import lister
 from .sources import api_sources, generic, kamernet, marktplaats, email_alerts
 from .sources.email_alerts import clean_link, FALLBACK
 
@@ -78,6 +79,7 @@ def enrich(l):
         l.pop(k, None)
     if l.get("description"):
         l["description"] = l["description"][:600]
+    lister.classify(l)
     return l
 
 
@@ -147,6 +149,7 @@ def main(only=None):
             for k, v in l.items():
                 if m.get(k) in (None, "", "unknown") and v not in (None, ""):
                     m[k] = v
+            m["lister"] = lister.merge(m.get("lister"), l.get("lister"))
             if m.get("two_people") in (None, "likely") and l.get("two_people") in (True, False):
                 m["two_people"] = l["two_people"]
         else:
@@ -186,6 +189,11 @@ def main(only=None):
         l["links"] = [x for x in l.get("links") or [] if x["url"]]
         if l.get("url"):
             l["url"] = clean_link(l["url"], l.get("source")) or (l["links"][0]["url"] if l["links"] else "")
+
+    for l in merged.values():
+        if not l.get("lister"):  # carried over from an earlier run
+            lister.classify(l)
+    lister.flag_projects(list(merged.values()))
 
     listings = sorted(merged.values(), key=lambda x: x.get("first_seen", ""), reverse=True)
     save(DATA, {"updated": now, "health": health, "listings": listings})

@@ -47,6 +47,9 @@
   .tag.mark-potential { color:var(--amber); border-color:var(--amber); font-weight:600; }
   .tag.mark-contacted { color:var(--green); border-color:var(--green); font-weight:600; }
   #ownerBtn { color:var(--blue); }
+  .tag.ag-agency { background:var(--green); color:#fff; border-color:var(--green); font-weight:600; }
+  .tag.ag-institutional { color:var(--amber); border-color:var(--amber); font-weight:600; }
+  .tag.ag-platform { color:var(--red); border-color:var(--red); }
 </style>
 </head>
 <body>
@@ -70,6 +73,13 @@
       <option value="yes">Confirmed only</option>
       <option value="all">Show all</option>
     </select></label>
+  <label title="Pararius and Funda only list homes through an estate agent; Marktplaats shows the advertiser. Other sites mix agencies and private landlords.">Who rents it out
+    <select id="lister">
+      <option value="all" selected>Everyone</option>
+      <option value="agency">Agencies only</option>
+      <option value="noplatform">Hide paid platforms</option>
+      <option value="unknown">Unknown only</option>
+    </select></label>
   <label id="statusLabel">My status
     <select id="status">
       <option value="hideNo" selected>All except "Not interested"</option>
@@ -83,6 +93,7 @@
   <label><input type="checkbox" id="showGone"> show removed</label>
   <label>Sort
     <select id="sort">
+      <option value="agency" selected>Agencies first, then newest</option>
       <option value="new">Newest first</option>
       <option value="price">Cheapest first</option>
       <option value="size">Largest first</option>
@@ -170,11 +181,30 @@ const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;
 const ago = iso => { const h = (Date.now() - new Date(iso)) / 36e5;
   return h < 1 ? "just now" : h < 24 ? Math.round(h) + "h ago" : Math.round(h/24) + "d ago"; };
 
+const LISTER = {
+  agency: ["ag-agency", "Agency"], institutional: ["ag-institutional", "Big landlord"],
+  private: ["", "Private landlord"], social: ["", "Housing corporation"],
+  platform: ["ag-platform", "Paid platform"], unknown: ["", "Agency or private?"] };
+const LISTER_RANK = { agency: 0, institutional: 1, private: 2, unknown: 3, social: 4, platform: 5 };
+const kindOf = l => (l.lister && l.lister.kind) || "unknown";
+function listerTag(l) {
+  const g = l.lister || {}, [cls, label] = LISTER[kindOf(l)] || LISTER.unknown;
+  const name = g.name && kindOf(l) !== "unknown" ? `: ${g.name}` : "";
+  let tip = g.why || "Not named on this site: check the listing";
+  let extra = "";
+  if (g.project) {
+    tip += `. ${g.project} units in this building are on offer: probably a new-build block let for a big investor, which often means a strict income check.`;
+    extra = `<span class="tag maybe" title="${esc(tip)}">${g.project}-unit block</span>`;
+  }
+  return `<span class="tag ${cls}" title="${esc(tip)}">${esc(label + name)}</span>${extra}`;
+}
+
 const MARK_LABEL = { potential: "Potential", contacted: "Contacted", no: "Not interested" };
 
 function render() {
   const max = +$("maxPrice").value || 99999, slack = $("slack").checked ? 150 : 0;
   const types = $("type").value, two = $("two").value;
+  const who = $("lister").value;
   const onlyNew = $("onlyNew").checked, showGone = $("showGone").checked, st = $("status").value;
   let rows = DATA.listings.filter(l => {
     if (!showGone && l.active === false) return false;
@@ -185,6 +215,9 @@ function render() {
     if (types !== "all" && !types.split(",").includes(l.type || "unknown")) return false;
     if (two === "notno" && l.two_people === false) return false;
     if (two === "yes" && l.two_people !== true) return false;
+    if (who === "agency" && kindOf(l) !== "agency") return false;
+    if (who === "noplatform" && kindOf(l) === "platform") return false;
+    if (who === "unknown" && kindOf(l) !== "unknown") return false;
     const my = STATUS[l.key] || "none";
     if (st === "hideNo" && my === "no") return false;
     if (!["hideNo", "all"].includes(st) && my !== st) return false;
@@ -192,7 +225,8 @@ function render() {
     return true;
   });
   const s = $("sort").value;
-  rows.sort((a, b) => s === "price" ? (a.price || 1e9) - (b.price || 1e9)
+  rows.sort((a, b) => s === "agency" && kindOf(a) !== kindOf(b) ? (LISTER_RANK[kindOf(a)] ?? 9) - (LISTER_RANK[kindOf(b)] ?? 9)
+                    : s === "price" ? (a.price || 1e9) - (b.price || 1e9)
                     : s === "size" ? (b.size_m2 || 0) - (a.size_m2 || 0)
                     : (b.first_seen || "").localeCompare(a.first_seen || ""));
   $("count").textContent = `${rows.length} listings match`;
@@ -212,7 +246,7 @@ function render() {
         <div class="meta">${l.size_m2 ? l.size_m2 + " m²" : ""}${l.bedrooms != null ? " · " + l.bedrooms + " bed" : ""}</div></div>
       <div class="title">${esc(l.title || l.address)}</div>
       <div class="meta">${esc(l.address && l.address !== l.title ? l.address : "")}</div>
-      <div class="tags">${isNew ? '<span class="tag new">NEW</span>' : ""}
+      <div class="tags">${isNew ? '<span class="tag new">NEW</span>' : ""}${listerTag(l)}
         <span class="tag">${esc(l.type)}</span>${tp}${ut}
         ${l.furnished ? `<span class="tag">${esc(l.furnished)}</span>` : ""}
         ${l.active === false ? '<span class="tag no">removed</span>' : ""}
@@ -238,7 +272,7 @@ Promise.all([fetch("data.json?" + Date.now()).then(r => r.json()), loadMarks()])
   $("updated").textContent = `Updated ${new Date(d.updated).toLocaleString("en-GB", {timeZone:"Europe/Amsterdam"})} · ${d.listings.filter(l => l.active !== false).length} active listings tracked`;
   $("health").innerHTML = "Sources: " + Object.entries(d.health).map(([n, h]) =>
     `<span class="${h.status === "ok" ? "" : "bad"}" title="${esc(h.error || "")}">${h.status === "ok" ? "✓" : "⚠"} ${n} ${h.count}${h.status !== "ok" ? " (" + h.status + ")" : ""}</span>`).join("");
-  ["maxPrice","slack","type","two","status","onlyNew","showGone","sort"].forEach(id => $(id).addEventListener("input", render));
+  ["maxPrice","slack","type","two","lister","status","onlyNew","showGone","sort"].forEach(id => $(id).addEventListener("input", render));
   render();
 });
 </script>
