@@ -1,9 +1,6 @@
 name: Update listings
 
 on:
-  schedule:
-    # GitHub often delays or skips scheduled runs, so run every 3 hours (free on public repos).
-    - cron: "17 */3 * * *"
   workflow_dispatch:
     inputs:
       only:
@@ -12,10 +9,10 @@ on:
         default: ""
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
-  group: update
+  group: diag
   cancel-in-progress: false
 
 jobs:
@@ -28,30 +25,8 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
-      - name: Collect listings
+      - name: Check alert inbox
         env:
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
-        run: python -m scraper.run ${{ github.event.inputs.only }}
-      - name: Commit results
-        run: |
-          git config user.name "listings-bot"
-          git config user.email "listings-bot@users.noreply.github.com"
-          # debug/ holds raw scraped pages. It is NOT committed: third-party pages can contain
-          # tokens that GitHub push protection rejects. It is uploaded as a run artifact below.
-          git add docs/data.json data/
-          git commit -m "Update listings $(date -u +%F_%H%M)" || echo "No changes"
-          for i in 1 2 3 4; do
-            git pull --rebase -X ours || true
-            git push && exit 0
-            echo "Push failed, retrying in $((i*15))s"; sleep $((i*15))
-          done
-          exit 1
-      - name: Keep raw pages for debugging
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: debug-pages
-          path: debug/
-          retention-days: 7
-          if-no-files-found: ignore
+        run: python -m scraper.diag_alerts
