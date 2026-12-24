@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-24T10:30+00:00",
+ "updated": "2026-12-24T18:49+00:00",
  "health": {
   "kamernet": {
    "status": "ok",
    "count": 18,
-   "avg": 15.6
+   "avg": 15.8
   },
   "marktplaats": {
    "status": "ok",
@@ -13,18 +13,18 @@
   },
   "wooniezie": {
    "status": "ok",
-   "count": 10,
-   "avg": 6.6
+   "count": 13,
+   "avg": 6.8
   },
   "housinganywhere": {
    "status": "ok",
    "count": 4,
-   "avg": 2.8
+   "avg": 2.9
   },
   "iamexpat": {
    "status": "ok",
    "count": 21,
-   "avg": 19.6
+   "avg": 19.8
   },
   "househunting": {
    "status": "ok",
@@ -34,10 +34,106 @@
   "email_alerts": {
    "status": "ok",
    "count": 119,
-   "avg": 108.8
+   "avg": 110.0
   }
  },
  "listings": [
+  {
+   "url": "https://www.wooniezie.nl/aanbod/nu-te-huur/te-huur/details/157804-clovislaan-187-eindhoven",
+   "id": "157804",
+   "title": "Clovislaan 187",
+   "address": "Clovislaan 187, 5616 CH Eindhoven",
+   "price": 794,
+   "price_text": "total rent €794.48 (net €740), excl. utilities",
+   "utilities_included": false,
+   "size_m2": 70,
+   "bedrooms": 2,
+   "dwelling_type": "Appartement zonder lift",
+   "available": "2027-01-30",
+   "description": "",
+   "notes": "Wooniezie social/regulated housing, allocated by registration time. Closes 2026-12-26 23:55. Registration required.",
+   "source": "wooniezie",
+   "type": "apartment",
+   "two_people": "likely",
+   "lister": {
+    "kind": "social",
+    "why": "housing corporation (Wooniezie)"
+   },
+   "key": "clovislaan187",
+   "links": [
+    {
+     "source": "wooniezie",
+     "url": "https://www.wooniezie.nl/aanbod/nu-te-huur/te-huur/details/157804-clovislaan-187-eindhoven"
+    }
+   ],
+   "first_seen": "2026-12-24T18:49+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.wooniezie.nl/aanbod/nu-te-huur/te-huur/details/157805-dirigentplein-137-eindhoven",
+   "id": "157805",
+   "title": "Dirigentplein 137",
+   "address": "Dirigentplein 137, 5642 RK Eindhoven",
+   "price": 1206,
+   "price_text": "total rent €1206.97 (net €1124.24), excl. utilities",
+   "utilities_included": false,
+   "size_m2": 82,
+   "bedrooms": 2,
+   "dwelling_type": "Appartement met lift",
+   "available": "2027-01-19",
+   "description": "",
+   "notes": "Wooniezie social/regulated housing, allocated by registration time. Closes 2026-12-26 23:55. Registration required.",
+   "source": "wooniezie",
+   "type": "apartment",
+   "two_people": "likely",
+   "lister": {
+    "kind": "social",
+    "why": "housing corporation (Wooniezie)"
+   },
+   "key": "dirigentplein137",
+   "links": [
+    {
+     "source": "wooniezie",
+     "url": "https://www.wooniezie.nl/aanbod/nu-te-huur/te-huur/details/157805-dirigentplein-137-eindhoven"
+    }
+   ],
+   "first_seen": "2026-12-24T18:49+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.wooniezie.nl/aanbod/nu-te-huur/te-huur/details/157800-gasthuisstraat-107-eindhoven",
+   "id": "157800",
+   "title": "Gasthuisstraat 107",
+   "address": "Gasthuisstraat 107, 5614 AS Eindhoven",
+   "price": 1780,
+   "price_text": "total rent €1780.64 (net €1470), excl. utilities",
+   "utilities_included": false,
+   "size_m2": 141,
+   "bedrooms": 2,
+   "dwelling_type": "Appartement met lift",
+   "available": "2027-01-27",
+   "description": "",
+   "notes": "Wooniezie social/regulated housing, allocated by registration time. Closes 2026-12-28 08:55. Registration required. Label: voorrang 'van Groot naar Beter'.",
+   "source": "wooniezie",
+   "type": "apartment",
+   "two_people": "likely",
+   "lister": {
+    "kind": "social",
+    "why": "housing corporation (Wooniezie)"
+   },
+   "key": "gasthuisstraat107",
+   "links": [
+    {
+     "source": "wooniezie",
+     "url": "https://www.wooniezie.nl/aanbod/nu-te-huur/te-huur/details/157800-gasthuisstraat-107-eindhoven"
+    }
+   ],
+   "first_seen": "2026-12-24T18:49+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
+   "active": true
+  },
   {
    "url": "https://kamernet.nl/en/for-rent/studio-eindhoven/hastelweg/studio-2427971",
    "id": "2427971",
@@ -64,7 +160,7 @@
     }
    ],
    "first_seen": "2026-12-24T10:30+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -96,7 +192,7 @@
     }
    ],
    "first_seen": "2026-12-24T10:30+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -128,7 +224,7 @@
     }
    ],
    "first_seen": "2026-12-24T10:30+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -160,7 +256,7 @@
     }
    ],
    "first_seen": "2026-12-23T19:03+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -192,7 +288,7 @@
     }
    ],
    "first_seen": "2026-12-23T19:03+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -224,7 +320,7 @@
     }
    ],
    "first_seen": "2026-12-23T19:03+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -256,7 +352,7 @@
     }
    ],
    "first_seen": "2026-12-23T19:03+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -285,7 +381,7 @@
     }
    ],
    "first_seen": "2026-12-23T10:13+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -317,7 +413,7 @@
     }
    ],
    "first_seen": "2026-12-23T10:13+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -348,7 +444,7 @@
     }
    ],
    "first_seen": "2026-12-23T10:13+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -378,7 +474,7 @@
     }
    ],
    "first_seen": "2026-12-23T01:27+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -407,7 +503,7 @@
     }
    ],
    "first_seen": "2026-12-22T19:23+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -439,7 +535,7 @@
     }
    ],
    "first_seen": "2026-12-22T19:23+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -471,7 +567,7 @@
     }
    ],
    "first_seen": "2026-12-22T19:23+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -503,7 +599,7 @@
     }
    ],
    "first_seen": "2026-12-22T19:23+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -535,7 +631,7 @@
     }
    ],
    "first_seen": "2026-12-22T19:23+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -561,7 +657,7 @@
     }
    ],
    "first_seen": "2026-12-22T19:23+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -587,7 +683,7 @@
     }
    ],
    "first_seen": "2026-12-22T19:23+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -708,7 +804,7 @@
     }
    ],
    "first_seen": "2026-12-22T10:22+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -740,7 +836,7 @@
     }
    ],
    "first_seen": "2026-12-22T10:22+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -772,7 +868,7 @@
     }
    ],
    "first_seen": "2026-12-22T10:22+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -804,7 +900,7 @@
     }
    ],
    "first_seen": "2026-12-22T10:22+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -836,7 +932,7 @@
     }
    ],
    "first_seen": "2026-12-22T10:22+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -867,7 +963,7 @@
     }
    ],
    "first_seen": "2026-12-22T10:22+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -898,7 +994,7 @@
     }
    ],
    "first_seen": "2026-12-22T10:22+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -929,7 +1025,7 @@
     }
    ],
    "first_seen": "2026-12-22T10:22+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -960,7 +1056,7 @@
     }
    ],
    "first_seen": "2026-12-22T10:22+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -991,7 +1087,7 @@
     }
    ],
    "first_seen": "2026-12-22T10:22+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -1017,7 +1113,7 @@
     }
    ],
    "first_seen": "2026-12-22T02:42+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -1206,7 +1302,7 @@
     }
    ],
    "first_seen": "2026-12-20T10:30+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -1237,7 +1333,7 @@
     }
    ],
    "first_seen": "2026-12-20T10:30+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -1268,7 +1364,7 @@
     }
    ],
    "first_seen": "2026-12-20T05:09+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -1461,7 +1557,7 @@
     }
    ],
    "first_seen": "2026-12-19T23:54+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -1493,7 +1589,7 @@
     }
    ],
    "first_seen": "2026-12-19T23:54+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -1522,7 +1618,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -1551,7 +1647,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -1580,7 +1676,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -1612,7 +1708,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -1641,7 +1737,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -1673,7 +1769,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -1702,7 +1798,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -1738,7 +1834,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -1770,7 +1866,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -1802,7 +1898,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -1834,7 +1930,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -1866,7 +1962,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -1897,7 +1993,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -1933,7 +2029,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -1969,7 +2065,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -2001,7 +2097,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -2033,7 +2129,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -2065,7 +2161,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -2096,7 +2192,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -2132,7 +2228,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -2164,7 +2260,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -2196,7 +2292,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -2227,7 +2323,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -2263,7 +2359,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -2295,7 +2391,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -2749,7 +2845,7 @@
     }
    ],
    "first_seen": "2026-12-16T05:59+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -2781,7 +2877,7 @@
     }
    ],
    "first_seen": "2026-12-16T05:59+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -2813,7 +2909,7 @@
     }
    ],
    "first_seen": "2026-12-16T05:59+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -3009,7 +3105,7 @@
     }
    ],
    "first_seen": "2026-12-15T12:02+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -3040,7 +3136,7 @@
     }
    ],
    "first_seen": "2026-12-15T12:02+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -3072,7 +3168,7 @@
     }
    ],
    "first_seen": "2026-12-15T12:02+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -3194,7 +3290,7 @@
     }
    ],
    "first_seen": "2026-12-14T14:17+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -3226,7 +3322,7 @@
     }
    ],
    "first_seen": "2026-12-14T14:17+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -3327,7 +3423,7 @@
     }
    ],
    "first_seen": "2026-12-13T21:45+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -3793,7 +3889,7 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -3833,7 +3929,7 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -3865,7 +3961,7 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -3901,7 +3997,7 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -3937,7 +4033,7 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -3973,71 +4069,7 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
-   "active": true
-  },
-  {
-   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1535434887-appartement-te-huur-in-eindhoven-65-m2-3-kamers",
-   "id": "1535434887",
-   "title": "Appartement te huur in Eindhoven - 65 m² - 3 kamers",
-   "address": "Appartement te huur in Eindhoven - 65 m² - 3 kamers",
-   "price": 1450,
-   "price_text": "",
-   "size_m2": 65,
-   "rooms": 3,
-   "description": "Wilt u meer foto's bekijken of meer informatie ontvangen over deze woning? Op onze website vindt u uitgebreide woninginformatie, alle beschikbare foto's, huurprijs, huurvoorwaarden, beschikbaa",
-   "notes": "Ad for a PAID platform (e.g. Woning-plein, ~€25/month to reply). Search the street on Pararius/Funda or the agency's own site first, where replying is free.",
-   "source": "marktplaats",
-   "bedrooms": 2,
-   "type": "apartment",
-   "two_people": "likely",
-   "utilities_included": null,
-   "lister": {
-    "kind": "platform",
-    "name": "Huurhuisvinder",
-    "why": "mentions Woning-plein"
-   },
-   "key": "tehuurineindhoven65",
-   "links": [
-    {
-     "source": "marktplaats",
-     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1535434887-appartement-te-huur-in-eindhoven-65-m2-3-kamers"
-    }
-   ],
-   "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
-   "active": true
-  },
-  {
-   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1535355501-appartement-te-huur-in-eindhoven-78-m2-3-kamers",
-   "id": "1535355501",
-   "title": "Appartement te huur in Eindhoven - 78 m² - 3 kamers",
-   "address": "Appartement te huur in Eindhoven - 78 m² - 3 kamers",
-   "price": 1510,
-   "price_text": "",
-   "size_m2": 78,
-   "rooms": 3,
-   "description": "Wilt u meer foto's bekijken of meer informatie ontvangen over deze woning? Op onze website vindt u uitgebreide woninginformatie, alle beschikbare foto's, huurprijs, huurvoorwaarden, beschikbaa",
-   "notes": "Ad for a PAID platform (e.g. Woning-plein, ~€25/month to reply). Search the street on Pararius/Funda or the agency's own site first, where replying is free.",
-   "source": "marktplaats",
-   "bedrooms": 2,
-   "type": "apartment",
-   "two_people": "likely",
-   "utilities_included": null,
-   "lister": {
-    "kind": "platform",
-    "name": "Huurhuisvinder",
-    "why": "mentions Woning-plein"
-   },
-   "key": "tehuurineindhoven78",
-   "links": [
-    {
-     "source": "marktplaats",
-     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1535355501-appartement-te-huur-in-eindhoven-78-m2-3-kamers"
-    }
-   ],
-   "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -4069,7 +4101,71 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1535434887-appartement-te-huur-in-eindhoven-65-m2-3-kamers",
+   "id": "1535434887",
+   "title": "Appartement te huur in Eindhoven - 65 m² - 3 kamers",
+   "address": "Appartement te huur in Eindhoven - 65 m² - 3 kamers",
+   "price": 1450,
+   "price_text": "",
+   "size_m2": 65,
+   "rooms": 3,
+   "description": "Wilt u meer foto's bekijken of meer informatie ontvangen over deze woning? Op onze website vindt u uitgebreide woninginformatie, alle beschikbare foto's, huurprijs, huurvoorwaarden, beschikbaa",
+   "notes": "Ad for a PAID platform (e.g. Woning-plein, ~€25/month to reply). Search the street on Pararius/Funda or the agency's own site first, where replying is free.",
+   "source": "marktplaats",
+   "bedrooms": 2,
+   "type": "apartment",
+   "two_people": "likely",
+   "utilities_included": null,
+   "lister": {
+    "kind": "platform",
+    "name": "Huurhuisvinder",
+    "why": "mentions Woning-plein"
+   },
+   "key": "tehuurineindhoven65",
+   "links": [
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1535434887-appartement-te-huur-in-eindhoven-65-m2-3-kamers"
+    }
+   ],
+   "first_seen": "2026-12-12T14:51+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1535355501-appartement-te-huur-in-eindhoven-78-m2-3-kamers",
+   "id": "1535355501",
+   "title": "Appartement te huur in Eindhoven - 78 m² - 3 kamers",
+   "address": "Appartement te huur in Eindhoven - 78 m² - 3 kamers",
+   "price": 1510,
+   "price_text": "",
+   "size_m2": 78,
+   "rooms": 3,
+   "description": "Wilt u meer foto's bekijken of meer informatie ontvangen over deze woning? Op onze website vindt u uitgebreide woninginformatie, alle beschikbare foto's, huurprijs, huurvoorwaarden, beschikbaa",
+   "notes": "Ad for a PAID platform (e.g. Woning-plein, ~€25/month to reply). Search the street on Pararius/Funda or the agency's own site first, where replying is free.",
+   "source": "marktplaats",
+   "bedrooms": 2,
+   "type": "apartment",
+   "two_people": "likely",
+   "utilities_included": null,
+   "lister": {
+    "kind": "platform",
+    "name": "Huurhuisvinder",
+    "why": "mentions Woning-plein"
+   },
+   "key": "tehuurineindhoven78",
+   "links": [
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1535355501-appartement-te-huur-in-eindhoven-78-m2-3-kamers"
+    }
+   ],
+   "first_seen": "2026-12-12T14:51+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -4101,7 +4197,7 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -4132,7 +4228,7 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -4163,7 +4259,7 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -4194,7 +4290,7 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -4225,7 +4321,7 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -4256,7 +4352,7 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -4288,7 +4384,7 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -4600,7 +4696,7 @@
     }
    ],
    "first_seen": "2026-12-11T23:38+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -4631,7 +4727,7 @@
     }
    ],
    "first_seen": "2026-12-11T23:38+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -4667,7 +4763,7 @@
     }
    ],
    "first_seen": "2026-12-11T23:38+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -4698,7 +4794,7 @@
     }
    ],
    "first_seen": "2026-12-11T23:38+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -4729,7 +4825,7 @@
     }
    ],
    "first_seen": "2026-12-11T23:38+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -4761,7 +4857,7 @@
     }
    ],
    "first_seen": "2026-12-11T23:38+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -4793,7 +4889,7 @@
     }
    ],
    "first_seen": "2026-12-11T23:38+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -4825,7 +4921,7 @@
     }
    ],
    "first_seen": "2026-12-11T23:38+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -5208,7 +5304,7 @@
     }
    ],
    "first_seen": "2026-12-11T05:55+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -5239,7 +5335,7 @@
     }
    ],
    "first_seen": "2026-12-11T05:55+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -5270,7 +5366,7 @@
     }
    ],
    "first_seen": "2026-12-11T05:55+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -5302,7 +5398,7 @@
     }
    ],
    "first_seen": "2026-12-11T05:55+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -5333,7 +5429,7 @@
     }
    ],
    "first_seen": "2026-12-11T05:55+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -5588,7 +5684,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -5619,7 +5715,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -5650,7 +5746,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -5681,7 +5777,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -5712,7 +5808,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -5743,7 +5839,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -5774,7 +5870,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -5805,7 +5901,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -5836,7 +5932,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -5868,7 +5964,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -5900,7 +5996,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -6090,7 +6186,7 @@
     }
    ],
    "first_seen": "2026-12-09T21:10+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -6121,7 +6217,7 @@
     }
    ],
    "first_seen": "2026-12-09T21:10+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -6152,7 +6248,7 @@
     }
    ],
    "first_seen": "2026-12-09T21:10+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -6183,7 +6279,7 @@
     }
    ],
    "first_seen": "2026-12-09T21:10+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -6214,7 +6310,7 @@
     }
    ],
    "first_seen": "2026-12-09T21:10+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -6246,7 +6342,7 @@
     }
    ],
    "first_seen": "2026-12-09T21:10+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -6278,7 +6374,7 @@
     }
    ],
    "first_seen": "2026-12-09T21:10+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -6310,7 +6406,7 @@
     }
    ],
    "first_seen": "2026-12-09T21:10+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -6342,7 +6438,7 @@
     }
    ],
    "first_seen": "2026-12-09T21:10+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -6378,7 +6474,7 @@
     }
    ],
    "first_seen": "2026-12-09T21:10+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -6607,7 +6703,7 @@
     }
    ],
    "first_seen": "2026-12-08T11:05+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -6643,7 +6739,7 @@
     }
    ],
    "first_seen": "2026-12-08T11:05+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -6674,7 +6770,7 @@
     }
    ],
    "first_seen": "2026-12-08T11:05+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -6705,7 +6801,7 @@
     }
    ],
    "first_seen": "2026-12-08T11:05+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -6736,7 +6832,7 @@
     }
    ],
    "first_seen": "2026-12-08T11:05+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -6799,7 +6895,7 @@
     }
    ],
    "first_seen": "2026-12-07T17:02+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -6828,7 +6924,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -6857,7 +6953,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -6886,7 +6982,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -6915,7 +7011,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -6944,7 +7040,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -6973,7 +7069,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -7002,7 +7098,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -7031,7 +7127,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -7060,7 +7156,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -7089,7 +7185,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -7129,7 +7225,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -7165,7 +7261,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -7191,7 +7287,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -7237,7 +7333,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -7271,7 +7367,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -7305,7 +7401,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -7331,7 +7427,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -7357,7 +7453,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -7383,7 +7479,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -7409,7 +7505,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -7435,7 +7531,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -7461,7 +7557,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
@@ -7487,7 +7583,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-24T10:30+00:00",
+   "last_seen": "2026-12-24T18:49+00:00",
    "active": true
   },
   {
