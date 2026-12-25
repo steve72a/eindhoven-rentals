@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-25T10:41+00:00",
+ "updated": "2026-12-25T18:45+00:00",
  "health": {
   "kamernet": {
    "status": "ok",
-   "count": 18,
-   "avg": 16.3
+   "count": 17,
+   "avg": 16.5
   },
   "marktplaats": {
    "status": "ok",
-   "count": 29,
+   "count": 30,
    "avg": 29.0
   },
   "wooniezie": {
    "status": "ok",
    "count": 10,
-   "avg": 7.8
+   "avg": 8.5
   },
   "housinganywhere": {
    "status": "ok",
    "count": 4,
-   "avg": 3.2
+   "avg": 3.4
   },
   "iamexpat": {
    "status": "ok",
    "count": 21,
-   "avg": 20.1
+   "avg": 20.2
   },
   "househunting": {
    "status": "ok",
@@ -34,10 +34,68 @@
   "email_alerts": {
    "status": "ok",
    "count": 121,
-   "avg": 112.5
+   "avg": 113.8
   }
  },
  "listings": [
+  {
+   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/m2480631167-nieuw-woonruimte-te-huur-prins-hendrikstraat-eindhoven",
+   "id": "https://www.marktplaats.nl/v/huizen",
+   "title": "NIEUW! Woonruimte te huur Prins Hendrikstraat, Eindhoven",
+   "address": "NIEUW! Woonruimte te huur Prins Hendrikstraat, Eindhoven",
+   "price": 1120,
+   "price_text": "",
+   "size_m2": null,
+   "rooms": null,
+   "description": "Meer foto's en bezichtiging aanvragen via de link onderaan deze advertentie! Wonen in het sfeervolle en karakteristieke stadsdeel de bergen, op een toplocatie in het centrum van eindhoven! Hie",
+   "notes": "Marktplaats: never pay anything before a viewing.",
+   "source": "marktplaats",
+   "type": "unknown",
+   "two_people": null,
+   "utilities_included": null,
+   "lister": {
+    "kind": "unknown"
+   },
+   "key": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/m2480631167-nieuw-woonruimte-te-huur-prins-hendrikstraat-eindhoven",
+   "links": [
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/m2480631167-nieuw-woonruimte-te-huur-prins-hendrikstraat-eindhoven"
+    }
+   ],
+   "first_seen": "2026-12-25T18:45+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/m2480638996-nieuw-woonruimte-te-huur-schootsestraat-eindhoven",
+   "id": "https://www.marktplaats.nl/v/huizen",
+   "title": "NIEUW! Woonruimte te huur Schootsestraat, Eindhoven",
+   "address": "NIEUW! Woonruimte te huur Schootsestraat, Eindhoven",
+   "price": 656,
+   "price_text": "",
+   "size_m2": null,
+   "rooms": null,
+   "description": "Meer foto's en bezichtiging aanvragen via de link onderaan deze advertentie! Ben je op zoek naar een fijne woonruimte in eindhoven? Dan is kamer 4 aan de schootsestraat wellicht iets voor jou!",
+   "notes": "Marktplaats: never pay anything before a viewing.",
+   "source": "marktplaats",
+   "type": "unknown",
+   "two_people": null,
+   "utilities_included": null,
+   "lister": {
+    "kind": "unknown"
+   },
+   "key": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/m2480638996-nieuw-woonruimte-te-huur-schootsestraat-eindhoven",
+   "links": [
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/m2480638996-nieuw-woonruimte-te-huur-schootsestraat-eindhoven"
+    }
+   ],
+   "first_seen": "2026-12-25T18:45+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
+   "active": true
+  },
   {
    "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/m2480500694-nieuw-woonruimte-te-huur-kromhoutstraat-eindhoven",
    "id": "https://www.marktplaats.nl/v/huizen",
@@ -64,7 +122,7 @@
     }
    ],
    "first_seen": "2026-12-25T10:41+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -95,7 +153,7 @@
     }
    ],
    "first_seen": "2026-12-25T10:41+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -126,7 +184,7 @@
     }
    ],
    "first_seen": "2026-12-25T10:41+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -191,7 +249,7 @@
     }
    ],
    "first_seen": "2026-12-24T18:49+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -223,7 +281,7 @@
     }
    ],
    "first_seen": "2026-12-24T18:49+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -255,7 +313,7 @@
     }
    ],
    "first_seen": "2026-12-24T18:49+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -284,7 +342,7 @@
     }
    ],
    "first_seen": "2026-12-24T10:30+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -316,7 +374,7 @@
     }
    ],
    "first_seen": "2026-12-24T10:30+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -348,7 +406,7 @@
     }
    ],
    "first_seen": "2026-12-24T10:30+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -380,7 +438,7 @@
     }
    ],
    "first_seen": "2026-12-23T19:03+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -412,7 +470,7 @@
     }
    ],
    "first_seen": "2026-12-23T19:03+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -444,7 +502,7 @@
     }
    ],
    "first_seen": "2026-12-23T19:03+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -476,7 +534,7 @@
     }
    ],
    "first_seen": "2026-12-23T19:03+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -505,7 +563,7 @@
     }
    ],
    "first_seen": "2026-12-23T10:13+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -537,7 +595,7 @@
     }
    ],
    "first_seen": "2026-12-23T10:13+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -568,7 +626,7 @@
     }
    ],
    "first_seen": "2026-12-23T10:13+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -598,7 +656,7 @@
     }
    ],
    "first_seen": "2026-12-23T01:27+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -627,7 +685,7 @@
     }
    ],
    "first_seen": "2026-12-22T19:23+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -659,7 +717,7 @@
     }
    ],
    "first_seen": "2026-12-22T19:23+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -685,7 +743,7 @@
     }
    ],
    "first_seen": "2026-12-22T19:23+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -711,7 +769,7 @@
     }
    ],
    "first_seen": "2026-12-22T19:23+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -931,7 +989,7 @@
     }
    ],
    "first_seen": "2026-12-22T10:22+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -963,7 +1021,7 @@
     }
    ],
    "first_seen": "2026-12-22T10:22+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -995,7 +1053,7 @@
     }
    ],
    "first_seen": "2026-12-22T10:22+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -1027,7 +1085,7 @@
     }
    ],
    "first_seen": "2026-12-22T10:22+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -1059,7 +1117,7 @@
     }
    ],
    "first_seen": "2026-12-22T10:22+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -1090,7 +1148,7 @@
     }
    ],
    "first_seen": "2026-12-22T10:22+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -1121,7 +1179,7 @@
     }
    ],
    "first_seen": "2026-12-22T10:22+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -1152,7 +1210,7 @@
     }
    ],
    "first_seen": "2026-12-22T10:22+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -1183,7 +1241,7 @@
     }
    ],
    "first_seen": "2026-12-22T10:22+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -1214,7 +1272,7 @@
     }
    ],
    "first_seen": "2026-12-22T10:22+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -1240,7 +1298,7 @@
     }
    ],
    "first_seen": "2026-12-22T02:42+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -1429,7 +1487,7 @@
     }
    ],
    "first_seen": "2026-12-20T10:30+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -1460,7 +1518,7 @@
     }
    ],
    "first_seen": "2026-12-20T10:30+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -1491,7 +1549,7 @@
     }
    ],
    "first_seen": "2026-12-20T05:09+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -1684,7 +1742,7 @@
     }
    ],
    "first_seen": "2026-12-19T23:54+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -1716,7 +1774,7 @@
     }
    ],
    "first_seen": "2026-12-19T23:54+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -1745,7 +1803,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -1774,7 +1832,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -1803,7 +1861,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -1835,7 +1893,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -1867,7 +1925,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -1899,36 +1957,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
-   "active": true
-  },
-  {
-   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/m2478004337-nieuw-woonruimte-te-huur-bennekelstraat-eindhoven",
-   "id": "https://www.marktplaats.nl/v/huizen",
-   "title": "NIEUW! Woonruimte te huur Bennekelstraat, Eindhoven",
-   "address": "NIEUW! Woonruimte te huur Bennekelstraat, Eindhoven",
-   "price": 740,
-   "price_text": "",
-   "size_m2": null,
-   "rooms": null,
-   "description": "Meer foto's en bezichtiging aanvragen via de link onderaan deze advertentie! Gemeubileerde kamer op ideale locatie in eindhovendeze gemeubileerde kamer bevindt zich op een toplocatie in eindho",
-   "notes": "Marktplaats: never pay anything before a viewing.",
-   "source": "marktplaats",
-   "type": "unknown",
-   "two_people": null,
-   "utilities_included": null,
-   "lister": {
-    "kind": "unknown"
-   },
-   "key": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/m2478004337-nieuw-woonruimte-te-huur-bennekelstraat-eindhoven",
-   "links": [
-    {
-     "source": "marktplaats",
-     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/m2478004337-nieuw-woonruimte-te-huur-bennekelstraat-eindhoven"
-    }
-   ],
-   "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -1960,7 +1989,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -1996,7 +2025,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -2028,7 +2057,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -2060,7 +2089,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -2092,7 +2121,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -2124,7 +2153,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -2155,7 +2184,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -2191,7 +2220,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -2227,7 +2256,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -2259,7 +2288,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -2291,7 +2320,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -2323,7 +2352,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -2354,7 +2383,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -2390,7 +2419,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -2422,7 +2451,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -2454,7 +2483,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -2485,7 +2514,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -2521,7 +2550,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -2553,8 +2582,38 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
+  },
+  {
+   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/m2478004337-nieuw-woonruimte-te-huur-bennekelstraat-eindhoven",
+   "id": "https://www.marktplaats.nl/v/huizen",
+   "title": "NIEUW! Woonruimte te huur Bennekelstraat, Eindhoven",
+   "address": "NIEUW! Woonruimte te huur Bennekelstraat, Eindhoven",
+   "price": 740,
+   "price_text": "",
+   "size_m2": null,
+   "rooms": null,
+   "description": "Meer foto's en bezichtiging aanvragen via de link onderaan deze advertentie! Gemeubileerde kamer op ideale locatie in eindhovendeze gemeubileerde kamer bevindt zich op een toplocatie in eindho",
+   "notes": "Marktplaats: never pay anything before a viewing.",
+   "source": "marktplaats",
+   "type": "unknown",
+   "two_people": null,
+   "utilities_included": null,
+   "lister": {
+    "kind": "unknown"
+   },
+   "key": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/m2478004337-nieuw-woonruimte-te-huur-bennekelstraat-eindhoven",
+   "links": [
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/m2478004337-nieuw-woonruimte-te-huur-bennekelstraat-eindhoven"
+    }
+   ],
+   "first_seen": "2026-12-19T20:06+00:00",
+   "last_seen": "2026-12-25T10:41+00:00",
+   "active": false,
+   "gone_since": "2026-12-25T18:45+00:00"
   },
   {
    "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1535312294-te-huur-5-kamer-appartement-nederlandplein-in-eindhoven",
@@ -2971,7 +3030,7 @@
     }
    ],
    "first_seen": "2026-12-16T05:59+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -3003,7 +3062,7 @@
     }
    ],
    "first_seen": "2026-12-16T05:59+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -3035,7 +3094,7 @@
     }
    ],
    "first_seen": "2026-12-16T05:59+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -3231,7 +3290,7 @@
     }
    ],
    "first_seen": "2026-12-15T12:02+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -3262,7 +3321,7 @@
     }
    ],
    "first_seen": "2026-12-15T12:02+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -3294,7 +3353,7 @@
     }
    ],
    "first_seen": "2026-12-15T12:02+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -3416,7 +3475,7 @@
     }
    ],
    "first_seen": "2026-12-14T14:17+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -3448,7 +3507,7 @@
     }
    ],
    "first_seen": "2026-12-14T14:17+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -3549,7 +3608,7 @@
     }
    ],
    "first_seen": "2026-12-13T21:45+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -3990,35 +4049,6 @@
    }
   },
   {
-   "url": "https://kamernet.nl/en/for-rent/apartment-eindhoven/otterstraat/apartment-2425250",
-   "id": "2425250",
-   "title": "Apartment Otterstraat",
-   "address": "Otterstraat, Eindhoven",
-   "price": 1625,
-   "price_text": "incl. utilities",
-   "utilities_included": true,
-   "size_m2": 56,
-   "furnished": "Furnished",
-   "available": "2026-12-14",
-   "notes": "Kamernet: paid membership needed to reply.",
-   "source": "kamernet",
-   "type": "apartment",
-   "two_people": null,
-   "lister": {
-    "kind": "unknown"
-   },
-   "key": "https://kamernet.nl/en/for-rent/apartment-eindhoven/otterstraat/apartment-2425250",
-   "links": [
-    {
-     "source": "kamernet",
-     "url": "https://kamernet.nl/en/for-rent/apartment-eindhoven/otterstraat/apartment-2425250"
-    }
-   ],
-   "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
-   "active": true
-  },
-  {
    "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1535356344-appartement-te-huur-in-eindhoven-96-m2-3-kamers",
    "id": "1535356344",
    "title": "Appartement te huur in Eindhoven - 96 m² - 3 kamers",
@@ -4055,7 +4085,7 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -4091,7 +4121,7 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -4127,7 +4157,7 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -4163,39 +4193,7 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
-   "active": true
-  },
-  {
-   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1535434887-appartement-te-huur-in-eindhoven-65-m2-3-kamers",
-   "id": "1535434887",
-   "title": "Appartement te huur in Eindhoven - 65 m² - 3 kamers",
-   "address": "Appartement te huur in Eindhoven - 65 m² - 3 kamers",
-   "price": 1450,
-   "price_text": "",
-   "size_m2": 65,
-   "rooms": 3,
-   "description": "Wilt u meer foto's bekijken of meer informatie ontvangen over deze woning? Op onze website vindt u uitgebreide woninginformatie, alle beschikbare foto's, huurprijs, huurvoorwaarden, beschikbaa",
-   "notes": "Ad for a PAID platform (e.g. Woning-plein, ~€25/month to reply). Search the street on Pararius/Funda or the agency's own site first, where replying is free.",
-   "source": "marktplaats",
-   "bedrooms": 2,
-   "type": "apartment",
-   "two_people": "likely",
-   "utilities_included": null,
-   "lister": {
-    "kind": "platform",
-    "name": "Huurhuisvinder",
-    "why": "mentions Woning-plein"
-   },
-   "key": "tehuurineindhoven65",
-   "links": [
-    {
-     "source": "marktplaats",
-     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1535434887-appartement-te-huur-in-eindhoven-65-m2-3-kamers"
-    }
-   ],
-   "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -4227,7 +4225,39 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1535434887-appartement-te-huur-in-eindhoven-65-m2-3-kamers",
+   "id": "1535434887",
+   "title": "Appartement te huur in Eindhoven - 65 m² - 3 kamers",
+   "address": "Appartement te huur in Eindhoven - 65 m² - 3 kamers",
+   "price": 1450,
+   "price_text": "",
+   "size_m2": 65,
+   "rooms": 3,
+   "description": "Wilt u meer foto's bekijken of meer informatie ontvangen over deze woning? Op onze website vindt u uitgebreide woninginformatie, alle beschikbare foto's, huurprijs, huurvoorwaarden, beschikbaa",
+   "notes": "Ad for a PAID platform (e.g. Woning-plein, ~€25/month to reply). Search the street on Pararius/Funda or the agency's own site first, where replying is free.",
+   "source": "marktplaats",
+   "bedrooms": 2,
+   "type": "apartment",
+   "two_people": "likely",
+   "utilities_included": null,
+   "lister": {
+    "kind": "platform",
+    "name": "Huurhuisvinder",
+    "why": "mentions Woning-plein"
+   },
+   "key": "tehuurineindhoven65",
+   "links": [
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1535434887-appartement-te-huur-in-eindhoven-65-m2-3-kamers"
+    }
+   ],
+   "first_seen": "2026-12-12T14:51+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -4259,7 +4289,7 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -4290,7 +4320,7 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -4321,7 +4351,7 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -4352,7 +4382,7 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -4383,7 +4413,7 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -4414,7 +4444,7 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -4446,8 +4476,38 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
+  },
+  {
+   "url": "https://kamernet.nl/en/for-rent/apartment-eindhoven/otterstraat/apartment-2425250",
+   "id": "2425250",
+   "title": "Apartment Otterstraat",
+   "address": "Otterstraat, Eindhoven",
+   "price": 1625,
+   "price_text": "incl. utilities",
+   "utilities_included": true,
+   "size_m2": 56,
+   "furnished": "Furnished",
+   "available": "2026-12-14",
+   "notes": "Kamernet: paid membership needed to reply.",
+   "source": "kamernet",
+   "type": "apartment",
+   "two_people": null,
+   "lister": {
+    "kind": "unknown"
+   },
+   "key": "https://kamernet.nl/en/for-rent/apartment-eindhoven/otterstraat/apartment-2425250",
+   "links": [
+    {
+     "source": "kamernet",
+     "url": "https://kamernet.nl/en/for-rent/apartment-eindhoven/otterstraat/apartment-2425250"
+    }
+   ],
+   "first_seen": "2026-12-12T14:51+00:00",
+   "last_seen": "2026-12-25T10:41+00:00",
+   "active": false,
+   "gone_since": "2026-12-25T18:45+00:00"
   },
   {
    "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1535356340-appartement-te-huur-in-eindhoven-100-m2-3-kamers",
@@ -4824,7 +4884,7 @@
     }
    ],
    "first_seen": "2026-12-11T23:38+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -4855,7 +4915,7 @@
     }
    ],
    "first_seen": "2026-12-11T23:38+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -4891,7 +4951,7 @@
     }
    ],
    "first_seen": "2026-12-11T23:38+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -4922,7 +4982,7 @@
     }
    ],
    "first_seen": "2026-12-11T23:38+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -4953,7 +5013,7 @@
     }
    ],
    "first_seen": "2026-12-11T23:38+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -4985,7 +5045,7 @@
     }
    ],
    "first_seen": "2026-12-11T23:38+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -5017,7 +5077,7 @@
     }
    ],
    "first_seen": "2026-12-11T23:38+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -5049,7 +5109,7 @@
     }
    ],
    "first_seen": "2026-12-11T23:38+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -5432,7 +5492,7 @@
     }
    ],
    "first_seen": "2026-12-11T05:55+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -5463,7 +5523,7 @@
     }
    ],
    "first_seen": "2026-12-11T05:55+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -5494,7 +5554,7 @@
     }
    ],
    "first_seen": "2026-12-11T05:55+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -5526,7 +5586,7 @@
     }
    ],
    "first_seen": "2026-12-11T05:55+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -5557,7 +5617,7 @@
     }
    ],
    "first_seen": "2026-12-11T05:55+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -5812,7 +5872,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -5843,7 +5903,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -5874,7 +5934,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -5905,7 +5965,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -5936,7 +5996,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -5967,7 +6027,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -5998,7 +6058,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -6029,7 +6089,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -6060,7 +6120,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -6092,7 +6152,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -6124,7 +6184,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -6314,7 +6374,7 @@
     }
    ],
    "first_seen": "2026-12-09T21:10+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -6345,7 +6405,7 @@
     }
    ],
    "first_seen": "2026-12-09T21:10+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -6376,7 +6436,7 @@
     }
    ],
    "first_seen": "2026-12-09T21:10+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -6407,7 +6467,7 @@
     }
    ],
    "first_seen": "2026-12-09T21:10+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -6438,7 +6498,7 @@
     }
    ],
    "first_seen": "2026-12-09T21:10+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -6470,7 +6530,7 @@
     }
    ],
    "first_seen": "2026-12-09T21:10+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -6502,7 +6562,7 @@
     }
    ],
    "first_seen": "2026-12-09T21:10+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -6534,7 +6594,7 @@
     }
    ],
    "first_seen": "2026-12-09T21:10+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -6566,7 +6626,7 @@
     }
    ],
    "first_seen": "2026-12-09T21:10+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -6602,7 +6662,7 @@
     }
    ],
    "first_seen": "2026-12-09T21:10+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -6765,7 +6825,7 @@
     }
    ],
    "first_seen": "2026-12-08T11:05+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -6801,7 +6861,7 @@
     }
    ],
    "first_seen": "2026-12-08T11:05+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -6832,7 +6892,7 @@
     }
    ],
    "first_seen": "2026-12-08T11:05+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -6863,7 +6923,7 @@
     }
    ],
    "first_seen": "2026-12-08T11:05+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -6894,7 +6954,7 @@
     }
    ],
    "first_seen": "2026-12-08T11:05+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -6924,7 +6984,7 @@
     }
    ],
    "first_seen": "2026-12-07T17:02+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -6953,7 +7013,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -6982,7 +7042,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -7011,7 +7071,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -7040,7 +7100,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -7069,7 +7129,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -7098,7 +7158,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -7127,7 +7187,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -7156,7 +7216,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -7185,7 +7245,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -7214,7 +7274,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -7254,7 +7314,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -7290,7 +7350,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -7316,7 +7376,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -7362,7 +7422,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -7396,7 +7456,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -7430,7 +7490,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -7456,7 +7516,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -7482,7 +7542,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -7508,7 +7568,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -7534,7 +7594,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -7560,7 +7620,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -7586,7 +7646,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
@@ -7612,7 +7672,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-25T10:41+00:00",
+   "last_seen": "2026-12-25T18:45+00:00",
    "active": true
   },
   {
