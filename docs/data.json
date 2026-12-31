@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-30T23:40+00:00",
+ "updated": "2026-12-31T06:32+00:00",
  "health": {
   "kamernet": {
    "status": "ok",
    "count": 13,
-   "avg": 13.8
+   "avg": 13.6
   },
   "marktplaats": {
    "status": "ok",
    "count": 30,
-   "avg": 27.6
+   "avg": 27.7
   },
   "wooniezie": {
    "status": "ok",
    "count": 14,
-   "avg": 7.9
+   "avg": 8.6
   },
   "housinganywhere": {
    "status": "ok",
@@ -29,15 +29,78 @@
   "househunting": {
    "status": "ok",
    "count": 4,
-   "avg": 1.0
+   "avg": 1.2
   },
   "email_alerts": {
    "status": "ok",
-   "count": 118,
-   "avg": 120.8
+   "count": 112,
+   "avg": 120.5
   }
  },
  "listings": [
+  {
+   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536120503-appartement-te-huur-eindhoven-60m2",
+   "id": "1536120503",
+   "title": "Appartement te huur Eindhoven 60m²",
+   "address": "Appartement te huur Eindhoven 60m²",
+   "price": 1495,
+   "price_text": "",
+   "size_m2": 60,
+   "rooms": 2,
+   "description": "Op zoek naar vastgoed of wil je vastgoed aanbieden? Horesa brengt woningzoekers, eigenaren, makelaars en vastgoedprofessionals samen. Ben je al een échte horesa member? Maak eenvoudig een account aan,",
+   "notes": "Marktplaats: never pay anything before a viewing.",
+   "source": "marktplaats",
+   "bedrooms": 1,
+   "type": "apartment",
+   "two_people": "likely",
+   "utilities_included": null,
+   "lister": {
+    "kind": "platform",
+    "name": "HoReSa.nl",
+    "why": "advertiser: HoReSa.nl"
+   },
+   "key": "tehuureindhoven60",
+   "links": [
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536120503-appartement-te-huur-eindhoven-60m2"
+    }
+   ],
+   "first_seen": "2026-12-31T06:32+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.funda.nl/detail/huur/eindhoven/huis-dr-berlagelaan-9-l/44626084/",
+   "id": "funda|dr berlagelaan 9 l|5622HA|1450",
+   "title": "Dr Berlagelaan 9 L",
+   "address": "Dr Berlagelaan 9 L, 5622 HA Eindhoven",
+   "price": 1450,
+   "price_text": "Dr Berlagelaan 9 L 5622 HA Eindhoven € 1.450 /maand",
+   "size_m2": null,
+   "rooms": null,
+   "furnished": null,
+   "notes": "From funda email alert (utilities usually excluded).",
+   "source": "funda",
+   "type": "unknown",
+   "two_people": null,
+   "utilities_included": null,
+   "lister": {
+    "kind": "agency",
+    "why": "via Funda (agents only)"
+   },
+   "via_email": true,
+   "key": "drberlagelaan9-l",
+   "links": [
+    {
+     "source": "funda",
+     "url": "https://www.funda.nl/detail/huur/eindhoven/huis-dr-berlagelaan-9-l/44626084/"
+    }
+   ],
+   "first_seen": "2026-12-31T06:32+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
+   "active": true
+  },
   {
    "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536120015-appartement-te-huur-eindhoven-74m2",
    "id": "1536120015",
@@ -67,7 +130,7 @@
     }
    ],
    "first_seen": "2026-12-30T23:40+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -99,7 +162,7 @@
     }
    ],
    "first_seen": "2026-12-30T23:40+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -131,7 +194,7 @@
     }
    ],
    "first_seen": "2026-12-30T23:40+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -167,7 +230,7 @@
     }
    ],
    "first_seen": "2026-12-30T23:40+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -199,7 +262,7 @@
     }
    ],
    "first_seen": "2026-12-30T23:40+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -235,7 +298,7 @@
     }
    ],
    "first_seen": "2026-12-30T23:40+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -267,7 +330,7 @@
     }
    ],
    "first_seen": "2026-12-30T23:40+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -296,7 +359,7 @@
     }
    ],
    "first_seen": "2026-12-30T23:40+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -328,7 +391,7 @@
     }
    ],
    "first_seen": "2026-12-30T23:40+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -360,7 +423,7 @@
     }
    ],
    "first_seen": "2026-12-30T23:40+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -392,7 +455,7 @@
     }
    ],
    "first_seen": "2026-12-30T23:40+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -425,14 +488,10 @@
     {
      "source": "marktplaats",
      "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536120352-appartement-te-huur-eindhoven-61m2"
-    },
-    {
-     "source": "marktplaats",
-     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536120481-appartement-te-huur-eindhoven-61m2"
     }
    ],
    "first_seen": "2026-12-30T23:40+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -464,7 +523,7 @@
     }
    ],
    "first_seen": "2026-12-30T23:40+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -496,7 +555,7 @@
     }
    ],
    "first_seen": "2026-12-30T23:40+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -528,7 +587,7 @@
     }
    ],
    "first_seen": "2026-12-30T23:40+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -564,7 +623,7 @@
     }
    ],
    "first_seen": "2026-12-30T23:40+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -600,7 +659,7 @@
     }
    ],
    "first_seen": "2026-12-30T23:40+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -632,7 +691,7 @@
     }
    ],
    "first_seen": "2026-12-30T23:40+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -661,7 +720,7 @@
     }
    ],
    "first_seen": "2026-12-30T17:04+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -693,7 +752,7 @@
     }
    ],
    "first_seen": "2026-12-30T17:04+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -725,7 +784,7 @@
     }
    ],
    "first_seen": "2026-12-30T17:04+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -757,7 +816,7 @@
     }
    ],
    "first_seen": "2026-12-30T17:04+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -789,7 +848,7 @@
     }
    ],
    "first_seen": "2026-12-30T17:04+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -816,7 +875,7 @@
     }
    ],
    "first_seen": "2026-12-30T17:04+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -843,7 +902,7 @@
     }
    ],
    "first_seen": "2026-12-30T17:04+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -870,7 +929,7 @@
     }
    ],
    "first_seen": "2026-12-30T17:04+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -968,7 +1027,7 @@
     }
    ],
    "first_seen": "2026-12-30T06:37+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -1000,7 +1059,7 @@
     }
    ],
    "first_seen": "2026-12-30T06:37+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -1032,7 +1091,7 @@
     }
    ],
    "first_seen": "2026-12-29T23:43+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -1064,7 +1123,7 @@
     }
    ],
    "first_seen": "2026-12-29T23:43+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -1096,7 +1155,7 @@
     }
    ],
    "first_seen": "2026-12-29T23:43+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -1128,7 +1187,7 @@
     }
    ],
    "first_seen": "2026-12-29T23:43+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -1155,7 +1214,7 @@
     }
    ],
    "first_seen": "2026-12-29T23:43+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -1316,7 +1375,7 @@
     }
    ],
    "first_seen": "2026-12-29T17:19+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -1348,7 +1407,7 @@
     }
    ],
    "first_seen": "2026-12-29T17:19+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -1380,7 +1439,7 @@
     }
    ],
    "first_seen": "2026-12-29T17:19+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -1412,7 +1471,7 @@
     }
    ],
    "first_seen": "2026-12-29T17:19+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -1444,7 +1503,7 @@
     }
    ],
    "first_seen": "2026-12-29T17:19+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -1476,7 +1535,7 @@
     }
    ],
    "first_seen": "2026-12-29T17:19+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -1541,7 +1600,7 @@
     }
    ],
    "first_seen": "2026-12-29T07:15+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -1606,7 +1665,7 @@
     }
    ],
    "first_seen": "2026-12-28T11:40+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -2355,7 +2414,7 @@
     }
    ],
    "first_seen": "2026-12-25T10:41+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -2386,7 +2445,7 @@
     }
    ],
    "first_seen": "2026-12-25T10:41+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -2417,7 +2476,7 @@
     }
    ],
    "first_seen": "2026-12-25T10:41+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -2581,7 +2640,7 @@
     }
    ],
    "first_seen": "2026-12-24T10:30+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -2805,7 +2864,7 @@
     }
    ],
    "first_seen": "2026-12-23T10:13+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -2836,7 +2895,7 @@
     }
    ],
    "first_seen": "2026-12-23T10:13+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -2899,7 +2958,7 @@
     }
    ],
    "first_seen": "2026-12-23T01:27+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -2928,7 +2987,7 @@
     }
    ],
    "first_seen": "2026-12-22T19:23+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -2954,7 +3013,7 @@
     }
    ],
    "first_seen": "2026-12-22T19:23+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -2980,7 +3039,7 @@
     }
    ],
    "first_seen": "2026-12-22T19:23+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -3235,7 +3294,7 @@
     }
    ],
    "first_seen": "2026-12-22T10:22+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -3267,7 +3326,7 @@
     }
    ],
    "first_seen": "2026-12-22T10:22+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -3299,7 +3358,7 @@
     }
    ],
    "first_seen": "2026-12-22T10:22+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -3331,7 +3390,7 @@
     }
    ],
    "first_seen": "2026-12-22T10:22+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -3363,7 +3422,7 @@
     }
    ],
    "first_seen": "2026-12-22T10:22+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -3394,7 +3453,7 @@
     }
    ],
    "first_seen": "2026-12-22T10:22+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -3425,7 +3484,7 @@
     }
    ],
    "first_seen": "2026-12-22T10:22+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -3456,7 +3515,7 @@
     }
    ],
    "first_seen": "2026-12-22T10:22+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -3487,7 +3546,7 @@
     }
    ],
    "first_seen": "2026-12-22T10:22+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -3518,7 +3577,7 @@
     }
    ],
    "first_seen": "2026-12-22T10:22+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -3544,7 +3603,7 @@
     }
    ],
    "first_seen": "2026-12-22T02:42+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -3736,7 +3795,7 @@
     }
    ],
    "first_seen": "2026-12-20T10:30+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -4054,7 +4113,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -4083,7 +4142,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -4119,7 +4178,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -4151,7 +4210,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -4183,7 +4242,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -4215,7 +4274,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -4247,7 +4306,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -4278,7 +4337,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -4314,7 +4373,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -4350,7 +4409,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -4382,7 +4441,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -4414,7 +4473,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -4446,7 +4505,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -4477,7 +4536,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -4513,7 +4572,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -4545,7 +4604,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -4577,7 +4636,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -4608,7 +4667,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -4644,7 +4703,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -4676,7 +4735,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -5295,7 +5354,7 @@
     }
    ],
    "first_seen": "2026-12-16T05:59+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -5327,7 +5386,7 @@
     }
    ],
    "first_seen": "2026-12-16T05:59+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -5359,7 +5418,7 @@
     }
    ],
    "first_seen": "2026-12-16T05:59+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -5555,7 +5614,7 @@
     }
    ],
    "first_seen": "2026-12-15T12:02+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -5586,7 +5645,7 @@
     }
    ],
    "first_seen": "2026-12-15T12:02+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -5618,7 +5677,7 @@
     }
    ],
    "first_seen": "2026-12-15T12:02+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -5740,7 +5799,7 @@
     }
    ],
    "first_seen": "2026-12-14T14:17+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -5772,7 +5831,7 @@
     }
    ],
    "first_seen": "2026-12-14T14:17+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -5874,7 +5933,7 @@
     }
    ],
    "first_seen": "2026-12-13T21:45+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -5910,7 +5969,7 @@
     }
    ],
    "first_seen": "2026-12-13T21:45+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -6006,7 +6065,7 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -6037,7 +6096,7 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -6068,7 +6127,7 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -6099,7 +6158,7 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -6130,7 +6189,7 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -6161,7 +6220,7 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -6193,7 +6252,7 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -6585,7 +6644,7 @@
     }
    ],
    "first_seen": "2026-12-11T23:38+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -6621,7 +6680,7 @@
     }
    ],
    "first_seen": "2026-12-11T23:38+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -6652,7 +6711,7 @@
     }
    ],
    "first_seen": "2026-12-11T23:38+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -6683,7 +6742,7 @@
     }
    ],
    "first_seen": "2026-12-11T23:38+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -6715,7 +6774,7 @@
     }
    ],
    "first_seen": "2026-12-11T23:38+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -6747,7 +6806,7 @@
     }
    ],
    "first_seen": "2026-12-11T23:38+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -6779,7 +6838,7 @@
     }
    ],
    "first_seen": "2026-12-11T23:38+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -6840,7 +6899,7 @@
     }
    ],
    "first_seen": "2026-12-11T05:55+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -6871,7 +6930,7 @@
     }
    ],
    "first_seen": "2026-12-11T05:55+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -6902,7 +6961,7 @@
     }
    ],
    "first_seen": "2026-12-11T05:55+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -6934,7 +6993,7 @@
     }
    ],
    "first_seen": "2026-12-11T05:55+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -6965,7 +7024,7 @@
     }
    ],
    "first_seen": "2026-12-11T05:55+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -6996,7 +7055,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -7027,7 +7086,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -7058,7 +7117,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -7089,7 +7148,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -7120,7 +7179,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -7151,7 +7210,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -7182,7 +7241,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -7213,7 +7272,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -7244,7 +7303,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -7276,7 +7335,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -7308,7 +7367,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -7345,6 +7404,69 @@
    }
   },
   {
+   "url": "https://www.pararius.nl/appartement-te-huur/eindhoven/4fdc45a4/hertogstraat",
+   "id": "pararius|hertogstraat|5611PB|1150",
+   "title": "Hertogstraat",
+   "address": "Hertogstraat, 5611PB Eindhoven (Oud-Stratum)",
+   "price": 1150,
+   "price_text": "Hertogstraat 5611PB Eindhoven (Oud-Stratum) €1,150 per month 22 m²  ·  2 rooms  ·  Furnished  ·  Construction year 1915",
+   "size_m2": 22,
+   "rooms": 2,
+   "furnished": "Furnished",
+   "notes": "From pararius email alert (utilities usually excluded).",
+   "source": "pararius",
+   "bedrooms": 1,
+   "type": "apartment",
+   "two_people": "likely",
+   "utilities_included": null,
+   "lister": {
+    "kind": "agency",
+    "why": "via Pararius (agents only)"
+   },
+   "via_email": true,
+   "key": "hertogstraat|5611pb|1150",
+   "links": [
+    {
+     "source": "pararius",
+     "url": "https://www.pararius.nl/appartement-te-huur/eindhoven/4fdc45a4/hertogstraat"
+    }
+   ],
+   "first_seen": "2026-12-09T21:10+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.huurwoningen.nl/huren/eindhoven/8bdfd3a1/wal/",
+   "id": "huurwoningen|wal|5611GG|1720",
+   "title": "Appartement Wal",
+   "address": "Wal, 5611GG Eindhoven (Centrum)",
+   "price": 1720,
+   "price_text": "Wal 5611GG Eindhoven (Centrum) € 1.720 per maand 56 m²  ·  2 kamers  ·  Gemeubileerd  ·  Appartement  ·  Bouwjaar 1985",
+   "size_m2": 56,
+   "rooms": 2,
+   "furnished": "Furnished",
+   "notes": "From huurwoningen email alert (utilities usually excluded).",
+   "source": "huurwoningen",
+   "bedrooms": 1,
+   "type": "apartment",
+   "two_people": "likely",
+   "utilities_included": null,
+   "lister": {
+    "kind": "unknown"
+   },
+   "via_email": true,
+   "key": "wal|5611gg|1720",
+   "links": [
+    {
+     "source": "huurwoningen",
+     "url": "https://www.huurwoningen.nl/huren/eindhoven/8bdfd3a1/wal/"
+    }
+   ],
+   "first_seen": "2026-12-09T21:10+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
+   "active": true
+  },
+  {
    "url": "https://www.huurwoningen.nl/huren/eindhoven/133ff244/dirk-boutslaan/",
    "id": "huurwoningen|dirk boutslaan|5613LH|1350",
    "title": "Appartement Dirk Boutslaan",
@@ -7373,7 +7495,8 @@
    ],
    "first_seen": "2026-12-09T21:10+00:00",
    "last_seen": "2026-12-30T23:40+00:00",
-   "active": true
+   "active": false,
+   "gone_since": "2026-12-31T06:32+00:00"
   },
   {
    "url": "https://www.huurwoningen.nl/huren/eindhoven/19f118bb/oude-spoorhof/",
@@ -7404,7 +7527,8 @@
    ],
    "first_seen": "2026-12-09T21:10+00:00",
    "last_seen": "2026-12-30T23:40+00:00",
-   "active": true
+   "active": false,
+   "gone_since": "2026-12-31T06:32+00:00"
   },
   {
    "url": "https://www.huurwoningen.nl/huren/eindhoven/0799d76f/dirk-boutslaan/",
@@ -7435,7 +7559,8 @@
    ],
    "first_seen": "2026-12-09T21:10+00:00",
    "last_seen": "2026-12-30T23:40+00:00",
-   "active": true
+   "active": false,
+   "gone_since": "2026-12-31T06:32+00:00"
   },
   {
    "url": "https://www.huurwoningen.nl/huren/eindhoven/15107804/oude-spoorhof/",
@@ -7466,39 +7591,8 @@
    ],
    "first_seen": "2026-12-09T21:10+00:00",
    "last_seen": "2026-12-30T23:40+00:00",
-   "active": true
-  },
-  {
-   "url": "https://www.pararius.nl/appartement-te-huur/eindhoven/4fdc45a4/hertogstraat",
-   "id": "pararius|hertogstraat|5611PB|1150",
-   "title": "Hertogstraat",
-   "address": "Hertogstraat, 5611PB Eindhoven (Oud-Stratum)",
-   "price": 1150,
-   "price_text": "Hertogstraat 5611PB Eindhoven (Oud-Stratum) €1,150 per month 22 m²  ·  2 rooms  ·  Furnished  ·  Construction year 1915",
-   "size_m2": 22,
-   "rooms": 2,
-   "furnished": "Furnished",
-   "notes": "From pararius email alert (utilities usually excluded).",
-   "source": "pararius",
-   "bedrooms": 1,
-   "type": "apartment",
-   "two_people": "likely",
-   "utilities_included": null,
-   "lister": {
-    "kind": "agency",
-    "why": "via Pararius (agents only)"
-   },
-   "via_email": true,
-   "key": "hertogstraat|5611pb|1150",
-   "links": [
-    {
-     "source": "pararius",
-     "url": "https://www.pararius.nl/appartement-te-huur/eindhoven/4fdc45a4/hertogstraat"
-    }
-   ],
-   "first_seen": "2026-12-09T21:10+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
-   "active": true
+   "active": false,
+   "gone_since": "2026-12-31T06:32+00:00"
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/eindhoven/89d91872/emmasingel",
@@ -7530,7 +7624,8 @@
    ],
    "first_seen": "2026-12-09T21:10+00:00",
    "last_seen": "2026-12-30T23:40+00:00",
-   "active": true
+   "active": false,
+   "gone_since": "2026-12-31T06:32+00:00"
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/eindhoven/a09b5a3a/vrijstraat",
@@ -7562,7 +7657,8 @@
    ],
    "first_seen": "2026-12-09T21:10+00:00",
    "last_seen": "2026-12-30T23:40+00:00",
-   "active": true
+   "active": false,
+   "gone_since": "2026-12-31T06:32+00:00"
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/eindhoven/c2f77d0e/pisanostraat",
@@ -7594,43 +7690,8 @@
    ],
    "first_seen": "2026-12-09T21:10+00:00",
    "last_seen": "2026-12-30T23:40+00:00",
-   "active": true
-  },
-  {
-   "url": "https://www.pararius.nl/appartement-te-huur/eindhoven/f7bc40ef/wal",
-   "id": "pararius|wal|5611GG|1720",
-   "title": "Wal",
-   "address": "Wal, 5611GG Eindhoven (Centrum)",
-   "price": 1720,
-   "price_text": "Wal 5611GG Eindhoven (Centrum) €1,720 per month 60 m²  ·  2 rooms  ·  Furnished  ·  Construction year 1989",
-   "size_m2": 60,
-   "rooms": 2,
-   "furnished": "Furnished",
-   "notes": "From pararius email alert (utilities usually excluded).",
-   "source": "pararius",
-   "bedrooms": 1,
-   "type": "apartment",
-   "two_people": "likely",
-   "utilities_included": null,
-   "lister": {
-    "kind": "agency",
-    "why": "via Pararius (agents only)"
-   },
-   "via_email": true,
-   "key": "wal|5611gg|1720",
-   "links": [
-    {
-     "source": "pararius",
-     "url": "https://www.pararius.nl/appartement-te-huur/eindhoven/f7bc40ef/wal"
-    },
-    {
-     "source": "huurwoningen",
-     "url": "https://www.huurwoningen.nl/huren/eindhoven/8bdfd3a1/wal/"
-    }
-   ],
-   "first_seen": "2026-12-09T21:10+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
-   "active": true
+   "active": false,
+   "gone_since": "2026-12-31T06:32+00:00"
   },
   {
    "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1534151300-appartement-te-huur-in-eindhoven-68-m2",
@@ -7726,7 +7787,7 @@
     }
    ],
    "first_seen": "2026-12-08T11:05+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -7919,7 +7980,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -7948,7 +8009,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -7977,7 +8038,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -8006,7 +8067,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -8035,7 +8096,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -8064,7 +8125,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -8093,7 +8154,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -8122,7 +8183,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -8148,7 +8209,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -8194,7 +8255,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -8228,7 +8289,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -8262,7 +8323,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -8288,7 +8349,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -8314,7 +8375,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -8340,7 +8401,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -8366,7 +8427,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -8392,7 +8453,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -8418,7 +8479,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
@@ -8444,7 +8505,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2026-12-31T06:32+00:00",
    "active": true
   },
   {
