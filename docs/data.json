@@ -1,43 +1,107 @@
 {
- "updated": "2027-01-01T17:30+00:00",
+ "updated": "2027-01-01T23:45+00:00",
  "health": {
   "kamernet": {
    "status": "dropped",
    "count": 6,
-   "avg": 12.8
+   "avg": 12.2
   },
   "marktplaats": {
    "status": "ok",
-   "count": 27,
-   "avg": 25.6
+   "count": 30,
+   "avg": 25.5
   },
   "wooniezie": {
-   "status": "ok",
-   "count": 6,
-   "avg": 10.7
+   "status": "dropped",
+   "count": 4,
+   "avg": 11.0
   },
   "housinganywhere": {
    "status": "ok",
    "count": 5,
-   "avg": 4.2
+   "avg": 4.3
   },
   "iamexpat": {
    "status": "ok",
    "count": 24,
-   "avg": 21.5
+   "avg": 21.7
   },
   "househunting": {
    "status": "ok",
    "count": 5,
-   "avg": 2.4
+   "avg": 2.7
   },
   "email_alerts": {
    "status": "ok",
    "count": 101,
-   "avg": 116.9
+   "avg": 115.4
   }
  },
  "listings": [
+  {
+   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536115639-appartement-te-huur-in-eindhoven-88-m2-3-kamers",
+   "id": "1536115639",
+   "title": "Appartement te huur in Eindhoven - 88 m² - 3 kamers",
+   "address": "Appartement te huur in Eindhoven - 88 m² - 3 kamers",
+   "price": 1340,
+   "price_text": "",
+   "size_m2": 88,
+   "rooms": 3,
+   "description": "Wilt u meer foto's bekijken of meer informatie ontvangen over deze woning? Op onze website vindt u uitgebreide woninginformatie, alle beschikbare foto's, huurprijs, huurvoorwaarden, beschikbaa",
+   "notes": "Ad for a PAID platform (e.g. Woning-plein, ~€25/month to reply). Search the street on Pararius/Funda or the agency's own site first, where replying is free.",
+   "source": "marktplaats",
+   "bedrooms": 2,
+   "type": "apartment",
+   "two_people": "likely",
+   "utilities_included": null,
+   "lister": {
+    "kind": "platform",
+    "name": "Huurhuisvinder",
+    "why": "mentions Woning-plein"
+   },
+   "key": "tehuurineindhoven88",
+   "links": [
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536115639-appartement-te-huur-in-eindhoven-88-m2-3-kamers"
+    }
+   ],
+   "first_seen": "2027-01-01T23:45+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536115629-appartement-te-huur-in-eindhoven-80-m2-2-kamers",
+   "id": "1536115629",
+   "title": "Appartement te huur in Eindhoven - 80 m² - 2 kamers",
+   "address": "Appartement te huur in Eindhoven - 80 m² - 2 kamers",
+   "price": 1170,
+   "price_text": "",
+   "size_m2": 80,
+   "rooms": 2,
+   "description": "Wilt u meer foto's bekijken of meer informatie ontvangen over deze woning? Op onze website vindt u uitgebreide woninginformatie, alle beschikbare foto's, huurprijs, huurvoorwaarden, beschikbaa",
+   "notes": "Ad for a PAID platform (e.g. Woning-plein, ~€25/month to reply). Search the street on Pararius/Funda or the agency's own site first, where replying is free.",
+   "source": "marktplaats",
+   "bedrooms": 1,
+   "type": "apartment",
+   "two_people": "likely",
+   "utilities_included": null,
+   "lister": {
+    "kind": "platform",
+    "name": "Huurhuisvinder",
+    "why": "mentions Woning-plein"
+   },
+   "key": "tehuurineindhoven80",
+   "links": [
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536115629-appartement-te-huur-in-eindhoven-80-m2-2-kamers"
+    }
+   ],
+   "first_seen": "2027-01-01T23:45+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
+   "active": true
+  },
   {
    "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536178445-woning-te-huur-eindhoven-144m2",
    "id": "1536178445",
@@ -68,7 +132,8 @@
    ],
    "first_seen": "2027-01-01T17:30+00:00",
    "last_seen": "2027-01-01T17:30+00:00",
-   "active": true
+   "active": false,
+   "gone_since": "2027-01-01T23:45+00:00"
   },
   {
    "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536214068-appartement-te-huur-eindhoven-40m2",
@@ -100,7 +165,8 @@
    ],
    "first_seen": "2027-01-01T17:30+00:00",
    "last_seen": "2027-01-01T17:30+00:00",
-   "active": true
+   "active": false,
+   "gone_since": "2027-01-01T23:45+00:00"
   },
   {
    "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/m2482989808-nieuw-woonruimte-te-huur-beukenlaan-eindhoven",
@@ -128,7 +194,7 @@
     }
    ],
    "first_seen": "2027-01-01T07:01+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -160,7 +226,7 @@
     }
    ],
    "first_seen": "2027-01-01T07:01+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -192,7 +258,135 @@
     }
    ],
    "first_seen": "2027-01-01T07:01+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536115635-appartement-te-huur-in-eindhoven-50-m2-2-kamers",
+   "id": "1536115635",
+   "title": "Appartement te huur in Eindhoven - 50 m² - 2 kamers",
+   "address": "Appartement te huur in Eindhoven - 50 m² - 2 kamers",
+   "price": 1250,
+   "price_text": "",
+   "size_m2": 50,
+   "rooms": 2,
+   "description": "Wilt u meer foto's bekijken of meer informatie ontvangen over deze woning? Op onze website vindt u uitgebreide woninginformatie, alle beschikbare foto's, huurprijs, huurvoorwaarden, beschikbaa",
+   "notes": "Ad for a PAID platform (e.g. Woning-plein, ~€25/month to reply). Search the street on Pararius/Funda or the agency's own site first, where replying is free.",
+   "source": "marktplaats",
+   "bedrooms": 1,
+   "type": "apartment",
+   "two_people": "likely",
+   "utilities_included": null,
+   "lister": {
+    "kind": "platform",
+    "name": "Huurhuisvinder",
+    "why": "mentions Woning-plein"
+   },
+   "key": "tehuurineindhoven50",
+   "links": [
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536115635-appartement-te-huur-in-eindhoven-50-m2-2-kamers"
+    }
+   ],
+   "first_seen": "2026-12-31T23:39+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536115647-appartement-te-huur-in-eindhoven-77-m2-2-kamers",
+   "id": "1536115647",
+   "title": "Appartement te huur in Eindhoven - 77 m² - 2 kamers",
+   "address": "Appartement te huur in Eindhoven - 77 m² - 2 kamers",
+   "price": 1595,
+   "price_text": "",
+   "size_m2": 77,
+   "rooms": 2,
+   "description": "Wilt u meer foto's bekijken of meer informatie ontvangen over deze woning? Op onze website vindt u uitgebreide woninginformatie, alle beschikbare foto's, huurprijs, huurvoorwaarden, beschikbaa",
+   "notes": "Ad for a PAID platform (e.g. Woning-plein, ~€25/month to reply). Search the street on Pararius/Funda or the agency's own site first, where replying is free.",
+   "source": "marktplaats",
+   "bedrooms": 1,
+   "type": "apartment",
+   "two_people": "likely",
+   "utilities_included": null,
+   "lister": {
+    "kind": "platform",
+    "name": "Huurhuisvinder",
+    "why": "mentions Woning-plein"
+   },
+   "key": "tehuurineindhoven77",
+   "links": [
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536115647-appartement-te-huur-in-eindhoven-77-m2-2-kamers"
+    }
+   ],
+   "first_seen": "2026-12-31T23:39+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536115632-appartement-te-huur-in-eindhoven-51-m2-2-kamers",
+   "id": "1536115632",
+   "title": "Appartement te huur in Eindhoven - 51 m² - 2 kamers",
+   "address": "Appartement te huur in Eindhoven - 51 m² - 2 kamers",
+   "price": 1136,
+   "price_text": "",
+   "size_m2": 51,
+   "rooms": 2,
+   "description": "Wilt u meer foto's bekijken of meer informatie ontvangen over deze woning? Op onze website vindt u uitgebreide woninginformatie, alle beschikbare foto's, huurprijs, huurvoorwaarden, beschikbaa",
+   "notes": "Ad for a PAID platform (e.g. Woning-plein, ~€25/month to reply). Search the street on Pararius/Funda or the agency's own site first, where replying is free.",
+   "source": "marktplaats",
+   "bedrooms": 1,
+   "type": "apartment",
+   "two_people": "likely",
+   "utilities_included": null,
+   "lister": {
+    "kind": "platform",
+    "name": "Huurhuisvinder",
+    "why": "mentions Woning-plein"
+   },
+   "key": "tehuurineindhoven51",
+   "links": [
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536115632-appartement-te-huur-in-eindhoven-51-m2-2-kamers"
+    }
+   ],
+   "first_seen": "2026-12-31T23:39+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536115648-appartement-te-huur-in-eindhoven-72-m2-2-kamers",
+   "id": "1536115648",
+   "title": "Appartement te huur in Eindhoven - 72 m² - 2 kamers",
+   "address": "Appartement te huur in Eindhoven - 72 m² - 2 kamers",
+   "price": 1895,
+   "price_text": "",
+   "size_m2": 72,
+   "rooms": 2,
+   "description": "Wilt u meer foto's bekijken of meer informatie ontvangen over deze woning? Op onze website vindt u uitgebreide woninginformatie, alle beschikbare foto's, huurprijs, huurvoorwaarden, beschikbaa",
+   "notes": "Ad for a PAID platform (e.g. Woning-plein, ~€25/month to reply). Search the street on Pararius/Funda or the agency's own site first, where replying is free.",
+   "source": "marktplaats",
+   "bedrooms": 1,
+   "type": "apartment",
+   "two_people": "likely",
+   "utilities_included": null,
+   "lister": {
+    "kind": "platform",
+    "name": "Huurhuisvinder",
+    "why": "mentions Woning-plein"
+   },
+   "key": "tehuurineindhoven72",
+   "links": [
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536115648-appartement-te-huur-in-eindhoven-72-m2-2-kamers"
+    }
+   ],
+   "first_seen": "2026-12-31T23:39+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -218,7 +412,7 @@
     }
    ],
    "first_seen": "2026-12-31T23:39+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -288,138 +482,6 @@
    "gone_since": "2027-01-01T07:01+00:00"
   },
   {
-   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536115632-appartement-te-huur-in-eindhoven-51-m2-2-kamers",
-   "id": "1536115632",
-   "title": "Appartement te huur in Eindhoven - 51 m² - 2 kamers",
-   "address": "Appartement te huur in Eindhoven - 51 m² - 2 kamers",
-   "price": 1136,
-   "price_text": "",
-   "size_m2": 51,
-   "rooms": 2,
-   "description": "Wilt u meer foto's bekijken of meer informatie ontvangen over deze woning? Op onze website vindt u uitgebreide woninginformatie, alle beschikbare foto's, huurprijs, huurvoorwaarden, beschikbaa",
-   "notes": "Ad for a PAID platform (e.g. Woning-plein, ~€25/month to reply). Search the street on Pararius/Funda or the agency's own site first, where replying is free.",
-   "source": "marktplaats",
-   "bedrooms": 1,
-   "type": "apartment",
-   "two_people": "likely",
-   "utilities_included": null,
-   "lister": {
-    "kind": "platform",
-    "name": "Huurhuisvinder",
-    "why": "mentions Woning-plein"
-   },
-   "key": "tehuurineindhoven51",
-   "links": [
-    {
-     "source": "marktplaats",
-     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536115632-appartement-te-huur-in-eindhoven-51-m2-2-kamers"
-    }
-   ],
-   "first_seen": "2026-12-31T23:39+00:00",
-   "last_seen": "2026-12-31T23:39+00:00",
-   "active": false,
-   "gone_since": "2027-01-01T07:01+00:00"
-  },
-  {
-   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536115647-appartement-te-huur-in-eindhoven-77-m2-2-kamers",
-   "id": "1536115647",
-   "title": "Appartement te huur in Eindhoven - 77 m² - 2 kamers",
-   "address": "Appartement te huur in Eindhoven - 77 m² - 2 kamers",
-   "price": 1595,
-   "price_text": "",
-   "size_m2": 77,
-   "rooms": 2,
-   "description": "Wilt u meer foto's bekijken of meer informatie ontvangen over deze woning? Op onze website vindt u uitgebreide woninginformatie, alle beschikbare foto's, huurprijs, huurvoorwaarden, beschikbaa",
-   "notes": "Ad for a PAID platform (e.g. Woning-plein, ~€25/month to reply). Search the street on Pararius/Funda or the agency's own site first, where replying is free.",
-   "source": "marktplaats",
-   "bedrooms": 1,
-   "type": "apartment",
-   "two_people": "likely",
-   "utilities_included": null,
-   "lister": {
-    "kind": "platform",
-    "name": "Huurhuisvinder",
-    "why": "mentions Woning-plein"
-   },
-   "key": "tehuurineindhoven77",
-   "links": [
-    {
-     "source": "marktplaats",
-     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536115647-appartement-te-huur-in-eindhoven-77-m2-2-kamers"
-    }
-   ],
-   "first_seen": "2026-12-31T23:39+00:00",
-   "last_seen": "2026-12-31T23:39+00:00",
-   "active": false,
-   "gone_since": "2027-01-01T07:01+00:00"
-  },
-  {
-   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536115635-appartement-te-huur-in-eindhoven-50-m2-2-kamers",
-   "id": "1536115635",
-   "title": "Appartement te huur in Eindhoven - 50 m² - 2 kamers",
-   "address": "Appartement te huur in Eindhoven - 50 m² - 2 kamers",
-   "price": 1250,
-   "price_text": "",
-   "size_m2": 50,
-   "rooms": 2,
-   "description": "Wilt u meer foto's bekijken of meer informatie ontvangen over deze woning? Op onze website vindt u uitgebreide woninginformatie, alle beschikbare foto's, huurprijs, huurvoorwaarden, beschikbaa",
-   "notes": "Ad for a PAID platform (e.g. Woning-plein, ~€25/month to reply). Search the street on Pararius/Funda or the agency's own site first, where replying is free.",
-   "source": "marktplaats",
-   "bedrooms": 1,
-   "type": "apartment",
-   "two_people": "likely",
-   "utilities_included": null,
-   "lister": {
-    "kind": "platform",
-    "name": "Huurhuisvinder",
-    "why": "mentions Woning-plein"
-   },
-   "key": "tehuurineindhoven50",
-   "links": [
-    {
-     "source": "marktplaats",
-     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536115635-appartement-te-huur-in-eindhoven-50-m2-2-kamers"
-    }
-   ],
-   "first_seen": "2026-12-31T23:39+00:00",
-   "last_seen": "2026-12-31T23:39+00:00",
-   "active": false,
-   "gone_since": "2027-01-01T07:01+00:00"
-  },
-  {
-   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536115648-appartement-te-huur-in-eindhoven-72-m2-2-kamers",
-   "id": "1536115648",
-   "title": "Appartement te huur in Eindhoven - 72 m² - 2 kamers",
-   "address": "Appartement te huur in Eindhoven - 72 m² - 2 kamers",
-   "price": 1895,
-   "price_text": "",
-   "size_m2": 72,
-   "rooms": 2,
-   "description": "Wilt u meer foto's bekijken of meer informatie ontvangen over deze woning? Op onze website vindt u uitgebreide woninginformatie, alle beschikbare foto's, huurprijs, huurvoorwaarden, beschikbaa",
-   "notes": "Ad for a PAID platform (e.g. Woning-plein, ~€25/month to reply). Search the street on Pararius/Funda or the agency's own site first, where replying is free.",
-   "source": "marktplaats",
-   "bedrooms": 1,
-   "type": "apartment",
-   "two_people": "likely",
-   "utilities_included": null,
-   "lister": {
-    "kind": "platform",
-    "name": "Huurhuisvinder",
-    "why": "mentions Woning-plein"
-   },
-   "key": "tehuurineindhoven72",
-   "links": [
-    {
-     "source": "marktplaats",
-     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536115648-appartement-te-huur-in-eindhoven-72-m2-2-kamers"
-    }
-   ],
-   "first_seen": "2026-12-31T23:39+00:00",
-   "last_seen": "2026-12-31T23:39+00:00",
-   "active": false,
-   "gone_since": "2027-01-01T07:01+00:00"
-  },
-  {
    "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536115634-appartement-te-huur-in-eindhoven-63-m2-1-kamer",
    "id": "1536115634",
    "title": "Appartement te huur in Eindhoven - 63 m² - 1 kamer",
@@ -433,7 +495,7 @@
    "source": "marktplaats",
    "bedrooms": 0,
    "type": "apartment",
-   "two_people": null,
+   "two_people": "likely",
    "utilities_included": null,
    "lister": {
     "kind": "private",
@@ -449,10 +511,46 @@
     {
      "source": "marktplaats",
      "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536118863-appartement-te-huur-in-eindhoven-63-m2-1-kamer"
+    },
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536134922-appartement-te-huur-in-eindhoven-63-m2"
     }
    ],
    "first_seen": "2026-12-31T17:16+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536177763-woonhuis-te-huur-in-eindhoven-112-m2-5-kamers",
+   "id": "1536177763",
+   "title": "Woonhuis te huur in Eindhoven - 112 m² - 5 kamers",
+   "address": "Woonhuis te huur in Eindhoven - 112 m² - 5 kamers",
+   "price": 1325,
+   "price_text": "",
+   "size_m2": 112,
+   "rooms": 5,
+   "description": "Wilt u meer foto's bekijken of meer informatie ontvangen over deze woning? Op onze website vindt u uitgebreide woninginformatie, alle beschikbare foto's, huurprijs, huurvoorwaarden, beschikbaa",
+   "notes": "Ad for a PAID platform (e.g. Woning-plein, ~€25/month to reply). Search the street on Pararius/Funda or the agency's own site first, where replying is free.",
+   "source": "marktplaats",
+   "bedrooms": 4,
+   "type": "house",
+   "two_people": "likely",
+   "utilities_included": null,
+   "lister": {
+    "kind": "platform",
+    "name": "Huurhuisvinder",
+    "why": "mentions Woning-plein"
+   },
+   "key": "woonhuistehuurineindhoven112",
+   "links": [
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536177763-woonhuis-te-huur-in-eindhoven-112-m2-5-kamers"
+    }
+   ],
+   "first_seen": "2026-12-31T17:16+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -484,7 +582,7 @@
     }
    ],
    "first_seen": "2026-12-31T17:16+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -510,7 +608,7 @@
     }
    ],
    "first_seen": "2026-12-31T17:16+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -544,7 +642,7 @@
     }
    ],
    "first_seen": "2026-12-31T17:16+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -571,41 +669,8 @@
     }
    ],
    "first_seen": "2026-12-31T17:16+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
-  },
-  {
-   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536177763-woonhuis-te-huur-in-eindhoven-112-m2-5-kamers",
-   "id": "1536177763",
-   "title": "Woonhuis te huur in Eindhoven - 112 m² - 5 kamers",
-   "address": "Woonhuis te huur in Eindhoven - 112 m² - 5 kamers",
-   "price": 1325,
-   "price_text": "",
-   "size_m2": 112,
-   "rooms": 5,
-   "description": "Wilt u meer foto's bekijken of meer informatie ontvangen over deze woning? Op onze website vindt u uitgebreide woninginformatie, alle beschikbare foto's, huurprijs, huurvoorwaarden, beschikbaa",
-   "notes": "Ad for a PAID platform (e.g. Woning-plein, ~€25/month to reply). Search the street on Pararius/Funda or the agency's own site first, where replying is free.",
-   "source": "marktplaats",
-   "bedrooms": 4,
-   "type": "house",
-   "two_people": "likely",
-   "utilities_included": null,
-   "lister": {
-    "kind": "platform",
-    "name": "Huurhuisvinder",
-    "why": "mentions Woning-plein"
-   },
-   "key": "woonhuistehuurineindhoven112",
-   "links": [
-    {
-     "source": "marktplaats",
-     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536177763-woonhuis-te-huur-in-eindhoven-112-m2-5-kamers"
-    }
-   ],
-   "first_seen": "2026-12-31T17:16+00:00",
-   "last_seen": "2026-12-31T23:39+00:00",
-   "active": false,
-   "gone_since": "2027-01-01T07:01+00:00"
   },
   {
    "url": "https://www.funda.nl/detail/huur/eindhoven/huis-dr-berlagelaan-9-l/44626084/",
@@ -635,7 +700,7 @@
     }
    ],
    "first_seen": "2026-12-31T06:32+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -672,6 +737,35 @@
    "gone_since": "2026-12-31T17:16+00:00"
   },
   {
+   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/m2482604927-nieuw-woonruimte-te-huur-aert-van-der-neerstraat-eindhoven",
+   "id": "https://www.marktplaats.nl/v/huizen",
+   "title": "NIEUW! Woonruimte te huur Aert van der Neerstraat, Eindhoven",
+   "address": "NIEUW! Woonruimte te huur Aert van der Neerstraat, Eindhoven",
+   "price": 611,
+   "price_text": "",
+   "size_m2": null,
+   "rooms": null,
+   "description": "Meer foto's en bezichtiging aanvragen via de link onderaan deze advertentie! Recent gerenoveerde kamers te huur – aert van der neerstraat , eindhovenben jij op zoek naar een fijne kamer in ein",
+   "notes": "Marktplaats: never pay anything before a viewing.",
+   "source": "marktplaats",
+   "type": "unknown",
+   "two_people": null,
+   "utilities_included": null,
+   "lister": {
+    "kind": "unknown"
+   },
+   "key": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/m2482604927-nieuw-woonruimte-te-huur-aert-van-der-neerstraat-eindhoven",
+   "links": [
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/m2482604927-nieuw-woonruimte-te-huur-aert-van-der-neerstraat-eindhoven"
+    }
+   ],
+   "first_seen": "2026-12-30T23:40+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
+   "active": true
+  },
+  {
    "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536120285-appartement-te-huur-eindhoven-39m2",
    "id": "1536120285",
    "title": "Appartement te huur Eindhoven 39m²",
@@ -701,7 +795,8 @@
    ],
    "first_seen": "2026-12-30T23:40+00:00",
    "last_seen": "2027-01-01T17:30+00:00",
-   "active": true
+   "active": false,
+   "gone_since": "2027-01-01T23:45+00:00"
   },
   {
    "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536120141-appartement-te-huur-eindhoven-36m2",
@@ -737,7 +832,8 @@
    ],
    "first_seen": "2026-12-30T23:40+00:00",
    "last_seen": "2027-01-01T17:30+00:00",
-   "active": true
+   "active": false,
+   "gone_since": "2027-01-01T23:45+00:00"
   },
   {
    "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536214067-appartement-te-huur-eindhoven-46m2",
@@ -769,7 +865,8 @@
    ],
    "first_seen": "2026-12-30T23:40+00:00",
    "last_seen": "2027-01-01T17:30+00:00",
-   "active": true
+   "active": false,
+   "gone_since": "2027-01-01T23:45+00:00"
   },
   {
    "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536120563-appartement-te-huur-eindhoven-83m2",
@@ -801,7 +898,8 @@
    ],
    "first_seen": "2026-12-30T23:40+00:00",
    "last_seen": "2027-01-01T17:30+00:00",
-   "active": true
+   "active": false,
+   "gone_since": "2027-01-01T23:45+00:00"
   },
   {
    "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536120352-appartement-te-huur-eindhoven-61m2",
@@ -833,7 +931,8 @@
    ],
    "first_seen": "2026-12-30T23:40+00:00",
    "last_seen": "2027-01-01T17:30+00:00",
-   "active": true
+   "active": false,
+   "gone_since": "2027-01-01T23:45+00:00"
   },
   {
    "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536119967-appartement-te-huur-eindhoven-80m2",
@@ -865,7 +964,8 @@
    ],
    "first_seen": "2026-12-30T23:40+00:00",
    "last_seen": "2027-01-01T17:30+00:00",
-   "active": true
+   "active": false,
+   "gone_since": "2027-01-01T23:45+00:00"
   },
   {
    "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536120040-appartement-te-huur-eindhoven-51m2",
@@ -897,7 +997,8 @@
    ],
    "first_seen": "2026-12-30T23:40+00:00",
    "last_seen": "2027-01-01T17:30+00:00",
-   "active": true
+   "active": false,
+   "gone_since": "2027-01-01T23:45+00:00"
   },
   {
    "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536120140-appartement-te-huur-eindhoven-44m2",
@@ -933,36 +1034,8 @@
    ],
    "first_seen": "2026-12-30T23:40+00:00",
    "last_seen": "2027-01-01T17:30+00:00",
-   "active": true
-  },
-  {
-   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/m2482604927-nieuw-woonruimte-te-huur-aert-van-der-neerstraat-eindhoven",
-   "id": "https://www.marktplaats.nl/v/huizen",
-   "title": "NIEUW! Woonruimte te huur Aert van der Neerstraat, Eindhoven",
-   "address": "NIEUW! Woonruimte te huur Aert van der Neerstraat, Eindhoven",
-   "price": 611,
-   "price_text": "",
-   "size_m2": null,
-   "rooms": null,
-   "description": "Meer foto's en bezichtiging aanvragen via de link onderaan deze advertentie! Recent gerenoveerde kamers te huur – aert van der neerstraat , eindhovenben jij op zoek naar een fijne kamer in ein",
-   "notes": "Marktplaats: never pay anything before a viewing.",
-   "source": "marktplaats",
-   "type": "unknown",
-   "two_people": null,
-   "utilities_included": null,
-   "lister": {
-    "kind": "unknown"
-   },
-   "key": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/m2482604927-nieuw-woonruimte-te-huur-aert-van-der-neerstraat-eindhoven",
-   "links": [
-    {
-     "source": "marktplaats",
-     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/m2482604927-nieuw-woonruimte-te-huur-aert-van-der-neerstraat-eindhoven"
-    }
-   ],
-   "first_seen": "2026-12-30T23:40+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
-   "active": true
+   "active": false,
+   "gone_since": "2027-01-01T23:45+00:00"
   },
   {
    "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536120362-appartement-te-huur-eindhoven-38m2",
@@ -994,7 +1067,8 @@
    ],
    "first_seen": "2026-12-30T23:40+00:00",
    "last_seen": "2027-01-01T17:30+00:00",
-   "active": true
+   "active": false,
+   "gone_since": "2027-01-01T23:45+00:00"
   },
   {
    "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536120015-appartement-te-huur-eindhoven-74m2",
@@ -1265,6 +1339,38 @@
    "gone_since": "2026-12-31T17:16+00:00"
   },
   {
+   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536115628-appartement-te-huur-in-eindhoven-74-m2-3-kamers",
+   "id": "1536115628",
+   "title": "Appartement te huur in Eindhoven - 74 m² - 3 kamers",
+   "address": "Appartement te huur in Eindhoven - 74 m² - 3 kamers",
+   "price": 1228,
+   "price_text": "",
+   "size_m2": 74,
+   "rooms": 3,
+   "description": "Wilt u meer foto's bekijken of meer informatie ontvangen over deze woning? Op onze website vindt u uitgebreide woninginformatie, alle beschikbare foto's, huurprijs, huurvoorwaarden, beschikbaa",
+   "notes": "Ad for a PAID platform (e.g. Woning-plein, ~€25/month to reply). Search the street on Pararius/Funda or the agency's own site first, where replying is free.",
+   "source": "marktplaats",
+   "bedrooms": 2,
+   "type": "apartment",
+   "two_people": "likely",
+   "utilities_included": null,
+   "lister": {
+    "kind": "platform",
+    "name": "Huurhuisvinder",
+    "why": "mentions Woning-plein"
+   },
+   "key": "tehuurineindhoven74",
+   "links": [
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536115628-appartement-te-huur-in-eindhoven-74-m2-3-kamers"
+    }
+   ],
+   "first_seen": "2026-12-30T17:04+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
+   "active": true
+  },
+  {
    "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/m2482563637-nieuw-woonruimte-te-huur-leenderweg-eindhoven",
    "id": "https://www.marktplaats.nl/v/huizen",
    "title": "NIEUW! Woonruimte te huur Leenderweg, Eindhoven",
@@ -1290,7 +1396,152 @@
     }
    ],
    "first_seen": "2026-12-30T17:04+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.wooniezie.nl/aanbod/nu-te-huur/te-huur/details/157810-kloosterdreef-25001-eindhoven",
+   "id": "157810",
+   "title": "Kloosterdreef 25001",
+   "address": "Kloosterdreef 25001, 5623 DS Eindhoven",
+   "price": 957,
+   "price_text": "total rent €957.96 (net €713.02), excl. utilities",
+   "utilities_included": false,
+   "size_m2": 71,
+   "bedrooms": 2,
+   "dwelling_type": "Appartement met lift",
+   "available": "Datum in overleg",
+   "description": "",
+   "notes": "Wooniezie social/regulated housing, allocated by registration time. Closes 2027-01-03 23:55. Registration required. Label: voorrang 'van Groot naar Beter'.",
+   "source": "wooniezie",
+   "type": "apartment",
+   "two_people": "likely",
+   "lister": {
+    "kind": "social",
+    "why": "housing corporation (Wooniezie)"
+   },
+   "key": "kloosterdreef25001",
+   "links": [
+    {
+     "source": "wooniezie",
+     "url": "https://www.wooniezie.nl/aanbod/nu-te-huur/te-huur/details/157810-kloosterdreef-25001-eindhoven"
+    }
+   ],
+   "first_seen": "2026-12-30T17:04+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.wooniezie.nl/aanbod/nu-te-huur/te-huur/details/157878-gasthuisstraat-35-eindhoven",
+   "id": "157878",
+   "title": "Gasthuisstraat 35",
+   "address": "Gasthuisstraat 35, 5614 AR Eindhoven",
+   "price": 1201,
+   "price_text": "total rent €1201.06 (net €713.02), excl. utilities",
+   "utilities_included": false,
+   "size_m2": 57,
+   "bedrooms": 1,
+   "dwelling_type": "Appartement met lift",
+   "available": "2027-02-09",
+   "description": "",
+   "notes": "Wooniezie social/regulated housing, allocated by registration time. Closes 2027-01-03 23:55. Registration required. Label: voorrang 'van Groot naar Beter'.",
+   "source": "wooniezie",
+   "type": "apartment",
+   "two_people": "likely",
+   "lister": {
+    "kind": "social",
+    "why": "housing corporation (Wooniezie)"
+   },
+   "key": "gasthuisstraat35",
+   "links": [
+    {
+     "source": "wooniezie",
+     "url": "https://www.wooniezie.nl/aanbod/nu-te-huur/te-huur/details/157878-gasthuisstraat-35-eindhoven"
+    }
+   ],
+   "first_seen": "2026-12-30T17:04+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
+   "active": true
+  },
+  {
+   "url": "https://househunting.nl/woningaanbod/3debe881-2996-4707-b230-83fff7324d4b-tinelstraat-eindhoven/",
+   "id": "https://househunting.nl/woningaanbod/3debe881-2996-4707-b230-83fff7324d4b-tinelstraat-eindhoven/",
+   "title": "3debe881 2996 4707 b230 83fff7324d4b tinelstraat eindhoven",
+   "address": "3debe881 2996 4707 b230 83fff7324d4b tinelstraat eindhoven",
+   "price": 2150,
+   "price_text": "Tinelstraat Eindhoven €2150,- /mnd MEER INFO HouseHunting Eindhoven Eindhoven",
+   "size_m2": null,
+   "source": "househunting",
+   "type": "unknown",
+   "two_people": null,
+   "utilities_included": null,
+   "lister": {
+    "kind": "agency",
+    "why": "HouseHunting"
+   },
+   "key": "https://househunting.nl/woningaanbod/3debe881-2996-4707-b230-83fff7324d4b-tinelstraat-eindhoven/",
+   "links": [
+    {
+     "source": "househunting",
+     "url": "https://househunting.nl/woningaanbod/3debe881-2996-4707-b230-83fff7324d4b-tinelstraat-eindhoven/"
+    }
+   ],
+   "first_seen": "2026-12-30T17:04+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
+   "active": true
+  },
+  {
+   "url": "https://househunting.nl/woningaanbod/1c8a1c6d-3c0a-43f7-a235-5da36ebba793-jean-racinelaan-eindhoven/",
+   "id": "https://househunting.nl/woningaanbod/1c8a1c6d-3c0a-43f7-a235-5da36ebba793-jean-racinelaan-eindhoven/",
+   "title": "1c8a1c6d 3c0a 43f7 a235 5da36ebba793 jean racinelaan eindhoven",
+   "address": "1c8a1c6d 3c0a 43f7 a235 5da36ebba793 jean racinelaan eindhoven",
+   "price": 2795,
+   "price_text": "Jean Racinelaan Eindhoven €2795,- /mnd MEER INFO HouseHunting Eindhoven Eindhoven",
+   "size_m2": null,
+   "source": "househunting",
+   "type": "unknown",
+   "two_people": null,
+   "utilities_included": null,
+   "lister": {
+    "kind": "agency",
+    "why": "HouseHunting"
+   },
+   "key": "https://househunting.nl/woningaanbod/1c8a1c6d-3c0a-43f7-a235-5da36ebba793-jean-racinelaan-eindhoven/",
+   "links": [
+    {
+     "source": "househunting",
+     "url": "https://househunting.nl/woningaanbod/1c8a1c6d-3c0a-43f7-a235-5da36ebba793-jean-racinelaan-eindhoven/"
+    }
+   ],
+   "first_seen": "2026-12-30T17:04+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
+   "active": true
+  },
+  {
+   "url": "https://househunting.nl/woningaanbod/b7948c42-92ca-4173-ae49-4e64f012f9fb-jan-heynslaan-eindhoven/",
+   "id": "https://househunting.nl/woningaanbod/b7948c42-92ca-4173-ae49-4e64f012f9fb-jan-heynslaan-eindhoven/",
+   "title": "b7948c42 92ca 4173 ae49 4e64f012f9fb jan heynslaan eindhoven",
+   "address": "b7948c42 92ca 4173 ae49 4e64f012f9fb jan heynslaan eindhoven",
+   "price": 1995,
+   "price_text": "Jan Heynslaan Eindhoven €1995,- /mnd MEER INFO HouseHunting Eindhoven Eindhoven",
+   "size_m2": null,
+   "source": "househunting",
+   "type": "unknown",
+   "two_people": null,
+   "utilities_included": null,
+   "lister": {
+    "kind": "agency",
+    "why": "HouseHunting"
+   },
+   "key": "https://househunting.nl/woningaanbod/b7948c42-92ca-4173-ae49-4e64f012f9fb-jan-heynslaan-eindhoven/",
+   "links": [
+    {
+     "source": "househunting",
+     "url": "https://househunting.nl/woningaanbod/b7948c42-92ca-4173-ae49-4e64f012f9fb-jan-heynslaan-eindhoven/"
+    }
+   ],
+   "first_seen": "2026-12-30T17:04+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -1323,7 +1574,8 @@
    ],
    "first_seen": "2026-12-30T17:04+00:00",
    "last_seen": "2027-01-01T17:30+00:00",
-   "active": true
+   "active": false,
+   "gone_since": "2027-01-01T23:45+00:00"
   },
   {
    "url": "https://www.wooniezie.nl/aanbod/nu-te-huur/te-huur/details/157859-tongelresestraat-29-a-eindhoven",
@@ -1355,152 +1607,8 @@
    ],
    "first_seen": "2026-12-30T17:04+00:00",
    "last_seen": "2027-01-01T17:30+00:00",
-   "active": true
-  },
-  {
-   "url": "https://www.wooniezie.nl/aanbod/nu-te-huur/te-huur/details/157810-kloosterdreef-25001-eindhoven",
-   "id": "157810",
-   "title": "Kloosterdreef 25001",
-   "address": "Kloosterdreef 25001, 5623 DS Eindhoven",
-   "price": 957,
-   "price_text": "total rent €957.96 (net €713.02), excl. utilities",
-   "utilities_included": false,
-   "size_m2": 71,
-   "bedrooms": 2,
-   "dwelling_type": "Appartement met lift",
-   "available": "Datum in overleg",
-   "description": "",
-   "notes": "Wooniezie social/regulated housing, allocated by registration time. Closes 2027-01-03 23:55. Registration required. Label: voorrang 'van Groot naar Beter'.",
-   "source": "wooniezie",
-   "type": "apartment",
-   "two_people": "likely",
-   "lister": {
-    "kind": "social",
-    "why": "housing corporation (Wooniezie)"
-   },
-   "key": "kloosterdreef25001",
-   "links": [
-    {
-     "source": "wooniezie",
-     "url": "https://www.wooniezie.nl/aanbod/nu-te-huur/te-huur/details/157810-kloosterdreef-25001-eindhoven"
-    }
-   ],
-   "first_seen": "2026-12-30T17:04+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
-   "active": true
-  },
-  {
-   "url": "https://www.wooniezie.nl/aanbod/nu-te-huur/te-huur/details/157878-gasthuisstraat-35-eindhoven",
-   "id": "157878",
-   "title": "Gasthuisstraat 35",
-   "address": "Gasthuisstraat 35, 5614 AR Eindhoven",
-   "price": 1201,
-   "price_text": "total rent €1201.06 (net €713.02), excl. utilities",
-   "utilities_included": false,
-   "size_m2": 57,
-   "bedrooms": 1,
-   "dwelling_type": "Appartement met lift",
-   "available": "2027-02-09",
-   "description": "",
-   "notes": "Wooniezie social/regulated housing, allocated by registration time. Closes 2027-01-03 23:55. Registration required. Label: voorrang 'van Groot naar Beter'.",
-   "source": "wooniezie",
-   "type": "apartment",
-   "two_people": "likely",
-   "lister": {
-    "kind": "social",
-    "why": "housing corporation (Wooniezie)"
-   },
-   "key": "gasthuisstraat35",
-   "links": [
-    {
-     "source": "wooniezie",
-     "url": "https://www.wooniezie.nl/aanbod/nu-te-huur/te-huur/details/157878-gasthuisstraat-35-eindhoven"
-    }
-   ],
-   "first_seen": "2026-12-30T17:04+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
-   "active": true
-  },
-  {
-   "url": "https://househunting.nl/woningaanbod/3debe881-2996-4707-b230-83fff7324d4b-tinelstraat-eindhoven/",
-   "id": "https://househunting.nl/woningaanbod/3debe881-2996-4707-b230-83fff7324d4b-tinelstraat-eindhoven/",
-   "title": "3debe881 2996 4707 b230 83fff7324d4b tinelstraat eindhoven",
-   "address": "3debe881 2996 4707 b230 83fff7324d4b tinelstraat eindhoven",
-   "price": 2150,
-   "price_text": "Tinelstraat Eindhoven €2150,- /mnd MEER INFO HouseHunting Eindhoven Eindhoven",
-   "size_m2": null,
-   "source": "househunting",
-   "type": "unknown",
-   "two_people": null,
-   "utilities_included": null,
-   "lister": {
-    "kind": "agency",
-    "why": "HouseHunting"
-   },
-   "key": "https://househunting.nl/woningaanbod/3debe881-2996-4707-b230-83fff7324d4b-tinelstraat-eindhoven/",
-   "links": [
-    {
-     "source": "househunting",
-     "url": "https://househunting.nl/woningaanbod/3debe881-2996-4707-b230-83fff7324d4b-tinelstraat-eindhoven/"
-    }
-   ],
-   "first_seen": "2026-12-30T17:04+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
-   "active": true
-  },
-  {
-   "url": "https://househunting.nl/woningaanbod/1c8a1c6d-3c0a-43f7-a235-5da36ebba793-jean-racinelaan-eindhoven/",
-   "id": "https://househunting.nl/woningaanbod/1c8a1c6d-3c0a-43f7-a235-5da36ebba793-jean-racinelaan-eindhoven/",
-   "title": "1c8a1c6d 3c0a 43f7 a235 5da36ebba793 jean racinelaan eindhoven",
-   "address": "1c8a1c6d 3c0a 43f7 a235 5da36ebba793 jean racinelaan eindhoven",
-   "price": 2795,
-   "price_text": "Jean Racinelaan Eindhoven €2795,- /mnd MEER INFO HouseHunting Eindhoven Eindhoven",
-   "size_m2": null,
-   "source": "househunting",
-   "type": "unknown",
-   "two_people": null,
-   "utilities_included": null,
-   "lister": {
-    "kind": "agency",
-    "why": "HouseHunting"
-   },
-   "key": "https://househunting.nl/woningaanbod/1c8a1c6d-3c0a-43f7-a235-5da36ebba793-jean-racinelaan-eindhoven/",
-   "links": [
-    {
-     "source": "househunting",
-     "url": "https://househunting.nl/woningaanbod/1c8a1c6d-3c0a-43f7-a235-5da36ebba793-jean-racinelaan-eindhoven/"
-    }
-   ],
-   "first_seen": "2026-12-30T17:04+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
-   "active": true
-  },
-  {
-   "url": "https://househunting.nl/woningaanbod/b7948c42-92ca-4173-ae49-4e64f012f9fb-jan-heynslaan-eindhoven/",
-   "id": "https://househunting.nl/woningaanbod/b7948c42-92ca-4173-ae49-4e64f012f9fb-jan-heynslaan-eindhoven/",
-   "title": "b7948c42 92ca 4173 ae49 4e64f012f9fb jan heynslaan eindhoven",
-   "address": "b7948c42 92ca 4173 ae49 4e64f012f9fb jan heynslaan eindhoven",
-   "price": 1995,
-   "price_text": "Jan Heynslaan Eindhoven €1995,- /mnd MEER INFO HouseHunting Eindhoven Eindhoven",
-   "size_m2": null,
-   "source": "househunting",
-   "type": "unknown",
-   "two_people": null,
-   "utilities_included": null,
-   "lister": {
-    "kind": "agency",
-    "why": "HouseHunting"
-   },
-   "key": "https://househunting.nl/woningaanbod/b7948c42-92ca-4173-ae49-4e64f012f9fb-jan-heynslaan-eindhoven/",
-   "links": [
-    {
-     "source": "househunting",
-     "url": "https://househunting.nl/woningaanbod/b7948c42-92ca-4173-ae49-4e64f012f9fb-jan-heynslaan-eindhoven/"
-    }
-   ],
-   "first_seen": "2026-12-30T17:04+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
-   "active": true
+   "active": false,
+   "gone_since": "2027-01-01T23:45+00:00"
   },
   {
    "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536115631-woonhuis-te-huur-in-eindhoven-84-m2-4-kamers",
@@ -1528,43 +1636,6 @@
     {
      "source": "marktplaats",
      "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536115631-woonhuis-te-huur-in-eindhoven-84-m2-4-kamers"
-    }
-   ],
-   "first_seen": "2026-12-30T17:04+00:00",
-   "last_seen": "2026-12-31T23:39+00:00",
-   "active": false,
-   "gone_since": "2027-01-01T07:01+00:00"
-  },
-  {
-   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536115628-appartement-te-huur-in-eindhoven-74-m2-3-kamers",
-   "id": "1536115628",
-   "title": "Appartement te huur in Eindhoven - 74 m² - 3 kamers",
-   "address": "Appartement te huur in Eindhoven - 74 m² - 3 kamers",
-   "price": 1228,
-   "price_text": "",
-   "size_m2": 74,
-   "rooms": 3,
-   "description": "Wilt u meer foto's bekijken of meer informatie ontvangen over deze woning? Op onze website vindt u uitgebreide woninginformatie, alle beschikbare foto's, huurprijs, huurvoorwaarden, beschikbaa",
-   "notes": "Ad for a PAID platform (e.g. Woning-plein, ~€25/month to reply). Search the street on Pararius/Funda or the agency's own site first, where replying is free.",
-   "source": "marktplaats",
-   "bedrooms": 2,
-   "type": "apartment",
-   "two_people": "likely",
-   "utilities_included": null,
-   "lister": {
-    "kind": "platform",
-    "name": "Huurhuisvinder",
-    "why": "mentions Woning-plein"
-   },
-   "key": "tehuurineindhoven74",
-   "links": [
-    {
-     "source": "marktplaats",
-     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536115628-appartement-te-huur-in-eindhoven-74-m2-3-kamers"
-    },
-    {
-     "source": "marktplaats",
-     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536115664-appartement-te-huur-in-eindhoven-74-m2-2-kamers"
     }
    ],
    "first_seen": "2026-12-30T17:04+00:00",
@@ -1601,7 +1672,7 @@
     }
    ],
    "first_seen": "2026-12-30T06:37+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -1633,7 +1704,7 @@
     }
    ],
    "first_seen": "2026-12-30T06:37+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -1660,7 +1731,7 @@
     }
    ],
    "first_seen": "2026-12-29T23:43+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -1953,7 +2024,7 @@
     }
    ],
    "first_seen": "2026-12-29T17:19+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -2183,7 +2254,7 @@
     }
    ],
    "first_seen": "2026-12-29T07:15+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -2248,7 +2319,7 @@
     }
    ],
    "first_seen": "2026-12-28T11:40+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -2999,7 +3070,7 @@
     }
    ],
    "first_seen": "2026-12-25T10:41+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -3030,7 +3101,7 @@
     }
    ],
    "first_seen": "2026-12-25T10:41+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -3224,7 +3295,7 @@
     }
    ],
    "first_seen": "2026-12-24T10:30+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -3448,7 +3519,7 @@
     }
    ],
    "first_seen": "2026-12-23T10:13+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -3479,7 +3550,7 @@
     }
    ],
    "first_seen": "2026-12-23T10:13+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -3542,7 +3613,7 @@
     }
    ],
    "first_seen": "2026-12-23T01:27+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -3571,7 +3642,7 @@
     }
    ],
    "first_seen": "2026-12-22T19:23+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -3880,7 +3951,7 @@
     }
    ],
    "first_seen": "2026-12-22T10:22+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -3912,7 +3983,7 @@
     }
    ],
    "first_seen": "2026-12-22T10:22+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -3944,7 +4015,7 @@
     }
    ],
    "first_seen": "2026-12-22T10:22+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -3976,7 +4047,7 @@
     }
    ],
    "first_seen": "2026-12-22T10:22+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -4008,7 +4079,7 @@
     }
    ],
    "first_seen": "2026-12-22T10:22+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -4039,7 +4110,7 @@
     }
    ],
    "first_seen": "2026-12-22T10:22+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -4070,7 +4141,7 @@
     }
    ],
    "first_seen": "2026-12-22T10:22+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -4101,7 +4172,7 @@
     }
    ],
    "first_seen": "2026-12-22T10:22+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -4132,7 +4203,7 @@
     }
    ],
    "first_seen": "2026-12-22T10:22+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -4163,7 +4234,7 @@
     }
    ],
    "first_seen": "2026-12-22T10:22+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -4382,7 +4453,7 @@
     }
    ],
    "first_seen": "2026-12-20T10:30+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -4700,7 +4771,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -4729,7 +4800,39 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536115660-appartement-te-huur-in-eindhoven-92-m2-3-kamers",
+   "id": "1536115660",
+   "title": "Appartement te huur in Eindhoven - 92 m² - 3 kamers",
+   "address": "Appartement te huur in Eindhoven - 92 m² - 3 kamers",
+   "price": 1895,
+   "price_text": "",
+   "size_m2": 92,
+   "rooms": 3,
+   "description": "Wilt u meer foto's bekijken of meer informatie ontvangen over deze woning? Op onze website vindt u uitgebreide woninginformatie, alle beschikbare foto's, huurprijs, huurvoorwaarden, beschikbaa",
+   "notes": "Ad for a PAID platform (e.g. Woning-plein, ~€25/month to reply). Search the street on Pararius/Funda or the agency's own site first, where replying is free.",
+   "source": "marktplaats",
+   "bedrooms": 2,
+   "type": "apartment",
+   "two_people": "likely",
+   "utilities_included": null,
+   "lister": {
+    "kind": "platform",
+    "name": "Huurhuisvinder",
+    "why": "mentions Woning-plein"
+   },
+   "key": "tehuurineindhoven92",
+   "links": [
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536115660-appartement-te-huur-in-eindhoven-92-m2-3-kamers"
+    }
+   ],
+   "first_seen": "2026-12-19T20:06+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -4765,7 +4868,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -4797,7 +4900,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -4829,7 +4932,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -4861,7 +4964,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -4893,7 +4996,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -4924,7 +5027,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -4960,7 +5063,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -4996,7 +5099,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -5028,7 +5131,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -5060,7 +5163,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -5092,7 +5195,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -5123,7 +5226,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -5159,7 +5262,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -5191,7 +5294,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -5223,7 +5326,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -5254,7 +5357,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -5290,7 +5393,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -5322,7 +5425,7 @@
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -5351,39 +5454,6 @@
     {
      "source": "marktplaats",
      "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536115633-woonhuis-te-huur-in-eindhoven-126-m2-5-kamers"
-    }
-   ],
-   "first_seen": "2026-12-19T20:06+00:00",
-   "last_seen": "2026-12-31T23:39+00:00",
-   "active": false,
-   "gone_since": "2027-01-01T07:01+00:00"
-  },
-  {
-   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536115660-appartement-te-huur-in-eindhoven-92-m2-3-kamers",
-   "id": "1536115660",
-   "title": "Appartement te huur in Eindhoven - 92 m² - 3 kamers",
-   "address": "Appartement te huur in Eindhoven - 92 m² - 3 kamers",
-   "price": 1895,
-   "price_text": "",
-   "size_m2": 92,
-   "rooms": 3,
-   "description": "Wilt u meer foto's bekijken of meer informatie ontvangen over deze woning? Op onze website vindt u uitgebreide woninginformatie, alle beschikbare foto's, huurprijs, huurvoorwaarden, beschikbaa",
-   "notes": "Ad for a PAID platform (e.g. Woning-plein, ~€25/month to reply). Search the street on Pararius/Funda or the agency's own site first, where replying is free.",
-   "source": "marktplaats",
-   "bedrooms": 2,
-   "type": "apartment",
-   "two_people": "likely",
-   "utilities_included": null,
-   "lister": {
-    "kind": "platform",
-    "name": "Huurhuisvinder",
-    "why": "mentions Woning-plein"
-   },
-   "key": "tehuurineindhoven92",
-   "links": [
-    {
-     "source": "marktplaats",
-     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536115660-appartement-te-huur-in-eindhoven-92-m2-3-kamers"
     }
    ],
    "first_seen": "2026-12-19T20:06+00:00",
@@ -5937,7 +6007,7 @@
     }
    ],
    "first_seen": "2026-12-16T05:59+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -5969,7 +6039,7 @@
     }
    ],
    "first_seen": "2026-12-16T05:59+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -6001,7 +6071,7 @@
     }
    ],
    "first_seen": "2026-12-16T05:59+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -6197,7 +6267,7 @@
     }
    ],
    "first_seen": "2026-12-15T12:02+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -6228,7 +6298,7 @@
     }
    ],
    "first_seen": "2026-12-15T12:02+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -6260,7 +6330,7 @@
     }
    ],
    "first_seen": "2026-12-15T12:02+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -6382,7 +6452,7 @@
     }
    ],
    "first_seen": "2026-12-14T14:17+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -6414,7 +6484,7 @@
     }
    ],
    "first_seen": "2026-12-14T14:17+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -6529,7 +6599,8 @@
    ],
    "first_seen": "2026-12-13T21:45+00:00",
    "last_seen": "2027-01-01T17:30+00:00",
-   "active": true
+   "active": false,
+   "gone_since": "2027-01-01T23:45+00:00"
   },
   {
    "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536120261-appartement-te-huur-eindhoven-70m2",
@@ -6561,7 +6632,8 @@
    ],
    "first_seen": "2026-12-13T21:45+00:00",
    "last_seen": "2027-01-01T17:30+00:00",
-   "active": true
+   "active": false,
+   "gone_since": "2027-01-01T23:45+00:00"
   },
   {
    "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1535498073-woning-te-huur-eindhoven-123m2",
@@ -6644,272 +6716,24 @@
    "two_people": null,
    "utilities_included": null,
    "lister": {
-    "kind": "platform",
-    "name": "Huurhuisvinder",
-    "why": "mentions Woning-plein"
+    "kind": "private",
+    "name": "Domiva",
+    "why": "advertiser: Domiva"
    },
    "key": "tehuurineindhoven65",
    "links": [
     {
      "source": "marktplaats",
      "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536177766-appartement-te-huur-in-eindhoven-65-m2-1-kamer"
-    }
-   ],
-   "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
-   "active": true
-  },
-  {
-   "url": "https://www.funda.nl/detail/huur/eindhoven/appartement-gerard-philipslaan-2-374/44615261/",
-   "id": "funda|gerard philipslaan 2 374|5616TS|1034",
-   "title": "Gerard Philipslaan 2 374",
-   "address": "Gerard Philipslaan 2 374, 5616 TS Eindhoven",
-   "price": 1034,
-   "price_text": "Gerard Philipslaan 2 374 5616 TS Eindhoven € 1.034 /maand",
-   "size_m2": null,
-   "rooms": null,
-   "furnished": null,
-   "notes": "From funda email alert (utilities usually excluded).",
-   "source": "funda",
-   "type": "unknown",
-   "two_people": null,
-   "utilities_included": null,
-   "lister": {
-    "kind": "agency",
-    "why": "via Funda (agents only)",
-    "project": 9
-   },
-   "via_email": true,
-   "key": "gerardphilipslaan2-374",
-   "links": [
-    {
-     "source": "funda",
-     "url": "https://www.funda.nl/detail/huur/eindhoven/appartement-gerard-philipslaan-2-374/44615261/"
-    }
-   ],
-   "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
-   "active": true
-  },
-  {
-   "url": "https://www.funda.nl/detail/huur/eindhoven/appartement-ir-kalffstraat-256/44615669/",
-   "id": "funda|ir kalffstraat 256|5617BH|1645",
-   "title": "Ir Kalffstraat 256",
-   "address": "Ir Kalffstraat 256, 5617 BH Eindhoven",
-   "price": 1645,
-   "price_text": "Ir Kalffstraat 256 5617 BH Eindhoven € 1.645 /maand",
-   "size_m2": null,
-   "rooms": null,
-   "furnished": null,
-   "notes": "From funda email alert (utilities usually excluded).",
-   "source": "funda",
-   "type": "unknown",
-   "two_people": null,
-   "utilities_included": null,
-   "lister": {
-    "kind": "agency",
-    "why": "via Funda (agents only)"
-   },
-   "via_email": true,
-   "key": "irkalffstraat256",
-   "links": [
-    {
-     "source": "funda",
-     "url": "https://www.funda.nl/detail/huur/eindhoven/appartement-ir-kalffstraat-256/44615669/"
-    }
-   ],
-   "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
-   "active": true
-  },
-  {
-   "url": "https://www.huurwoningen.nl/huren/eindhoven/9bfe5307/frits-philipslaan/",
-   "id": "huurwoningen|frits philipslaan|5616TZ|1155",
-   "title": "Appartement Frits Philipslaan",
-   "address": "Frits Philipslaan, 5616TZ Eindhoven (Oud-Strijp)",
-   "price": 1155,
-   "price_text": "Frits Philipslaan 5616TZ Eindhoven (Oud-Strijp) € 1.155 per maand 82 m²  ·  3 kamers  ·  Appartement  ·  Bouwjaar 2013",
-   "size_m2": 82,
-   "rooms": 3,
-   "furnished": null,
-   "notes": "From huurwoningen email alert (utilities usually excluded).",
-   "source": "huurwoningen",
-   "bedrooms": 2,
-   "type": "apartment",
-   "two_people": "likely",
-   "utilities_included": null,
-   "lister": {
-    "kind": "unknown"
-   },
-   "via_email": true,
-   "key": "fritsphilipslaan|5616tz|1155",
-   "links": [
-    {
-     "source": "huurwoningen",
-     "url": "https://www.huurwoningen.nl/huren/eindhoven/9bfe5307/frits-philipslaan/"
-    }
-   ],
-   "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
-   "active": true
-  },
-  {
-   "url": "https://www.huurwoningen.nl/huren/eindhoven/60ab299b/lichtstraat/",
-   "id": "huurwoningen|lichtstraat|5611XC|1455",
-   "title": "Appartement Lichtstraat",
-   "address": "Lichtstraat, 5611XC Eindhoven (Centrum)",
-   "price": 1455,
-   "price_text": "Lichtstraat 5611XC Eindhoven (Centrum) € 1.455 per maand 105 m²  ·  3 kamers  ·  Appartement  ·  Bouwjaar 2003",
-   "size_m2": 105,
-   "rooms": 3,
-   "furnished": null,
-   "notes": "From huurwoningen email alert (utilities usually excluded).",
-   "source": "huurwoningen",
-   "bedrooms": 2,
-   "type": "apartment",
-   "two_people": "likely",
-   "utilities_included": null,
-   "lister": {
-    "kind": "unknown"
-   },
-   "via_email": true,
-   "key": "lichtstraat|5611xc|1455",
-   "links": [
-    {
-     "source": "huurwoningen",
-     "url": "https://www.huurwoningen.nl/huren/eindhoven/60ab299b/lichtstraat/"
-    }
-   ],
-   "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
-   "active": true
-  },
-  {
-   "url": "https://www.huurwoningen.nl/huren/eindhoven/19bc5be0/venbergsemolen/",
-   "id": "huurwoningen|venbergsemolen|5612DX|1540",
-   "title": "Appartement Venbergsemolen",
-   "address": "Venbergsemolen, 5612DX Eindhoven (Oud-Woensel)",
-   "price": 1540,
-   "price_text": "Venbergsemolen 5612DX Eindhoven (Oud-Woensel) € 1.540 per maand 100 m²  ·  4 kamers  ·  Appartement  ·  Bouwjaar 1988",
-   "size_m2": 100,
-   "rooms": 4,
-   "furnished": null,
-   "notes": "From huurwoningen email alert (utilities usually excluded).",
-   "source": "huurwoningen",
-   "bedrooms": 3,
-   "type": "apartment",
-   "two_people": "likely",
-   "utilities_included": null,
-   "lister": {
-    "kind": "unknown"
-   },
-   "via_email": true,
-   "key": "venbergsemolen|5612dx|1540",
-   "links": [
-    {
-     "source": "huurwoningen",
-     "url": "https://www.huurwoningen.nl/huren/eindhoven/19bc5be0/venbergsemolen/"
-    }
-   ],
-   "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
-   "active": true
-  },
-  {
-   "url": "https://www.huurwoningen.nl/huren/eindhoven/6afd7fe7/mgr-swinkelsstraat/",
-   "id": "huurwoningen|mgr swinkelsstraat|5623AP|1730",
-   "title": "Appartement Mgr Swinkelsstraat",
-   "address": "Mgr Swinkelsstraat, 5623AP Eindhoven (Erp)",
-   "price": 1730,
-   "price_text": "Mgr Swinkelsstraat 5623AP Eindhoven (Erp) € 1.730 per maand 107 m²  ·  3 kamers  ·  Appartement  ·  Bouwjaar 2008",
-   "size_m2": 107,
-   "rooms": 3,
-   "furnished": null,
-   "notes": "From huurwoningen email alert (utilities usually excluded).",
-   "source": "huurwoningen",
-   "bedrooms": 2,
-   "type": "apartment",
-   "two_people": "likely",
-   "utilities_included": null,
-   "lister": {
-    "kind": "unknown"
-   },
-   "via_email": true,
-   "key": "mgrswinkelsstraat|5623ap|1730",
-   "links": [
-    {
-     "source": "huurwoningen",
-     "url": "https://www.huurwoningen.nl/huren/eindhoven/6afd7fe7/mgr-swinkelsstraat/"
-    }
-   ],
-   "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
-   "active": true
-  },
-  {
-   "url": "https://www.pararius.nl/appartement-te-huur/eindhoven/005a2bf8/franz-leharplein",
-   "id": "pararius|franz leharplein|5654AZ|1010",
-   "title": "Franz Leharplein",
-   "address": "Franz Leharplein, 5654AZ Eindhoven (Oud-Gestel)",
-   "price": 1010,
-   "price_text": "Franz Leharplein 5654AZ Eindhoven (Oud-Gestel) €1,010 per month 45 m²  ·  3 rooms  ·  Upholstered  ·  Construction year 2016",
-   "size_m2": 45,
-   "rooms": 3,
-   "furnished": "Upholstered",
-   "notes": "From pararius email alert (utilities usually excluded).",
-   "source": "pararius",
-   "bedrooms": 2,
-   "type": "apartment",
-   "two_people": "likely",
-   "utilities_included": null,
-   "lister": {
-    "kind": "agency",
-    "why": "via Pararius (agents only)"
-   },
-   "via_email": true,
-   "key": "franzleharplein|5654az|1010",
-   "links": [
-    {
-     "source": "pararius",
-     "url": "https://www.pararius.nl/appartement-te-huur/eindhoven/005a2bf8/franz-leharplein"
-    }
-   ],
-   "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
-   "active": true
-  },
-  {
-   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536115644-appartement-te-huur-in-eindhoven-100-m2-3-kamers",
-   "id": "1536115644",
-   "title": "Appartement te huur in Eindhoven - 100 m² - 3 kamers",
-   "address": "Appartement te huur in Eindhoven - 100 m² - 3 kamers",
-   "price": 1850,
-   "price_text": "",
-   "size_m2": 100,
-   "rooms": 3,
-   "description": "Wilt u meer foto's bekijken of meer informatie ontvangen over deze woning? Op onze website vindt u uitgebreide woninginformatie, alle beschikbare foto's, huurprijs, huurvoorwaarden, beschikbaa",
-   "notes": "Ad for a PAID platform (e.g. Woning-plein, ~€25/month to reply). Search the street on Pararius/Funda or the agency's own site first, where replying is free.",
-   "source": "marktplaats",
-   "bedrooms": 2,
-   "type": "apartment",
-   "two_people": "likely",
-   "utilities_included": null,
-   "lister": {
-    "kind": "platform",
-    "name": "Huurhuisvinder",
-    "why": "mentions Woning-plein"
-   },
-   "key": "tehuurineindhoven100",
-   "links": [
+    },
     {
      "source": "marktplaats",
-     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536115644-appartement-te-huur-in-eindhoven-100-m2-3-kamers"
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536180782-appartement-te-huur-in-eindhoven-65-m2-1-kamer"
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-31T23:39+00:00",
-   "active": false,
-   "gone_since": "2027-01-01T07:01+00:00"
+   "last_seen": "2027-01-01T23:45+00:00",
+   "active": true
   },
   {
    "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1535290722-appartement-te-huur-in-eindhoven-96-m2",
@@ -6944,9 +6768,323 @@
     }
    ],
    "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-31T23:39+00:00",
-   "active": false,
-   "gone_since": "2027-01-01T07:01+00:00"
+   "last_seen": "2027-01-01T23:45+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536213451-appartement-te-huur-in-eindhoven-100-m2-3-kamers",
+   "id": "1536213451",
+   "title": "Appartement te huur in Eindhoven - 100 m² - 3 kamers",
+   "address": "Appartement te huur in Eindhoven - 100 m² - 3 kamers",
+   "price": 1699,
+   "price_text": "",
+   "size_m2": 100,
+   "rooms": 3,
+   "description": "Wilt u meer foto's bekijken of meer informatie ontvangen over deze woning? Op onze website vindt u uitgebreide woninginformatie, alle beschikbare foto's, huurprijs, huurvoorwaarden, beschikbaa",
+   "notes": "Ad for a PAID platform (e.g. Woning-plein, ~€25/month to reply). Search the street on Pararius/Funda or the agency's own site first, where replying is free.",
+   "source": "marktplaats",
+   "bedrooms": 2,
+   "type": "apartment",
+   "two_people": "likely",
+   "utilities_included": null,
+   "lister": {
+    "kind": "platform",
+    "name": "Huurhuisvinder",
+    "why": "mentions Woning-plein"
+   },
+   "key": "tehuurineindhoven100",
+   "links": [
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536213451-appartement-te-huur-in-eindhoven-100-m2-3-kamers"
+    }
+   ],
+   "first_seen": "2026-12-12T14:51+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536115662-appartement-te-huur-in-eindhoven-93-m2-3-kamers",
+   "id": "1536115662",
+   "title": "Appartement te huur in Eindhoven - 93 m² - 3 kamers",
+   "address": "Appartement te huur in Eindhoven - 93 m² - 3 kamers",
+   "price": 1435,
+   "price_text": "",
+   "size_m2": 93,
+   "rooms": 3,
+   "description": "Wilt u meer foto's bekijken of meer informatie ontvangen over deze woning? Op onze website vindt u uitgebreide woninginformatie, alle beschikbare foto's, huurprijs, huurvoorwaarden, beschikbaa",
+   "notes": "Ad for a PAID platform (e.g. Woning-plein, ~€25/month to reply). Search the street on Pararius/Funda or the agency's own site first, where replying is free.",
+   "source": "marktplaats",
+   "bedrooms": 2,
+   "type": "apartment",
+   "two_people": "likely",
+   "utilities_included": null,
+   "lister": {
+    "kind": "platform",
+    "name": "Huurhuisvinder",
+    "why": "mentions Woning-plein"
+   },
+   "key": "tehuurineindhoven93",
+   "links": [
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536115662-appartement-te-huur-in-eindhoven-93-m2-3-kamers"
+    }
+   ],
+   "first_seen": "2026-12-12T14:51+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536115666-appartement-te-huur-in-eindhoven-91-m2-3-kamers",
+   "id": "1536115666",
+   "title": "Appartement te huur in Eindhoven - 91 m² - 3 kamers",
+   "address": "Appartement te huur in Eindhoven - 91 m² - 3 kamers",
+   "price": 1462,
+   "price_text": "",
+   "size_m2": 91,
+   "rooms": 3,
+   "description": "Wilt u meer foto's bekijken of meer informatie ontvangen over deze woning? Op onze website vindt u uitgebreide woninginformatie, alle beschikbare foto's, huurprijs, huurvoorwaarden, beschikbaa",
+   "notes": "Ad for a PAID platform (e.g. Woning-plein, ~€25/month to reply). Search the street on Pararius/Funda or the agency's own site first, where replying is free.",
+   "source": "marktplaats",
+   "bedrooms": 2,
+   "type": "apartment",
+   "two_people": "likely",
+   "utilities_included": null,
+   "lister": {
+    "kind": "platform",
+    "name": "Huurhuisvinder",
+    "why": "mentions Woning-plein"
+   },
+   "key": "tehuurineindhoven91",
+   "links": [
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536115666-appartement-te-huur-in-eindhoven-91-m2-3-kamers"
+    }
+   ],
+   "first_seen": "2026-12-12T14:51+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.funda.nl/detail/huur/eindhoven/appartement-gerard-philipslaan-2-374/44615261/",
+   "id": "funda|gerard philipslaan 2 374|5616TS|1034",
+   "title": "Gerard Philipslaan 2 374",
+   "address": "Gerard Philipslaan 2 374, 5616 TS Eindhoven",
+   "price": 1034,
+   "price_text": "Gerard Philipslaan 2 374 5616 TS Eindhoven € 1.034 /maand",
+   "size_m2": null,
+   "rooms": null,
+   "furnished": null,
+   "notes": "From funda email alert (utilities usually excluded).",
+   "source": "funda",
+   "type": "unknown",
+   "two_people": null,
+   "utilities_included": null,
+   "lister": {
+    "kind": "agency",
+    "why": "via Funda (agents only)",
+    "project": 9
+   },
+   "via_email": true,
+   "key": "gerardphilipslaan2-374",
+   "links": [
+    {
+     "source": "funda",
+     "url": "https://www.funda.nl/detail/huur/eindhoven/appartement-gerard-philipslaan-2-374/44615261/"
+    }
+   ],
+   "first_seen": "2026-12-12T14:51+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.funda.nl/detail/huur/eindhoven/appartement-ir-kalffstraat-256/44615669/",
+   "id": "funda|ir kalffstraat 256|5617BH|1645",
+   "title": "Ir Kalffstraat 256",
+   "address": "Ir Kalffstraat 256, 5617 BH Eindhoven",
+   "price": 1645,
+   "price_text": "Ir Kalffstraat 256 5617 BH Eindhoven € 1.645 /maand",
+   "size_m2": null,
+   "rooms": null,
+   "furnished": null,
+   "notes": "From funda email alert (utilities usually excluded).",
+   "source": "funda",
+   "type": "unknown",
+   "two_people": null,
+   "utilities_included": null,
+   "lister": {
+    "kind": "agency",
+    "why": "via Funda (agents only)"
+   },
+   "via_email": true,
+   "key": "irkalffstraat256",
+   "links": [
+    {
+     "source": "funda",
+     "url": "https://www.funda.nl/detail/huur/eindhoven/appartement-ir-kalffstraat-256/44615669/"
+    }
+   ],
+   "first_seen": "2026-12-12T14:51+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.huurwoningen.nl/huren/eindhoven/9bfe5307/frits-philipslaan/",
+   "id": "huurwoningen|frits philipslaan|5616TZ|1155",
+   "title": "Appartement Frits Philipslaan",
+   "address": "Frits Philipslaan, 5616TZ Eindhoven (Oud-Strijp)",
+   "price": 1155,
+   "price_text": "Frits Philipslaan 5616TZ Eindhoven (Oud-Strijp) € 1.155 per maand 82 m²  ·  3 kamers  ·  Appartement  ·  Bouwjaar 2013",
+   "size_m2": 82,
+   "rooms": 3,
+   "furnished": null,
+   "notes": "From huurwoningen email alert (utilities usually excluded).",
+   "source": "huurwoningen",
+   "bedrooms": 2,
+   "type": "apartment",
+   "two_people": "likely",
+   "utilities_included": null,
+   "lister": {
+    "kind": "unknown"
+   },
+   "via_email": true,
+   "key": "fritsphilipslaan|5616tz|1155",
+   "links": [
+    {
+     "source": "huurwoningen",
+     "url": "https://www.huurwoningen.nl/huren/eindhoven/9bfe5307/frits-philipslaan/"
+    }
+   ],
+   "first_seen": "2026-12-12T14:51+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.huurwoningen.nl/huren/eindhoven/60ab299b/lichtstraat/",
+   "id": "huurwoningen|lichtstraat|5611XC|1455",
+   "title": "Appartement Lichtstraat",
+   "address": "Lichtstraat, 5611XC Eindhoven (Centrum)",
+   "price": 1455,
+   "price_text": "Lichtstraat 5611XC Eindhoven (Centrum) € 1.455 per maand 105 m²  ·  3 kamers  ·  Appartement  ·  Bouwjaar 2003",
+   "size_m2": 105,
+   "rooms": 3,
+   "furnished": null,
+   "notes": "From huurwoningen email alert (utilities usually excluded).",
+   "source": "huurwoningen",
+   "bedrooms": 2,
+   "type": "apartment",
+   "two_people": "likely",
+   "utilities_included": null,
+   "lister": {
+    "kind": "unknown"
+   },
+   "via_email": true,
+   "key": "lichtstraat|5611xc|1455",
+   "links": [
+    {
+     "source": "huurwoningen",
+     "url": "https://www.huurwoningen.nl/huren/eindhoven/60ab299b/lichtstraat/"
+    }
+   ],
+   "first_seen": "2026-12-12T14:51+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.huurwoningen.nl/huren/eindhoven/19bc5be0/venbergsemolen/",
+   "id": "huurwoningen|venbergsemolen|5612DX|1540",
+   "title": "Appartement Venbergsemolen",
+   "address": "Venbergsemolen, 5612DX Eindhoven (Oud-Woensel)",
+   "price": 1540,
+   "price_text": "Venbergsemolen 5612DX Eindhoven (Oud-Woensel) € 1.540 per maand 100 m²  ·  4 kamers  ·  Appartement  ·  Bouwjaar 1988",
+   "size_m2": 100,
+   "rooms": 4,
+   "furnished": null,
+   "notes": "From huurwoningen email alert (utilities usually excluded).",
+   "source": "huurwoningen",
+   "bedrooms": 3,
+   "type": "apartment",
+   "two_people": "likely",
+   "utilities_included": null,
+   "lister": {
+    "kind": "unknown"
+   },
+   "via_email": true,
+   "key": "venbergsemolen|5612dx|1540",
+   "links": [
+    {
+     "source": "huurwoningen",
+     "url": "https://www.huurwoningen.nl/huren/eindhoven/19bc5be0/venbergsemolen/"
+    }
+   ],
+   "first_seen": "2026-12-12T14:51+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.huurwoningen.nl/huren/eindhoven/6afd7fe7/mgr-swinkelsstraat/",
+   "id": "huurwoningen|mgr swinkelsstraat|5623AP|1730",
+   "title": "Appartement Mgr Swinkelsstraat",
+   "address": "Mgr Swinkelsstraat, 5623AP Eindhoven (Erp)",
+   "price": 1730,
+   "price_text": "Mgr Swinkelsstraat 5623AP Eindhoven (Erp) € 1.730 per maand 107 m²  ·  3 kamers  ·  Appartement  ·  Bouwjaar 2008",
+   "size_m2": 107,
+   "rooms": 3,
+   "furnished": null,
+   "notes": "From huurwoningen email alert (utilities usually excluded).",
+   "source": "huurwoningen",
+   "bedrooms": 2,
+   "type": "apartment",
+   "two_people": "likely",
+   "utilities_included": null,
+   "lister": {
+    "kind": "unknown"
+   },
+   "via_email": true,
+   "key": "mgrswinkelsstraat|5623ap|1730",
+   "links": [
+    {
+     "source": "huurwoningen",
+     "url": "https://www.huurwoningen.nl/huren/eindhoven/6afd7fe7/mgr-swinkelsstraat/"
+    }
+   ],
+   "first_seen": "2026-12-12T14:51+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.pararius.nl/appartement-te-huur/eindhoven/005a2bf8/franz-leharplein",
+   "id": "pararius|franz leharplein|5654AZ|1010",
+   "title": "Franz Leharplein",
+   "address": "Franz Leharplein, 5654AZ Eindhoven (Oud-Gestel)",
+   "price": 1010,
+   "price_text": "Franz Leharplein 5654AZ Eindhoven (Oud-Gestel) €1,010 per month 45 m²  ·  3 rooms  ·  Upholstered  ·  Construction year 2016",
+   "size_m2": 45,
+   "rooms": 3,
+   "furnished": "Upholstered",
+   "notes": "From pararius email alert (utilities usually excluded).",
+   "source": "pararius",
+   "bedrooms": 2,
+   "type": "apartment",
+   "two_people": "likely",
+   "utilities_included": null,
+   "lister": {
+    "kind": "agency",
+    "why": "via Pararius (agents only)"
+   },
+   "via_email": true,
+   "key": "franzleharplein|5654az|1010",
+   "links": [
+    {
+     "source": "pararius",
+     "url": "https://www.pararius.nl/appartement-te-huur/eindhoven/005a2bf8/franz-leharplein"
+    }
+   ],
+   "first_seen": "2026-12-12T14:51+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
+   "active": true
   },
   {
    "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536115667-appartement-te-huur-in-eindhoven-87-m2-2-kamers",
@@ -6980,76 +7118,6 @@
    "last_seen": "2026-12-31T23:39+00:00",
    "active": false,
    "gone_since": "2027-01-01T07:01+00:00"
-  },
-  {
-   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1535355497-appartement-te-huur-in-eindhoven-91-m2-3-kamers",
-   "id": "1535355497",
-   "title": "Appartement te huur in Eindhoven - 91 m² - 3 kamers",
-   "address": "Appartement te huur in Eindhoven - 91 m² - 3 kamers",
-   "price": 1495,
-   "price_text": "",
-   "size_m2": 91,
-   "rooms": 3,
-   "description": "Wilt u meer foto's bekijken of meer informatie ontvangen over deze woning? Op onze website vindt u uitgebreide woninginformatie, alle beschikbare foto's, huurprijs, huurvoorwaarden, beschikbaa",
-   "notes": "Ad for a PAID platform (e.g. Woning-plein, ~€25/month to reply). Search the street on Pararius/Funda or the agency's own site first, where replying is free.",
-   "source": "marktplaats",
-   "bedrooms": 2,
-   "type": "apartment",
-   "two_people": "likely",
-   "utilities_included": null,
-   "lister": {
-    "kind": "platform",
-    "name": "Huurhuisvinder",
-    "why": "mentions Woning-plein"
-   },
-   "key": "tehuurineindhoven91",
-   "links": [
-    {
-     "source": "marktplaats",
-     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1535355497-appartement-te-huur-in-eindhoven-91-m2-3-kamers"
-    },
-    {
-     "source": "marktplaats",
-     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1535355499-appartement-te-huur-in-eindhoven-91-m2-3-kamers"
-    }
-   ],
-   "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-29T07:15+00:00",
-   "active": false,
-   "gone_since": "2026-12-29T17:19+00:00"
-  },
-  {
-   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1535355495-appartement-te-huur-in-eindhoven-93-m2-3-kamers",
-   "id": "1535355495",
-   "title": "Appartement te huur in Eindhoven - 93 m² - 3 kamers",
-   "address": "Appartement te huur in Eindhoven - 93 m² - 3 kamers",
-   "price": 1435,
-   "price_text": "",
-   "size_m2": 93,
-   "rooms": 3,
-   "description": "Wilt u meer foto's bekijken of meer informatie ontvangen over deze woning? Op onze website vindt u uitgebreide woninginformatie, alle beschikbare foto's, huurprijs, huurvoorwaarden, beschikbaa",
-   "notes": "Ad for a PAID platform (e.g. Woning-plein, ~€25/month to reply). Search the street on Pararius/Funda or the agency's own site first, where replying is free.",
-   "source": "marktplaats",
-   "bedrooms": 2,
-   "type": "apartment",
-   "two_people": "likely",
-   "utilities_included": null,
-   "lister": {
-    "kind": "platform",
-    "name": "Huurhuisvinder",
-    "why": "mentions Woning-plein"
-   },
-   "key": "tehuurineindhoven93",
-   "links": [
-    {
-     "source": "marktplaats",
-     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1535355495-appartement-te-huur-in-eindhoven-93-m2-3-kamers"
-    }
-   ],
-   "first_seen": "2026-12-12T14:51+00:00",
-   "last_seen": "2026-12-29T07:15+00:00",
-   "active": false,
-   "gone_since": "2026-12-29T17:19+00:00"
   },
   {
    "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1534767358-woning-te-huur-in-eindhoven-10-m2",
@@ -7238,7 +7306,7 @@
     }
    ],
    "first_seen": "2026-12-11T23:38+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -7274,7 +7342,7 @@
     }
    ],
    "first_seen": "2026-12-11T23:38+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -7305,7 +7373,7 @@
     }
    ],
    "first_seen": "2026-12-11T23:38+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -7336,7 +7404,7 @@
     }
    ],
    "first_seen": "2026-12-11T23:38+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -7368,7 +7436,7 @@
     }
    ],
    "first_seen": "2026-12-11T23:38+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -7400,7 +7468,7 @@
     }
    ],
    "first_seen": "2026-12-11T23:38+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -7432,7 +7500,7 @@
     }
    ],
    "first_seen": "2026-12-11T23:38+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -7493,7 +7561,7 @@
     }
    ],
    "first_seen": "2026-12-11T05:55+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -7524,7 +7592,7 @@
     }
    ],
    "first_seen": "2026-12-11T05:55+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -7555,7 +7623,7 @@
     }
    ],
    "first_seen": "2026-12-11T05:55+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -7587,7 +7655,7 @@
     }
    ],
    "first_seen": "2026-12-11T05:55+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -7618,7 +7686,7 @@
     }
    ],
    "first_seen": "2026-12-11T05:55+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -7649,7 +7717,7 @@
     }
    ],
    "first_seen": "2026-12-10T09:44+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -8008,37 +8076,6 @@
    }
   },
   {
-   "url": "https://www.huurwoningen.nl/huren/eindhoven/8bdfd3a1/wal/",
-   "id": "huurwoningen|wal|5611GG|1720",
-   "title": "Appartement Wal",
-   "address": "Wal, 5611GG Eindhoven (Centrum)",
-   "price": 1720,
-   "price_text": "Wal 5611GG Eindhoven (Centrum) € 1.720 per maand 56 m²  ·  2 kamers  ·  Gemeubileerd  ·  Appartement  ·  Bouwjaar 1985",
-   "size_m2": 56,
-   "rooms": 2,
-   "furnished": "Furnished",
-   "notes": "From huurwoningen email alert (utilities usually excluded).",
-   "source": "huurwoningen",
-   "bedrooms": 1,
-   "type": "apartment",
-   "two_people": "likely",
-   "utilities_included": null,
-   "lister": {
-    "kind": "unknown"
-   },
-   "via_email": true,
-   "key": "wal|5611gg|1720",
-   "links": [
-    {
-     "source": "huurwoningen",
-     "url": "https://www.huurwoningen.nl/huren/eindhoven/8bdfd3a1/wal/"
-    }
-   ],
-   "first_seen": "2026-12-09T21:10+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
-   "active": true
-  },
-  {
    "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536115638-appartement-te-huur-in-eindhoven-68-m2-3-kamers",
    "id": "1536115638",
    "title": "Appartement te huur in Eindhoven - 68 m² - 3 kamers",
@@ -8067,9 +8104,71 @@
     }
    ],
    "first_seen": "2026-12-09T21:10+00:00",
-   "last_seen": "2027-01-01T07:01+00:00",
-   "active": false,
-   "gone_since": "2027-01-01T17:30+00:00"
+   "last_seen": "2027-01-01T23:45+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536213452-appartement-te-huur-in-eindhoven-40-m2-2-kamers",
+   "id": "1536213452",
+   "title": "Appartement te huur in Eindhoven - 40 m² - 2 kamers",
+   "address": "Appartement te huur in Eindhoven - 40 m² - 2 kamers",
+   "price": 764,
+   "price_text": "",
+   "size_m2": 40,
+   "rooms": 2,
+   "description": "Wilt u meer foto's bekijken of meer informatie ontvangen over deze woning? Op onze website vindt u uitgebreide woninginformatie, alle beschikbare foto's, huurprijs, huurvoorwaarden, beschikbaa",
+   "notes": "Ad for a PAID platform (e.g. Woning-plein, ~€25/month to reply). Search the street on Pararius/Funda or the agency's own site first, where replying is free.",
+   "source": "marktplaats",
+   "bedrooms": 1,
+   "type": "apartment",
+   "two_people": "likely",
+   "utilities_included": null,
+   "lister": {
+    "kind": "platform",
+    "name": "Huurhuisvinder",
+    "why": "mentions Woning-plein"
+   },
+   "key": "tehuurineindhoven40",
+   "links": [
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536213452-appartement-te-huur-in-eindhoven-40-m2-2-kamers"
+    }
+   ],
+   "first_seen": "2026-12-09T21:10+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.huurwoningen.nl/huren/eindhoven/8bdfd3a1/wal/",
+   "id": "huurwoningen|wal|5611GG|1720",
+   "title": "Appartement Wal",
+   "address": "Wal, 5611GG Eindhoven (Centrum)",
+   "price": 1720,
+   "price_text": "Wal 5611GG Eindhoven (Centrum) € 1.720 per maand 56 m²  ·  2 kamers  ·  Gemeubileerd  ·  Appartement  ·  Bouwjaar 1985",
+   "size_m2": 56,
+   "rooms": 2,
+   "furnished": "Furnished",
+   "notes": "From huurwoningen email alert (utilities usually excluded).",
+   "source": "huurwoningen",
+   "bedrooms": 1,
+   "type": "apartment",
+   "two_people": "likely",
+   "utilities_included": null,
+   "lister": {
+    "kind": "unknown"
+   },
+   "via_email": true,
+   "key": "wal|5611gg|1720",
+   "links": [
+    {
+     "source": "huurwoningen",
+     "url": "https://www.huurwoningen.nl/huren/eindhoven/8bdfd3a1/wal/"
+    }
+   ],
+   "first_seen": "2026-12-09T21:10+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
+   "active": true
   },
   {
    "url": "https://www.pararius.nl/appartement-te-huur/eindhoven/4fdc45a4/hertogstraat",
@@ -8332,39 +8431,6 @@
    "gone_since": "2026-12-31T06:32+00:00"
   },
   {
-   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1534705366-appartement-te-huur-in-eindhoven-40-m2",
-   "id": "1534705366",
-   "title": "Appartement te huur in Eindhoven - 40 m²",
-   "address": "Appartement te huur in Eindhoven - 40 m²",
-   "price": 1000,
-   "price_text": "",
-   "size_m2": 40,
-   "rooms": 3,
-   "description": "Highlight eindhoven biedt 2 slaapkamer friends-appartementen met 2 badkamers, balkon en open keuken. Huur vanaf €925 per friend per maand, oplevering april 2027. Minimale huur 12 maanden, waarbor",
-   "notes": "Marktplaats: never pay anything before a viewing.",
-   "source": "marktplaats",
-   "bedrooms": 2,
-   "type": "apartment",
-   "two_people": "likely",
-   "utilities_included": null,
-   "lister": {
-    "kind": "platform",
-    "name": "Huurzone",
-    "why": "advertiser: Huurzone"
-   },
-   "key": "tehuurineindhoven40",
-   "links": [
-    {
-     "source": "marktplaats",
-     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1534705366-appartement-te-huur-in-eindhoven-40-m2"
-    }
-   ],
-   "first_seen": "2026-12-09T21:10+00:00",
-   "last_seen": "2026-12-30T06:37+00:00",
-   "active": false,
-   "gone_since": "2026-12-30T17:04+00:00"
-  },
-  {
    "url": "https://www.huurwoningen.nl/huren/eindhoven/c6c51241/campinastraat/",
    "id": "huurwoningen|campinastraat|5613MT|1215",
    "title": "Appartement Campinastraat",
@@ -8557,7 +8623,8 @@
    ],
    "first_seen": "2026-12-07T17:02+00:00",
    "last_seen": "2027-01-01T17:30+00:00",
-   "active": true
+   "active": false,
+   "gone_since": "2027-01-01T23:45+00:00"
   },
   {
    "url": "https://kamernet.nl/en/for-rent/apartment-eindhoven/willem-de-zwijgerstraat/apartment-2423047",
@@ -8585,7 +8652,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -8602,22 +8669,70 @@
    "source": "marktplaats",
    "bedrooms": 0,
    "type": "apartment",
-   "two_people": null,
+   "two_people": "likely",
    "utilities_included": null,
    "lister": {
-    "kind": "platform",
-    "name": "Huurhuisvinder",
-    "why": "mentions Woning-plein"
+    "kind": "private",
+    "name": "Domiva",
+    "why": "advertiser: Domiva"
    },
    "key": "tehuurineindhoven81",
    "links": [
     {
      "source": "marktplaats",
      "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536115658-appartement-te-huur-in-eindhoven-81-m2-1-kamer"
+    },
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536214853-appartement-te-huur-in-eindhoven-81-m2-1-kamer"
+    },
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536115656-appartement-te-huur-in-eindhoven-81-m2-2-kamers"
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
+   "active": true
+  },
+  {
+   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536115650-appartement-te-huur-in-eindhoven-70-m2-3-kamers",
+   "id": "1536115650",
+   "title": "Appartement te huur in Eindhoven - 70 m² - 3 kamers",
+   "address": "Appartement te huur in Eindhoven - 70 m² - 3 kamers",
+   "price": 1495,
+   "price_text": "",
+   "size_m2": 70,
+   "rooms": 3,
+   "description": "Wilt u meer foto's bekijken of meer informatie ontvangen over deze woning? Op onze website vindt u uitgebreide woninginformatie, alle beschikbare foto's, huurprijs, huurvoorwaarden, beschikbaa",
+   "notes": "Ad for a PAID platform (e.g. Woning-plein, ~€25/month to reply). Search the street on Pararius/Funda or the agency's own site first, where replying is free.",
+   "source": "marktplaats",
+   "bedrooms": 2,
+   "type": "apartment",
+   "two_people": "likely",
+   "utilities_included": null,
+   "lister": {
+    "kind": "platform",
+    "name": "Huurhuisvinder",
+    "why": "mentions Woning-plein"
+   },
+   "key": "tehuurineindhoven70",
+   "links": [
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536115650-appartement-te-huur-in-eindhoven-70-m2-3-kamers"
+    },
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1535829387-appartement-te-huur-in-eindhoven-70-m2"
+    },
+    {
+     "source": "marktplaats",
+     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536115652-appartement-te-huur-in-eindhoven-70-m2-2-kamers"
+    }
+   ],
+   "first_seen": "2026-12-07T16:34+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -8643,7 +8758,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -8669,7 +8784,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -8699,7 +8814,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -8745,7 +8860,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -8779,7 +8894,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -8813,7 +8928,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -8839,7 +8954,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -8865,7 +8980,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -8891,7 +9006,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -8917,7 +9032,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -8943,7 +9058,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -8969,7 +9084,7 @@
     }
    ],
    "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2027-01-01T17:30+00:00",
+   "last_seen": "2027-01-01T23:45+00:00",
    "active": true
   },
   {
@@ -9151,47 +9266,6 @@
    "last_seen": "2027-01-01T07:01+00:00",
    "active": false,
    "gone_since": "2027-01-01T17:30+00:00"
-  },
-  {
-   "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536115652-appartement-te-huur-in-eindhoven-70-m2-2-kamers",
-   "id": "1536115652",
-   "title": "Appartement te huur in Eindhoven - 70 m² - 2 kamers",
-   "address": "Appartement te huur in Eindhoven - 70 m² - 2 kamers",
-   "price": 1250,
-   "price_text": "",
-   "size_m2": 70,
-   "rooms": 2,
-   "description": "Wilt u meer foto's bekijken of meer informatie ontvangen over deze woning? Op onze website vindt u uitgebreide woninginformatie, alle beschikbare foto's, huurprijs, huurvoorwaarden, beschikbaa",
-   "notes": "Ad for a PAID platform (e.g. Woning-plein, ~€25/month to reply). Search the street on Pararius/Funda or the agency's own site first, where replying is free.",
-   "source": "marktplaats",
-   "bedrooms": 1,
-   "type": "apartment",
-   "two_people": "likely",
-   "utilities_included": null,
-   "lister": {
-    "kind": "platform",
-    "name": "Huurhuisvinder",
-    "why": "mentions Woning-plein"
-   },
-   "key": "tehuurineindhoven70",
-   "links": [
-    {
-     "source": "marktplaats",
-     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536115652-appartement-te-huur-in-eindhoven-70-m2-2-kamers"
-    },
-    {
-     "source": "marktplaats",
-     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536115650-appartement-te-huur-in-eindhoven-70-m2-3-kamers"
-    },
-    {
-     "source": "marktplaats",
-     "url": "https://www.marktplaats.nl/v/huizen-en-kamers/huizen-te-huur/a1536115653-appartement-te-huur-in-eindhoven-70-m2-4-kamers"
-    }
-   ],
-   "first_seen": "2026-12-07T16:34+00:00",
-   "last_seen": "2026-12-31T23:39+00:00",
-   "active": false,
-   "gone_since": "2027-01-01T07:01+00:00"
   },
   {
    "url": "https://kamernet.nl/en/for-rent/apartment-eindhoven/heezerweg/apartment-2420908",
